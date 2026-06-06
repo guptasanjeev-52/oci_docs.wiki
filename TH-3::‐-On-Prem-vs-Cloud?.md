@@ -19,6 +19,6 @@ For maintaining a Data centre we Need few services and the money you spent for t
 
 # CONCLUSION::-
 1.) on-prem provides greater control and Customaization, while cloud offers Flexibility,Scalability and Cost Efficiency.
-2.) on-prem is owned by the company,whereas cloud is a Rented Platform.
+2.) on-prem is owned by the Company , whereas cloud is a Rented Platform.
 
 ## THANKYOU!
