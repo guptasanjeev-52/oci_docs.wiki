@@ -1,2 +1,2 @@
 # Region AD
-## AD stands for **AVAILABILITY DOMAIN**.
+## AD stands for (**AVAILABILITY DOMAIN**).
