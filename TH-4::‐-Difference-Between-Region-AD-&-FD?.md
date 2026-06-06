@@ -13,8 +13,11 @@
   It Depends on that how much is your Business is Growing.
 
 ## CONCLUSION::-
-    Availability Domain is an isolated Data center within a region, while a Fault domain is a logical grouping of hardware within an Availability domain.
-    Fault domain help protect applications from Hardware failures, and availability domain help provide Higher Availability across Data Centers.
+
+ Availability Domain is an isolated Data center within a region.
+ while a Fault domain is a logical grouping of hardware within an Availability domain.
+ Fault domain help protect applications from Hardware failures, 
+and availability domain help provide Higher Availability across Data Centers.
 
 # THANKYOU!
  
