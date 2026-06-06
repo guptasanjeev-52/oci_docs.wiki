@@ -23,5 +23,40 @@
 
 <img width="1347" height="484" alt="image" src="https://github.com/user-attachments/assets/67bd15f7-7e86-49b5-b9f3-2e954cd2e2e6" />
 
+## ROOT COMPARTMENT::- The Root compartment is the TOP LEVEL compartment that is automatically Builtup /created.
+                       when an Oracle cloud tenancy is Created.
+                      All other compartments are created inside the Root compartment.
+
+<img width="941" height="554" alt="image" src="https://github.com/user-attachments/assets/a797cf30-61e5-4bef-b920-54efd59613f8" />
+
+## APPLICATION COMPARTMENT::- The Application compartment defferntiate (seprate) the particular services on the Basis of
+                               **APPLICATION and SERVICES**.
+                              A compartment dedicated to a particular application and its Resources.
+
+<img width="1328" height="622" alt="image" src="https://github.com/user-attachments/assets/a7ca1f68-f248-4e6b-89a7-ebed740861ce" />
+
+<img width="1327" height="423" alt="image" src="https://github.com/user-attachments/assets/322814da-e7f1-4a68-81ef-dc5ac2abe1a5" />
+
+## SERVICE COMPARTMENT::- The Service compartment defferntiate (seprate) the particular services on the Basis of
+                               **COMPUTE and STORAGE**.
+                              A compartment is Managed by Oracle to Support Cloud Services and Internal Operations.
+
+<img width="1304" height="622" alt="image" src="https://github.com/user-attachments/assets/f88e6f06-beea-4a51-8899-b8fc2cb9c5cb" />
+
+## HUB COMPARTMENTS.
+
+<img width="1344" height="516" alt="image" src="https://github.com/user-attachments/assets/c0b1a45d-1062-42d9-b7a5-79a78324cd2f" />
+
+# THANKYOU!
+
+
+
+
+
+
+
+
+
+
 
 
