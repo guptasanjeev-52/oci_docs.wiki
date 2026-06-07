@@ -12,8 +12,7 @@
    Inspect level of policy provides least read-only access where users can view resources within the specified service compartment and system-generated attributes such as resource's name, OCID, and current lifecycle state(eg. Running, Terminated, Available) but they can't view detailed configurations(eg. they can see that a compute instance exists, but they can't see it's details or underlying data). It is helpful for inspection purpose.
 
 ## READ level Of policy.
-
-  Inspect level of policy provides least read-only access where users can view resources within the specified service compartment and system-generated attributes such as resource's name, OCID, and current lifecycle state(eg. Running, Terminated, Available) but they can't view detailed configurations(eg. they can see that a compute instance exists, but they can't see it's details or underlying data). It is helpful for inspection purpose.
+   Inspect level of policy provides least read-only access where users can view resources within the specified service compartment and system-generated     attributes such as resource's name, OCID, and current lifecycle state(eg. Running, Terminated, Available) but they can't view detailed configurations(eg. they can see that a compute instance exists, but they can't see it's details or underlying data). It is helpful for inspection purpose.
 
 ## USE level Of policy.
 
@@ -21,7 +20,7 @@
 
 ## MANAGE level Of policy (High level of policy.)
 
-    Inspect level of policy provides least read-only access where users can view resources within the specified service compartment and system-generated attributes such as resource's name, OCID, and current lifecycle state(eg. Running, Terminated, Available) but they can't view detailed configurations(eg. they can see that a compute instance exists, but they can't.
+ Inspect level of policy provides least read-only access where users can view resources within the specified service compartment and system-generated attributes such as resource's name, OCID, and current lifecycle state(eg. Running, Terminated, Available) but they can't view detailed configurations(eg. they can see that a compute instance exists, but they can't.
 
 # THANKYOU!
 
