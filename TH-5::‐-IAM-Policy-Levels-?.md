@@ -8,19 +8,20 @@
     4.) MANAGE.
 
 ## INSPECT level Of policy (Least level of policy.)
-   
-   Inspect level of policy provides least read-only access where users can view resources within the specified service compartment and system-generated attributes such as resource's name, OCID, and current lifecycle state(eg. Running, Terminated, Available) but they can't view detailed configurations(eg. they can see that a compute instance exists, but they can't see it's details or underlying data). It is helpful for inspection purpose.
+
+Inspect level of policy is the LOWEST access level in OCI IAM policies.It allows users to view basic information about Resources without allowing them to see details or make any Modifications.
 
 ## READ level Of policy.
-   Inspect level of policy provides least read-only access where users can view resources within the specified service compartment and system-generated     attributes such as resource's name, OCID, and current lifecycle state(eg. Running, Terminated, Available) but they can't view detailed configurations(eg. they can see that a compute instance exists, but they can't see it's details or underlying data). It is helpful for inspection purpose.
+   
+   Read is an IAM policy permission level in OCI that allows users to view Detailed information about Resources but does not allow them to make any changes.
 
 ## USE level Of policy.
 
-  Inspect level of policy provides least read-only access where users can view resources within the specified service compartment and system-generated attributes such as resource's name, OCID, and current lifecycle state(eg. Running, Terminated, Available) but they can't view detailed configurations(eg. they can see that a compute instance exists, but they can't.
+  USE is an OCI IAM policy permission level that allows users to interact with and use existing resources, but it does not provide full management rights such as creating or deleting those resources.
 
 ## MANAGE level Of policy (High level of policy.)
 
- Inspect level of policy provides least read-only access where users can view resources within the specified service compartment and system-generated attributes such as resource's name, OCID, and current lifecycle state(eg. Running, Terminated, Available) but they can't view detailed configurations(eg. they can see that a compute instance exists, but they can't.
+ Manage is the Highest IAM policy permission level in oracle cloud Infrastructure. It gives users full control over Resources, including creating, viewing, updating and Deleting Them.
 
 # THANKYOU!
 
