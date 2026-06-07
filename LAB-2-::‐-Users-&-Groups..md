@@ -27,6 +27,23 @@
 
 <img width="614" height="577" alt="image" src="https://github.com/user-attachments/assets/14fb3cef-7b2e-47b7-8d73-447d30f2e555" />
 
+### click to the assign users to group and ADD the users in group...
+
+### Hence, USER ADDED SUCCESFULLY.
+
+<img width="1322" height="589" alt="image" src="https://github.com/user-attachments/assets/55114e95-a851-4930-90cc-4c1062de0e9f" />
+
+### Now if you wnt to see which user belong to which Group...
+    Then proceed to this following Method....
+ ```
+burger menu > Identity and security > Domains > Default (Current domain) > User management > 
+```
+<img width="1333" height="558" alt="image" src="https://github.com/user-attachments/assets/ec33fa1f-49a5-4fa6-bdf7-a06e51089835" />
+
+## THANKYOU!
+
+
+
 
 
 
