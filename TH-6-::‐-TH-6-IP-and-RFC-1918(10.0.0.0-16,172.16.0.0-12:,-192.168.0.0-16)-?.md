@@ -23,15 +23,20 @@ RFC 1918 is a standard published by the (IETF) Internet Engineering Task Force i
     These addresses are not routable on the public internet.
 
 IP RANGES                                        TOTAL IP
+```
 
 1.) 10.0.0.0/8-                                1.6 CRORES IP
-    10.255.255.255/8                         
-
+    10.255.255.255/8 
+```                        
+```
 2.) 172.16.0.0/12-                              10 LAKHS IP
     172.31.255.255
-
+```
+```
 3.) 192.168.0.0/16                             65 THOUSAND IP
     192.168.255.255
+```
+
 
 FIRST IP = NETWORK IP
 
