@@ -10,6 +10,21 @@
 
 ## Creating the Inspect-policy to the hub-group for the hub_compartment.
 Give **Name **and **Description** and select **hub_compartment** from **Compartment list**
+<img width="879" height="368" alt="image" src="https://github.com/user-attachments/assets/ac7f1c9a-68ae-4aca-9baa-ccbbf8996ca9" />
+
+Click on **policy builder** and click on **show Manual Editor** and write the policy and Click on** CREATE**
+<img width="1332" height="609" alt="image" src="https://github.com/user-attachments/assets/42e5d4bb-1707-4316-8bcd-438079ec8634" />
+
+## Creating the Read-policy to the hub-group for the hub_compartment.
+Give **Name **and **Description** and select **hub_compartment** from **Compartment list**
+<img width="1341" height="528" alt="image" src="https://github.com/user-attachments/assets/2a494f9d-2bf3-42b7-b48f-64b7fc31f344" />
+
+## Creating the Use-policy to the hub-group for the hub_compartment.
+Give **Name **and **Description** and select **hub_compute_storage_compartment** from **Compartment list**
+
+
+
+
 
 
 
