@@ -2,4 +2,4 @@
 ### A policy in OCI is a document that defines permissions and controls users access to cloud resources.
 
 # Now we will Learn how to create a policy...
-### Firstly sign in to the **OCI console** > Click on** Navigation Menu** (On Rightside of Screen) > scroll Down and Open **Identity & Security** > click on **POLICIES**.
+### Firstly (sign) in to the (**OCI console**) > Click on _Navigation Menu_ (On Rightside of Screen) > scroll Down and Open (**Identity & Security**) > click on (**POLICIES**).
