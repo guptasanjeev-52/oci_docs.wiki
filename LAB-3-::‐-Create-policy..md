@@ -17,10 +17,23 @@ Click on **policy builder** and click on **show Manual Editor** and write the po
 
 ## Creating the Read-policy to the hub-group for the hub_compartment.
 Give **Name **and **Description** and select **hub_compartment** from **Compartment list**
-<img width="1341" height="528" alt="image" src="https://github.com/user-attachments/assets/2a494f9d-2bf3-42b7-b48f-64b7fc31f344" />
+<img width="1325" height="538" alt="image" src="https://github.com/user-attachments/assets/88a4aabc-88f1-4f57-be8f-194258d5bdeb" />
 
 ## Creating the Use-policy to the hub-group for the hub_compartment.
 Give **Name **and **Description** and select **hub_compute_storage_compartment** from **Compartment list**
+<img width="1335" height="574" alt="image" src="https://github.com/user-attachments/assets/11aeab0f-c171-4fc3-b487-48620ec2ec71" />
+
+## Creating the Manage-policy to the hub-group for the hub_compartment.
+Give **Name **and **Description** and select **hub_network_compartment** from **Compartment list**
+<img width="1352" height="541" alt="image" src="https://github.com/user-attachments/assets/848d9f0a-77c3-4b46-94d0-57854b6ef6bf" />
+
+# THANKYOU!
+
+
+
+
+
+
 
 
 
