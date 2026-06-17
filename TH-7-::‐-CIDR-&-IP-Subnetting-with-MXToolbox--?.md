@@ -34,6 +34,22 @@ CLICK ON DROPDOWN MENU...
 Now we will click on **/28 16 IPs**
 <img width="934" height="456" alt="image" src="https://github.com/user-attachments/assets/6fae1036-5233-4544-abae-1c9ce29ead0d" />
 
+Spliting (**subnet into subnets**)
+
+### First Network 10.0.0.0/24
+<img width="875" height="448" alt="image" src="https://github.com/user-attachments/assets/18271248-e75a-4478-9853-cdb95e9fc4aa" />
+
+
+### second Network 10.0.1.0/24
+<img width="949" height="458" alt="image" src="https://github.com/user-attachments/assets/c4993933-3c6a-47f2-a3cf-54e73a900e70" />
+
+## There are 255 networks in this subnets
+### 10.0.0.0/24 , 10.0.1.0/24 , 10.0.2.0/24 , 10.0.3.0/24 , 10.0.4.0/24 , 10.0.5.0/24 
+     each Network consist of 255 IPs
+
+# THANKYOU!
+
+
 
 
 
