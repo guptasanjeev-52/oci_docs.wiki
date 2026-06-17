@@ -18,4 +18,10 @@ CIDR is a flexible and efficient IP addressing technique that allows networks to
 # IP SUBNETTING...
 **IP Subnetting** is a networking technique used to split a large network into smaller subnetworks. It helps in better IP address management, improves network performance, increases security, and allows efficient use of available IP addresses. It is widely used in enterprise networks, data centers, and cloud environments.
 
-## IP Subnetting with MXTOOLbox..
+## IP Subnetting with MXTOOLbox...
+
+OPEN This Website and in search bar give RFC 1918 Private IP...
+```
+10.0.0.0
+```
+https://mxtoolbox.com/subnetcalculator.aspx?utm_term=&utm_campaign=RTB+-+DNS+-+Generic&utm_source=adwords&utm_medium=ppc&hsa_acc=2278553980&hsa_cam=41004560&hsa_grp=79684886794&hsa_ad=374941821534&hsa_src=g&hsa_tgt=aud-532727837993:dsa-797041639673&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=41004560&gbraid=0AAAAAD_qKmehhY7a5uGU01MvbfPD8oct3&gclid=CjwKCAiA3L_JBhAlEiwAlcWO50zd9hvbZlEIplkug4ylpSODdKAYWforWDe_4yfQd8ajgziehB79qxoC2EAQAvD_BwE
