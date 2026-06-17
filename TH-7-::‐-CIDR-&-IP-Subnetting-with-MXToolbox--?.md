@@ -25,3 +25,16 @@ OPEN This Website and in search bar give RFC 1918 Private IP...
 10.0.0.0
 ```
 https://mxtoolbox.com/subnetcalculator.aspx?utm_term=&utm_campaign=RTB+-+DNS+-+Generic&utm_source=adwords&utm_medium=ppc&hsa_acc=2278553980&hsa_cam=41004560&hsa_grp=79684886794&hsa_ad=374941821534&hsa_src=g&hsa_tgt=aud-532727837993:dsa-797041639673&hsa_kw=&hsa_mt=&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=41004560&gbraid=0AAAAAD_qKmehhY7a5uGU01MvbfPD8oct3&gclid=CjwKCAiA3L_JBhAlEiwAlcWO50zd9hvbZlEIplkug4ylpSODdKAYWforWDe_4yfQd8ajgziehB79qxoC2EAQAvD_BwE
+
+<img width="971" height="489" alt="image" src="https://github.com/user-attachments/assets/adf95388-b711-4866-91b2-ed482cd6322c" />
+
+CLICK ON DROPDOWN MENU...
+<img width="366" height="535" alt="image" src="https://github.com/user-attachments/assets/e5f7c061-0e2f-46d2-9258-69be919244bc" />
+
+Now we will click on **/28 16 IPs**
+<img width="934" height="456" alt="image" src="https://github.com/user-attachments/assets/6fae1036-5233-4544-abae-1c9ce29ead0d" />
+
+
+
+
+
