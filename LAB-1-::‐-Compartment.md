@@ -33,9 +33,11 @@
                                **APPLICATION and SERVICES**.
                               A compartment dedicated to a particular application and its Resources.
 
-<img width="1328" height="622" alt="image" src="https://github.com/user-attachments/assets/a7ca1f68-f248-4e6b-89a7-ebed740861ce" />
+<img width="1357" height="578" alt="image" src="https://github.com/user-attachments/assets/53c95833-3966-4bfc-8cfe-668b5b73b269" />
 
-<img width="1327" height="423" alt="image" src="https://github.com/user-attachments/assets/322814da-e7f1-4a68-81ef-dc5ac2abe1a5" />
+<img width="994" height="595" alt="image" src="https://github.com/user-attachments/assets/1d9471e6-d8ab-47e3-a04e-a6b9499ade86" />
+
+<img width="1296" height="457" alt="image" src="https://github.com/user-attachments/assets/78b25660-e00f-4c7e-897e-3ed6ec05c427" />
 
 ## SERVICE COMPARTMENT::- The Service compartment defferntiate (seprate) the particular services on the Basis of
                                **COMPUTE and STORAGE**.
