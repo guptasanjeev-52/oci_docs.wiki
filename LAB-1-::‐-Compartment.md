@@ -46,10 +46,7 @@
 
 <img width="1344" height="516" alt="image" src="https://github.com/user-attachments/assets/c0b1a45d-1062-42d9-b7a5-79a78324cd2f" />
 
-<img width="1096" height="548" alt="image" src="https://github.com/user-attachments/assets/44911429-4fca-46e1-8a55-e91752adc85b" />
-
-
-# THANKYOU!
+ THANKYOU!
 
 
 
