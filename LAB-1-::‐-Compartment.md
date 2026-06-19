@@ -42,7 +42,6 @@
 ## SERVICE COMPARTMENT::- The Service compartment defferntiate (seprate) the particular services on the Basis of
                                **COMPUTE and STORAGE**.
                               A compartment is Managed by Oracle to Support Cloud Services and Internal Operations.
-
 ## HUB COMPARTMENTS.
 
 <img width="1344" height="516" alt="image" src="https://github.com/user-attachments/assets/c0b1a45d-1062-42d9-b7a5-79a78324cd2f" />
