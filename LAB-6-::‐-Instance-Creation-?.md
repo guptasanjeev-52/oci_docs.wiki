@@ -44,7 +44,13 @@
                                 can use the servers (At the time instantly you can't take the services instantly)
                                (ex:- Business grow gradually ,industries face problems if they can't get the services instantly.) 
 
-4.) **Dedicated Host** ::-     
+4.) **Dedicated Host** ::- we will be Assigned by the Entire server...(It contains 200/300 CPUs , 20-30 GB memory) Big Giant server ( It's very Costly)     
+                           Only used by the BIG Industries/Organization. 
+
+5.) **Compute Cluster** ::- It's n NEW option , Not used Mostly (Right Now) also , they have good CPUs and Large Memories/Advance kind of Hardwares.
+                            It's growing gradually (It can be used by After Few years..) **IT's Very Costly Also.**
+
+
                                  
      
 
