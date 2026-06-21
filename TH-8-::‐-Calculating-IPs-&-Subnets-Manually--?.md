@@ -15,7 +15,7 @@ EX ::- 0.0.0.0    then again it will start from
 ```
 **Always Calculation is done from Right to Left...**
 
-### Calculting Subnets...
+### Calculting Subnets (Freezing)...
 
 **Step 1: Find the Subnet Mask**
 
