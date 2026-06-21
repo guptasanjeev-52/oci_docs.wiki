@@ -16,3 +16,6 @@
 4.) Visualizing system designs.
 5.) Preparing technical assignments and presentations.
 
+<img width="1347" height="671" alt="image" src="https://github.com/user-attachments/assets/526dee67-a60b-4cdf-ad03-4a6ebe3a90d2" />
+
+
