@@ -9,5 +9,11 @@ EX ::- 0.0.0.0    then again it will start from
          till           till           till
        0.0.0.255     0.0.1.255       0.0.2.255
 ```
+## calculating the IP.
+```
+2⁰ = 1 / 2¹ = 2 / 2² = 4 / 2³ = 8 / 2⁴ = 16 / 2⁵ = 32 / 2⁶ = 64 / 2⁷ = 128 / 2⁸ = 256  
+```
+
+
 
        
