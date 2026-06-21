@@ -13,6 +13,9 @@ EX ::- 0.0.0.0    then again it will start from
 ```
 2⁰ = 1 / 2¹ = 2 / 2² = 4 / 2³ = 8 / 2⁴ = 16 / 2⁵ = 32 / 2⁶ = 64 / 2⁷ = 128..[(0 + 1 = 1) , (0 + 0 = 0) , (1 + 1 = 10)]
 ```
+**Always Calculation is done from Right to Left...**
+
+
 
 
 
