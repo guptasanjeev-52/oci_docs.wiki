@@ -85,7 +85,7 @@ THEN,
 
 ### SSH KEYS ::- In this you will Get a Pair of Key which Help to Login into the Servers.( At the first time we have to create it Compulsorily)
                 In this there are two keys PUBLIC | PRIVATE Key. (Both are required to login the server)
-                  Both Keys are different to each Other..known As a **SYMETRIC KEYS**
+                  Both Keys are different to each Other..known As ** A SYMETRIC KEYS**
 
 <img width="969" height="449" alt="image" src="https://github.com/user-attachments/assets/a8aa3acd-c108-4e6f-ad4e-5ab83abdd747" />
 
