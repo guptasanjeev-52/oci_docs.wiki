@@ -46,6 +46,17 @@ COPY ONLY THE (** PUBLIC IP **) which is provided next to instance name and** pa
 
 <img width="658" height="323" alt="image" src="https://github.com/user-attachments/assets/e748b5d6-ddd1-4223-8ceb-dc4ab9d9d64e" />
 
+### Now we will open the cloud INSTANCE page and Get the Username to login....
+
+<img width="691" height="591" alt="image" src="https://github.com/user-attachments/assets/0fb2fae5-56cf-45f3-a8e8-401942e20c2c" />
+
+### proceed and Give the Username....
+
+<img width="532" height="150" alt="image" src="https://github.com/user-attachments/assets/d3b75aed-0de0-4454-acf5-811586e97515" />
+
+
+
+
 
 
 
