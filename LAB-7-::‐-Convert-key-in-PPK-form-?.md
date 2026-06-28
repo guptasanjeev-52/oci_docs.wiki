@@ -1,4 +1,4 @@
-## When we download a private SSH key it gets downloaded in the .key (PEM) format but for authentication to login to our instance using PuTTY we need private key in the .ppk (PuTTY Private Key) format. To change private key format to use with PuTTY we need PuTTYgen which is PuTTY Key Generator application.
+## STEP BY STEP WE WILL LEARN TO CONVERT A KEY INTO A PPK FORMAT...
 
 ### Firstly Download Puttygen app in your Laptop..
 
