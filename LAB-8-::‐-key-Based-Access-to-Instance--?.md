@@ -54,6 +54,13 @@ COPY ONLY THE (** PUBLIC IP **) which is provided next to instance name and** pa
 
 <img width="532" height="150" alt="image" src="https://github.com/user-attachments/assets/d3b75aed-0de0-4454-acf5-811586e97515" />
 
+### server Working successfully...
+
+<img width="641" height="285" alt="image" src="https://github.com/user-attachments/assets/c0c95c8c-e34c-45b9-beea-a6b2743f41d0" />
+
+# THANKYOU!
+
+
 
 
 
