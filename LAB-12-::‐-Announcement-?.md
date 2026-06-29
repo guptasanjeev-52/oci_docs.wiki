@@ -8,6 +8,8 @@
 
 <img width="1350" height="624" alt="image" src="https://github.com/user-attachments/assets/6778c8eb-bfdd-4d80-8c5e-0dcb1e771af0" />
 
+<img width="700" height="276" alt="image" src="https://github.com/user-attachments/assets/5d397257-08be-40d2-b165-8c4904ece949" />
+
 ### Live status of All systems operational...
 
 <img width="1280" height="628" alt="image" src="https://github.com/user-attachments/assets/fb492144-aff9-4d3a-909b-4860e4497cc1" />
