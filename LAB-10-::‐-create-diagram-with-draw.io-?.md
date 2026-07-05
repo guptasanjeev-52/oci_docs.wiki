@@ -10,6 +10,9 @@
 
 ## [Region AD and FD](https://github.com/guptasanjeev-52/oci_docs/wiki/TH-4::%E2%80%90-Difference-Between-Region-AD-&-FD%3F)
 
+<img width="531" height="494" alt="image" src="https://github.com/user-attachments/assets/ea567fbe-2590-4869-ac85-45e0ed71f27c" />
+
+
 
 
 
