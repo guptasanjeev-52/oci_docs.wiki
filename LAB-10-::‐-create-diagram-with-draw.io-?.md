@@ -8,7 +8,9 @@
 
 <img width="462" height="506" alt="image" src="https://github.com/user-attachments/assets/84284c48-5236-4e18-a5c2-1163b0bb5e31" />
 
-## [Region AD and FD]
+## [Region AD and FD](https://github.com/guptasanjeev-52/oci_docs/wiki/TH-4::%E2%80%90-Difference-Between-Region-AD-&-FD%3F)
+
+
 
 
 
