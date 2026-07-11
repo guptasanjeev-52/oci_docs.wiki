@@ -96,6 +96,8 @@ bootloader configuration: tells the bootloader where the kernel is and what opti
 
 ### 19.) /run: It stores runtime state data for running background application's and system services in RAM and mount it as tmpfs in this directory.
 
+***
+
 ## MAINTAINENCE OF FILE SYSTEM...
 
 #### Among all above file systems we can only do maintenance operations in below file systems
