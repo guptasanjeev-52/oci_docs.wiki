@@ -102,6 +102,50 @@ bootloader configuration: tells the bootloader where the kernel is and what opti
 
 #### Among all above file systems we can only do maintenance operations in below file systems
 
+1.) /home
+
+<img width="556" height="168" alt="image" src="https://github.com/user-attachments/assets/765f765c-df73-4184-bf81-b95be03fedef" />
+
+2.) /tmp
+
+<img width="538" height="167" alt="image" src="https://github.com/user-attachments/assets/d9de8bf0-9516-4b41-84ad-39e82b9b7f23" />
+
+3.) /var: we only do maintenance of log & tmp file.
+
+<img width="509" height="322" alt="image" src="https://github.com/user-attachments/assets/a87d6f8d-a53a-4c8a-ba26-03bd1b0747d9" />
+
+<img width="551" height="438" alt="image" src="https://github.com/user-attachments/assets/1949e1cd-7f1c-46f1-8169-120273fe2d57" />
+
+* ) last 10 lines of log file in secure
+```
+tail secure
+```
+<img width="536" height="290" alt="image" src="https://github.com/user-attachments/assets/fb80ab43-be6b-4177-83c8-83e7f6da9d5a" />
+
+* ) last 100 lines of log file in secure
+```
+ tail -n 100 secure
+```
+<img width="552" height="438" alt="image" src="https://github.com/user-attachments/assets/adc6ab43-16fd-455c-97fc-6494ea514a42" />
+
+(Note : In log file system we only do maintenance of old backup files in secure and messages under /var.)
+
+<img width="553" height="433" alt="image" src="https://github.com/user-attachments/assets/9c00807c-d383-4ae3-a218-47ba220b0664" />
+
+### For removing backup files in secure/messages...
+```
+rm -rf secure.bkp01012024
+```
+<img width="547" height="432" alt="image" src="https://github.com/user-attachments/assets/15651492-65d7-4834-aeb1-23cac827f08e" />
+
+#### FILE DELETED.
+
+# THANKYOU!
+
+
+
+
+
 
 
 
