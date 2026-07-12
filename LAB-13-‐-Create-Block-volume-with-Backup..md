@@ -1,6 +1,6 @@
 # BLOCK VOLUME...
 ### Block volume is a virtual hard disk (Storage) that you can attach to a compute instance (virtual machine) to store your Data.
-       Just like we connect an EXTERNAL HARD DRIVE to the computer to STORE FILES, in OCI you can attach a BLOCK VOLUME to a COMPUTE INSTANCE to store data, applications, databases and Backups.
+Just like we connect an EXTERNAL HARD DRIVE to the computer to STORE FILES, in OCI you can attach a BLOCK VOLUME to a COMPUTE INSTANCE to store data, applications, databases and Backups.
 
 1.) It stores files and Data.
 2.) It can be ATTACHED or DETACHED from a compute instance.
