@@ -1,6 +1,6 @@
 # BLOCK VOLUME...
 ### Block volume is a virtual hard disk (Storage) that you can attach to a compute instance (virtual machine) to store your Data.
-Just like we connect an EXTERNAL HARD DRIVE to the computer to STORE FILES, in OCI you can attach a BLOCK VOLUME to a COMPUTE INSTANCE to store data, applications, databases and Backups.
+Just like we connect an EXTERNAL HARD DRIVE to the computer to STORE FILES, in OCI you can attach a BLOCK VOLUME to a COMPUTE INSTANCE to store data, applications, databases and Backups (ROM OF THE COMPUTER).
 
 1.) It stores files and Data.
 
@@ -18,4 +18,73 @@ Just like we connect an EXTERNAL HARD DRIVE to the computer to STORE FILES, in O
 ```
 STORAGE >>>  BLOCK VOLUMES.
 ```
+<img width="626" height="522" alt="image" src="https://github.com/user-attachments/assets/39ba0ca1-7ffb-478d-be3f-d2fd5d4681a8" />
+
+1.) On the Block volumes page click Create block volume...
+
+<img width="872" height="268" alt="image" src="https://github.com/user-attachments/assets/a04a1c44-c9b9-4abf-9ea0-2c8115a49509" />
+
+2.) Page is opened Give a Name and Select the compartment...
+
+<img width="907" height="464" alt="image" src="https://github.com/user-attachments/assets/3ffa52d3-7112-4d24-8980-3e74c37e54d6" />
+
+3.) From the Availability domain dropdown select the same AD in which your compute instance resides...
+
+<img width="866" height="194" alt="image" src="https://github.com/user-attachments/assets/bd244b6f-4090-42df-9e32-5edf46230111" />
+
+4.) In the Volume size and performance section there are two options Default and Custom to customize the block volume select Custom which takes two inputs Volume size (in GB) and VPUs type.
+
+**Default**..
+
+<img width="512" height="391" alt="image" src="https://github.com/user-attachments/assets/847a6931-a48f-4a6d-9076-8a15f9cf67f7" />
+
+**Custom**..
+
+Volume size (in GB): ranges from 50 GB to 32 TB and volume performance varies with volume size
+
+<img width="927" height="235" alt="image" src="https://github.com/user-attachments/assets/30eee05f-d1e8-41ce-b5cd-9b276515c6a3" />
+
+6.) Target volume performance: Represented in VPU (Volume Performance Unit) select a preferred option from the VPUs type dropdown or enable Performance based auto-tune which dynamically adjust the volume performance between VPUs specified for default and maximum.
+
+<img width="838" height="400" alt="image" src="https://github.com/user-attachments/assets/913761e3-99f2-4e12-85e4-c05dc4e74f18" />
+
+<img width="956" height="329" alt="image" src="https://github.com/user-attachments/assets/54defbf7-e2e6-416d-99c7-c9355da351cc" />
+
+7.) Choose backup policy...
+
+<img width="925" height="130" alt="image" src="https://github.com/user-attachments/assets/781c966b-6e10-41e5-ba66-d0eebd301ba7" />
+
+**GOLD POLICY** ::- HIGHLY CHOOSED/APPLICABLE.
+
+<img width="1333" height="280" alt="image" src="https://github.com/user-attachments/assets/7f8c0fc1-2c7f-4334-bcad-14239005272a" />
+
+**SILVER POLICY** ::-
+
+<img width="1293" height="288" alt="image" src="https://github.com/user-attachments/assets/997684bf-61af-4bee-8234-e116ba18df45" />
+
+**BRONZE POLICY** ::-
+
+<img width="1261" height="264" alt="image" src="https://github.com/user-attachments/assets/a0229268-4b83-4ce3-b8a5-6c3a5e8f041a" />
+
+8.) In the Cross ad/region replication section you can enable it and you can select region, AD, type Volume replica name, and select encryption from the sub section Cross region replica encryption but to access this replica you must have an instance in same region/AD. Instead of relying on tradition backups you can create up-to-date standby replicas for disaster recovery, geographical migrations, or business expansion but only if you are subscribed to multi-region then only you can replicate over other region.
+
+<img width="957" height="370" alt="image" src="https://github.com/user-attachments/assets/585852fe-117c-4029-bec3-e9f62eb6256e" />
+
+<img width="1346" height="233" alt="image" src="https://github.com/user-attachments/assets/ab7e2a17-4f91-4127-8e61-cd4eb1342e66" />
+
+<img width="1317" height="243" alt="image" src="https://github.com/user-attachments/assets/adef3c7c-1172-46c8-a4b2-a5e430bd4afc" />
+
+9.) Finally click on Create block volume...
+
+<img width="477" height="118" alt="image" src="https://github.com/user-attachments/assets/9ee356b0-aa54-48d9-9cd7-6ace1afacd37" />
+
+**CREATED SUCCESSFULLY**...
+
+<img width="1291" height="210" alt="image" src="https://github.com/user-attachments/assets/3e87d2c3-9342-4b19-83dd-2c3c2855635e" />
+
+
+
+
+
+
 
