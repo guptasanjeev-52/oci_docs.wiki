@@ -82,9 +82,23 @@ Volume size (in GB): ranges from 50 GB to 32 TB and volume performance varies wi
 
 <img width="1291" height="210" alt="image" src="https://github.com/user-attachments/assets/3e87d2c3-9342-4b19-83dd-2c3c2855635e" />
 
+***
+## Attach Block Volume to an Instance in OCI...
+```
+BURGER MENU >>> STORAGE >>>  BLOCK VOLUMES
+```
+1.) Select the Right Compartment in which you have Created the Block Volume...
 
+<img width="750" height="332" alt="image" src="https://github.com/user-attachments/assets/0e56e04f-b1ac-41ed-ba5c-ac0c54b24da7" />
 
+2.) Click on the block volume Name...
 
+<img width="147" height="87" alt="image" src="https://github.com/user-attachments/assets/6f3eb502-f094-44a1-9149-15e29b7c7b16" />
 
+<img width="1331" height="525" alt="image" src="https://github.com/user-attachments/assets/b43552dc-e35e-48a3-9faa-6fca399ea41b" />
+
+3.) Click on the ATTACHED INSTSANCES..
+
+<img width="171" height="65" alt="image" src="https://github.com/user-attachments/assets/f06e0c00-4fc8-492f-aba5-29fd63addf70" />
 
 
