@@ -192,8 +192,11 @@ lsblk
 
 **Format the disk with fdisk /dev/sdb command, and type m for help**
 ```
+sudo -i
 fdisk /dev/sdb
 ```
+
+
 
 
 
