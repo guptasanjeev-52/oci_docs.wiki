@@ -109,7 +109,28 @@ BURGER MENU >>> STORAGE >>>  BLOCK VOLUMES
 
 <img width="1064" height="327" alt="image" src="https://github.com/user-attachments/assets/c9cf4d7d-5389-41e7-b616-d22471c54501" />
 
-6.) Select the INSTANCE.
+6.) Select the INSTANCE..
+
+<img width="1075" height="514" alt="image" src="https://github.com/user-attachments/assets/5f1bbc67-f143-45c7-82bd-73dd283b71c6" />
+
+7.) Click Attach and it will ask you to run the block volume's ISCSI Command...
+
+<img width="233" height="99" alt="image" src="https://github.com/user-attachments/assets/5bdd8ec2-2fb4-40aa-b297-d942d51dc1c4" />
+
+<img width="643" height="375" alt="image" src="https://github.com/user-attachments/assets/8e14abeb-d4fb-4368-9d3c-45d368dc3b73" />
+
+***
+## Attach Block Volume to an Instance via PuTTY
+
+<img width="637" height="319" alt="image" src="https://github.com/user-attachments/assets/07900e2d-4e5c-483d-a111-1ffb317ee3e2" />
+
+1.) Firstly , Open the PuTTY CONFIGURATION and check existing volumes in the server using lsblk (list block devices) this displays detailed information about all available storage devices...
+```
+lsblk
+```
+<img width="536" height="222" alt="image" src="https://github.com/user-attachments/assets/2f04622f-898c-4852-8750-170696ca84c1" />
+
+
 
 
 
