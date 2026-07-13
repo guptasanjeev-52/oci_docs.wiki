@@ -101,6 +101,17 @@ BURGER MENU >>> STORAGE >>>  BLOCK VOLUMES
 
 <img width="171" height="65" alt="image" src="https://github.com/user-attachments/assets/f06e0c00-4fc8-492f-aba5-29fd63addf70" />
 
+4.) Selecting the Attachment type...
+
+<img width="1099" height="261" alt="image" src="https://github.com/user-attachments/assets/da6c3761-8ef4-4a74-806d-3b043a5f3553" />
+
+5.) Selecting the Access type...
+
+<img width="1064" height="327" alt="image" src="https://github.com/user-attachments/assets/c9cf4d7d-5389-41e7-b616-d22471c54501" />
+
+6.) Select the INSTANCE.
+
+
 
 
 
