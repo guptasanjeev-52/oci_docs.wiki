@@ -217,6 +217,73 @@ pvcreate /dev/sdb1
 ```
 pvdisplay /dev/sdb1
 ```
+<img width="525" height="152" alt="image" src="https://github.com/user-attachments/assets/549ee1d4-e8cc-41ca-94ae-5c10ee816c2f" />
+
+3.) Create a Volume Group (VG)
+
+ ** Create VG using vgcreate vg_u01 /dev/sdb1**
+```
+vgcreate vg_u01 /dev/sdb1
+```
+<img width="513" height="41" alt="image" src="https://github.com/user-attachments/assets/61643b6a-b4ea-4ab9-8ced-c64b0909a724" />
+
+**Verify VG creation using vgdisplay vg_u01 which also display number of Physical Extent (PE)**
+```
+vgdisplay vg_u01
+```
+<img width="584" height="253" alt="image" src="https://github.com/user-attachments/assets/8322675f-10bd-4c72-8fa4-828a077e1790" />
+
+4.) Create a **Logical Volume (LV)** and map it to our **Volume Group (VG)**
+```
+lvcreate -l 12799 -n lv_u01 vg_u01
+```
+
+  ** -l 12799: Specifies the size of the logical volume in Logical Extents (LE)**
+   **-n lv_u01: The name flag**
+
+<img width="560" height="28" alt="image" src="https://github.com/user-attachments/assets/db03a8ba-454b-49fb-83f0-5bd5c74319b0" />
+
+Here the number 12799 represent the number of Physical Extent (PE) in vg_u01. Each extent is typically 4MB, so this coluld create a LV of approximately 49.99GB (12799 extents * 4MB per extent).
+To check the size of created LV run lsblk
+
+<img width="565" height="148" alt="image" src="https://github.com/user-attachments/assets/ccb1a75a-9437-4dfa-acee-5fbc67e64046" />
+
+```
+ls -l /dev/mapper/vg_u01-lv_u01
+```
+<img width="606" height="38" alt="image" src="https://github.com/user-attachments/assets/cf3147f6-cb13-40cd-8256-8c5cc542dfd2" />
+
+**Logical volume is created inside our volume group.**
+
+5.) Format this LV using a file system...
+
+```
+mkfs.ext4 /dev/mapper/vg_u01-lv_u01
+```
+<img width="626" height="174" alt="image" src="https://github.com/user-attachments/assets/f6867ffa-9f6e-4a1c-8d6a-4f0cee0ba820" />
+
+6.) Create a directory and mount the ext4 file system LV...
+
+```
+mkdir /u01
+lsblk
+```
+<img width="616" height="160" alt="image" src="https://github.com/user-attachments/assets/39b4addf-c786-44c5-b5d8-ac9d9bc1f57a" />
+
+```
+mount -t ext4 /dev/mapper/vg_u01-lv_u01 /u01
+df -h
+```
+<img width="622" height="190" alt="image" src="https://github.com/user-attachments/assets/91c00d47-bedc-4869-908e-79a7a9dd9c07" />
+
+Now , we can see the LV is mounted at newly created mount point /u01...
+
+***
+
+## Mounting Block Volumes Permanently...
+
+
+
 
 
 
