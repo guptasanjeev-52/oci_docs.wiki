@@ -304,7 +304,7 @@ Use mount -a command (or mount --all) to mount all filesystems defined in the sy
 
 <img width="624" height="193" alt="image" src="https://github.com/user-attachments/assets/28e3e623-b427-4899-8ea9-7aeb6faeb4fc" />
 
-
+# THANKYOU!
 
 
 
