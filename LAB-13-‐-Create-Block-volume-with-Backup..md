@@ -130,6 +130,71 @@ lsblk
 ```
 <img width="536" height="222" alt="image" src="https://github.com/user-attachments/assets/2f04622f-898c-4852-8750-170696ca84c1" />
 
+**sda is a disk inside which there are three partitions sda1, sda2, and sda3**
+
+2.) To attach or detach run iSCSI commands in PuTTY terminal and to view iSCSI commands locate the instance in the list of Attached instances for a volume and click on three dots actions menu in the right and click on iSCSI IPv4 commands & information...
+
+<img width="1265" height="380" alt="image" src="https://github.com/user-attachments/assets/8607c922-2d0c-40e3-9d3c-975825a989bc" />
+
+<img width="1280" height="283" alt="image" src="https://github.com/user-attachments/assets/9b543e4c-5e52-47fe-9b14-57e3b2c9cc25" />
+
+<img width="1075" height="464" alt="image" src="https://github.com/user-attachments/assets/35492c0e-578f-4a81-94b7-fa4667b348d4" />
+
+3.) To Attach a new block volume to an instance copy iSCSI attach command and paste into terminal....
+
+<img width="669" height="142" alt="image" src="https://github.com/user-attachments/assets/bd9b185f-19ea-471b-9ef9-6916d74a325d" />
+
+4.) Verify attachment using lsblk command and also run df -h to check if it's mounted and you will see it's not mounted..
+
+<img width="528" height="128" alt="image" src="https://github.com/user-attachments/assets/cac6a62b-f9fc-4d38-8b1e-f22e6e0a147a" />
+
+<img width="630" height="159" alt="image" src="https://github.com/user-attachments/assets/58ccedd6-469d-4345-b436-63e9ada581d0" />
+
+***
+## Mounting Block Volumes for Immediate Use...
+
+            +---------------------------+
+            |     Raw Block Device      |
+            |   (/dev/sdb, /dev/nvme1)  |
+            +-------------+-------------+
+                          |
+                          v
+            +---------------------------+
+            |     PV – Physical Volume  |
+            |  (LVM metadata + PEs)     |
+            +-------------+-------------+
+                          |
+                          v
+            +---------------------------+
+            |     VG – Volume Group     |
+            |  (Storage pool of PVs)    |
+            +-------------+-------------+
+                          |
+                          v
+            +---------------------------+
+            |     LV – Logical Volume   |
+            | (Flexible virtual disk)   |
+            +-------------+-------------+
+                          |
+                          v
+            +---------------------------+
+            |   Filesystem (ext4/xfs)   |
+            | (Organizes files/dirs)    |
+            +-------------+-------------+
+                          |
+                          v
+            +---------------------------+
+            |        Mount Point        |
+            |   (/data, /mnt/backup)    |
+            +---------------------------+
+
+1.) Create a new partition
+
+**Format the disk with fdisk /dev/sdb command, and type m for help**
+```
+fdisk /dev/sdb
+```
+
 
 
 
