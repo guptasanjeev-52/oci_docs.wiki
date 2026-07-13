@@ -195,6 +195,28 @@ lsblk
 sudo -i
 fdisk /dev/sdb
 ```
+<img width="600" height="130" alt="image" src="https://github.com/user-attachments/assets/f9a481ef-cbc1-4a4d-bccc-e1926e62392c" />
+
+<img width="479" height="24" alt="image" src="https://github.com/user-attachments/assets/2c3b28a8-1816-437e-80bf-2e75e87c8695" />
+
+<img width="518" height="460" alt="image" src="https://github.com/user-attachments/assets/50e45420-96ab-459e-8021-e0c517b77d4c" />
+
+*) Type n to create new partition then it will ask few values leave all to default and just click enter finaly you will see a message Created a new partition ... then type w and click enter...
+
+<img width="619" height="235" alt="image" src="https://github.com/user-attachments/assets/989630e6-f35c-4543-90e8-3f725271de24" />
+
+2.) Create a Physical Volume (PV)
+
+  ** Create PV using pvcreate /dev/sdb1**
+```
+pvcreate /dev/sdb1
+```
+<img width="538" height="52" alt="image" src="https://github.com/user-attachments/assets/63d07a42-b488-44b0-b331-b0071c6f7f31" />
+
+**Verify using pvdisplay /dev/sdb1**
+```
+pvdisplay /dev/sdb1
+```
 
 
 
