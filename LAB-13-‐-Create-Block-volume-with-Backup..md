@@ -282,6 +282,28 @@ Now , we can see the LV is mounted at newly created mount point /u01...
 
 ## Mounting Block Volumes Permanently...
 
+**It is important to permanently mount a volume in /etc/fstab or else after server reebot the temporarily mounted volume will be unmounted**
+
+```
+vi /etc/fstab
+```
+<img width="870" height="390" alt="image" src="https://github.com/user-attachments/assets/33fbfac4-9c14-4bea-9fa0-0c17ef4d7629" />
+
+**Here add /dev/mapper/vg_u01-lv_u01 /u01 ext4 defaults,_netdev,nofail 0 2 after the last line of fstab file and to write & quit type :wq**
+
+```
+/dev/mapper/vg_u01-lv_u01 /u01 ext4 defaults,_netdev,nofail 0 2
+```
+
+```
+:wq
+```
+<img width="878" height="669" alt="image" src="https://github.com/user-attachments/assets/89e89f70-894f-43da-af2f-dbc88c9516b1" />
+
+Use mount -a command (or mount --all) to mount all filesystems defined in the system's filesystem table (/etc/fstab) that are not already mounted. To verify reboot the server and use df -h command and see if the BV is automatically mounted or not.
+
+<img width="624" height="193" alt="image" src="https://github.com/user-attachments/assets/28e3e623-b427-4899-8ea9-7aeb6faeb4fc" />
+
 
 
 
