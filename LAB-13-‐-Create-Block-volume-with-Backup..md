@@ -10,7 +10,7 @@ Just like we connect an EXTERNAL HARD DRIVE to the computer to STORE FILES, in O
 
 4.) You can increase its size whenever needed.
 
-5.) One Instance can use Many Block Volumes but one block volume cannot be used for many block volumes.
+5.) One Instance can use Many Block Volumes but one block volume cannot be used by many Instances.
 
 ## CREATING BLOCK VOLUME...
 
