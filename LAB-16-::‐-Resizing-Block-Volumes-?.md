@@ -21,6 +21,13 @@ Burger Menu >>> Block Volumes
 
 <img width="608" height="368" alt="image" src="https://github.com/user-attachments/assets/0bb7f4ed-4606-4578-ad1b-94fe24012afb" />
 
+```
+sudo -i
+```
+```
+lsblk
+```
+
 <img width="652" height="205" alt="image" src="https://github.com/user-attachments/assets/3d6e1806-75fa-4452-a21d-88b138ac6586" />
 
 ### RUN the COMMAND in the putty Configuration (current size of the specific disk)...
