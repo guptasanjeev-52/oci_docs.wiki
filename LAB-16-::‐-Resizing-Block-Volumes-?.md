@@ -24,6 +24,7 @@ Burger Menu >>> Block Volumes
 <img width="652" height="205" alt="image" src="https://github.com/user-attachments/assets/3d6e1806-75fa-4452-a21d-88b138ac6586" />
 
 <img width="604" height="54" alt="image" src="https://github.com/user-attachments/assets/6d4ef77c-54b3-416c-a241-51c9a4c55815" />
+
 ```
 sudo dd iflag=direct if=/dev/oracleoci/oraclevd<paste device suffix here> of=/dev/null count=1
 echo "1" | sudo tee /sys/class/block/`readlink /dev/oracleoci/oraclevd<paste device suffix here> | cut -d'/' -f 2`/device/rescan
