@@ -23,6 +23,12 @@ Burger Menu >>> Block Volumes
 
 <img width="652" height="205" alt="image" src="https://github.com/user-attachments/assets/3d6e1806-75fa-4452-a21d-88b138ac6586" />
 
+### RUN the COMMAND in the putty Configuration (current size of the specific disk)...
+```
+lsblk -ap /dev/sdb | head -2
+```
+
+
 <img width="604" height="54" alt="image" src="https://github.com/user-attachments/assets/6d4ef77c-54b3-416c-a241-51c9a4c55815" />
 
 ```
