@@ -64,7 +64,9 @@ Burger menu >>> Compute >>> Instances >>> instance details >>> Monitoring >>> CP
 <img width="870" height="456" alt="image" src="https://github.com/user-attachments/assets/c263e6f5-8130-4b50-86bf-c7060123ce7f" />
 <img width="842" height="83" alt="image" src="https://github.com/user-attachments/assets/5761091d-af2e-4d54-8099-5a56a793ba72" />
 
+
 **3.) Fill up Trigger rule 1. **
+
 
 <img width="845" height="388" alt="image" src="https://github.com/user-attachments/assets/ee73a3aa-94ba-445c-9c88-ae0dea41503f" />
 
