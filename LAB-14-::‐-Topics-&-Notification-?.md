@@ -12,7 +12,9 @@ BURGER MENU >>> DEVELOPER SERVICES >>> NOTIFICATION.
     **A TOPIC is a place where OCI sends message to everyone who has subscribed to it...**
 
 **EX::- suppose you Create a Topic called " SERVER ALERTS ". If your server stops working , OCI sends a message to the SERVER ALERTS topic and everyone **
+
         **subscribed to that topic receives the Alert..**
+
 
 ### CREATING TOPIC 
 
