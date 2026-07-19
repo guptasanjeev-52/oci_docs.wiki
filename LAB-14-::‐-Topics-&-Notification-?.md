@@ -1,4 +1,4 @@
-# NOTIFICATION in OCI..
+# NOTIFICATION in (OCI)...
 
    ** A Notification is a message sent by OCI to inform users about an event , warning or status change..**
    **(Alert / Message ) that tells you something important has happened in your OCI Resources.**
