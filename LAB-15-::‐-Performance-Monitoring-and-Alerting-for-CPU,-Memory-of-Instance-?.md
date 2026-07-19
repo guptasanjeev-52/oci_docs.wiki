@@ -64,18 +64,31 @@ Burger menu >>> Compute >>> Instances >>> instance details >>> Monitoring >>> CP
 <img width="870" height="456" alt="image" src="https://github.com/user-attachments/assets/c263e6f5-8130-4b50-86bf-c7060123ce7f" />
 <img width="842" height="83" alt="image" src="https://github.com/user-attachments/assets/5761091d-af2e-4d54-8099-5a56a793ba72" />
 
-
 **3.) Fill up Trigger rule 1. **
 
-
 <img width="845" height="388" alt="image" src="https://github.com/user-attachments/assets/ee73a3aa-94ba-445c-9c88-ae0dea41503f" />
+<img width="1305" height="429" alt="image" src="https://github.com/user-attachments/assets/60c4cec0-eca4-44af-8b10-91f51d249cbf" />
 
+**4.) Fill up Define alarm notification. select (ALWAYS) ROOT COMPARTMENT.**
 
+<img width="914" height="473" alt="image" src="https://github.com/user-attachments/assets/fe08c482-1e62-4381-b0a3-ae90ac59e872" />
 
+**5.) Select group notification and Send formatted messages.**
 
+<img width="690" height="515" alt="image" src="https://github.com/user-attachments/assets/f074828b-a9c3-42fb-96f1-44ad6e598cd4" />
 
+**6.) Enable the Alarm and review the details and Create IT.**
 
+<img width="624" height="93" alt="image" src="https://github.com/user-attachments/assets/e03dc975-2a35-40b7-9e21-f87b4dc8a721" />
+<img width="1339" height="527" alt="image" src="https://github.com/user-attachments/assets/0c3e66a5-4a60-44a6-9661-2dd189534801" />
 
+**CREATED.**
+
+<img width="1326" height="550" alt="image" src="https://github.com/user-attachments/assets/fe2ab93b-4ff8-4fb3-a8d0-faa23f04e2fa" />
+
+<img width="1348" height="522" alt="image" src="https://github.com/user-attachments/assets/224e9ae6-02bc-40ce-8f82-a91cc87589f5" />
+
+## Creating Alarm for Memory Utilization.
 
 
 
