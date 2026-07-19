@@ -46,6 +46,25 @@ BURGER MENU >>> DEVELOPER SERVICES >>> NOTIFICATION.
 
 <img width="892" height="453" alt="image" src="https://github.com/user-attachments/assets/2e37f9f9-b8c4-4680-a89b-a77410d54b27" />
 
+<img width="181" height="60" alt="image" src="https://github.com/user-attachments/assets/bd8ad7a3-b2c9-462d-95f5-1c6ee297f25d" />
+
+### 4.) Now, confirm subscription on your Email id...
+
+<img width="1325" height="418" alt="image" src="https://github.com/user-attachments/assets/68e3d306-1095-49e3-a7d1-fa297fd1dfd5" />
+
+<img width="634" height="397" alt="image" src="https://github.com/user-attachments/assets/dc20c953-bec2-4353-a1ec-9b683f7ef590" />
+<img width="630" height="434" alt="image" src="https://github.com/user-attachments/assets/03746db3-e810-4975-98f2-fc1271d56bd9" />
+
+<img width="641" height="621" alt="image" src="https://github.com/user-attachments/assets/c7e98f3d-8467-4258-946e-9acd40fc8767" />
+
+### 5.) Subscription is created..
+
+<img width="1059" height="499" alt="image" src="https://github.com/user-attachments/assets/498c1666-7cf6-4c8e-855f-07f36d1124e9" />
+
+
+
+
+
 
 
 
