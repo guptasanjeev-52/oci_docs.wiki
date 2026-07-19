@@ -27,16 +27,13 @@ sudo -i
 ```
 lsblk
 ```
-
-<img width="652" height="205" alt="image" src="https://github.com/user-attachments/assets/3d6e1806-75fa-4452-a21d-88b138ac6586" />
+<img width="550" height="172" alt="image" src="https://github.com/user-attachments/assets/df4a1138-b1ba-4278-a4a3-7f31a0b9ec10" />
 
 ### RUN the COMMAND in the putty Configuration (current size of the specific disk)...
 ```
 lsblk -ap /dev/sdb | head -2
 ```
-
-
-<img width="604" height="54" alt="image" src="https://github.com/user-attachments/assets/6d4ef77c-54b3-416c-a241-51c9a4c55815" />
+<img width="597" height="39" alt="image" src="https://github.com/user-attachments/assets/ccacd537-a1c9-45df-9d8e-e57be49105b8" />
 
 ```
 sudo dd iflag=direct if=/dev/oracleoci/oraclevd<paste device suffix here> of=/dev/null count=1
@@ -47,10 +44,17 @@ echo "1" | sudo tee /sys/class/block/`readlink /dev/oracleoci/oraclevd<paste dev
 ```
 sudo dd iflag=direct if=/dev/sdb of=/dev/null count=1
 ```
+<img width="614" height="63" alt="image" src="https://github.com/user-attachments/assets/28604a9a-15bd-408b-856d-bd1fbddeeeaf" />
+
 ```
 echo "1" | sudo tee /sys/class/block/sdb/device/rescan
 ```
+<img width="610" height="35" alt="image" src="https://github.com/user-attachments/assets/b6eea039-1237-4720-b10b-239cf7c7c2f2" />
 
+```
+lsblk
+```
+<img width="606" height="124" alt="image" src="https://github.com/user-attachments/assets/ee94be91-34dc-4115-8517-bba53ada91e0" />
 
 
 
