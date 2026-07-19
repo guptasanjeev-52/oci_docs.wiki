@@ -51,10 +51,25 @@ echo "1" | sudo tee /sys/class/block/sdb/device/rescan
 ```
 <img width="610" height="35" alt="image" src="https://github.com/user-attachments/assets/b6eea039-1237-4720-b10b-239cf7c7c2f2" />
 
+### Then run lsblk command to check disk size is increased or not
+
 ```
 lsblk
 ```
 <img width="606" height="124" alt="image" src="https://github.com/user-attachments/assets/ee94be91-34dc-4115-8517-bba53ada91e0" />
+
+```
+lsblk -ap /dev/sdb | head -2
+```
+### Here we can see disk size is increased...
+
+<img width="542" height="53" alt="image" src="https://github.com/user-attachments/assets/8477f6e3-b5ac-428e-90d2-7ebc057de85f" />
+
+### But logical volume is still not increased
+
+
+
+
 
 
 
