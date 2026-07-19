@@ -32,6 +32,21 @@ BURGER MENU >>> DEVELOPER SERVICES >>> NOTIFICATION.
 
 <img width="1337" height="492" alt="image" src="https://github.com/user-attachments/assets/5c291961-881e-424b-b6b7-794bba3ec582" />
 
+## Creating Subscription..
+
+### 1.) On the Notifications page navigate to Subscriptions section and click Create subscription
+
+<img width="936" height="475" alt="image" src="https://github.com/user-attachments/assets/56233a5d-8ecc-48c8-99a9-d34116d9ec43" />
+
+### 2.) On the Create subscription page select Subscription topic
+
+<img width="925" height="298" alt="image" src="https://github.com/user-attachments/assets/61c51859-4ddf-415c-8d10-580407c73127" />
+
+### 3.) Select Protocol and fill up...(Click Create at the bottom)
+
+<img width="892" height="453" alt="image" src="https://github.com/user-attachments/assets/2e37f9f9-b8c4-4680-a89b-a77410d54b27" />
+
+
 
 
 
