@@ -88,7 +88,28 @@ Burger menu >>> Compute >>> Instances >>> instance details >>> Monitoring >>> CP
 
 <img width="1348" height="522" alt="image" src="https://github.com/user-attachments/assets/224e9ae6-02bc-40ce-8f82-a91cc87589f5" />
 
-## Creating Alarm for Memory Utilization.
+***
+
+## when you receive notication regarding high utilization?
+   
+   **Firstly watch the matrics... or immediately you can increase the NO.of CPU's and Memory of INSTANCE..**
+```
+Burger menu >>> Compute >>> Instances >>> instance details >>> Actions >>> More actions >>> Edit
+```
+<img width="1259" height="449" alt="image" src="https://github.com/user-attachments/assets/3e35a16b-0f66-4102-af6b-3511d1c469c8" />
+
+**SCROLL DOWN & CLICK ON THE SELECTED FLEX SHAPE**
+**Increase Number of OCPUs or Amount of memory as required**
+
+<img width="1054" height="526" alt="image" src="https://github.com/user-attachments/assets/7379e2a0-913e-4cf6-a0e6-c1cc96296a46" />
+
+CLICK ON THE {SAVE CHANGES} & REBOOT the INSTANCES.
+
+<img width="279" height="54" alt="image" src="https://github.com/user-attachments/assets/3e0accbf-fb71-4be5-b2dd-a3202dc0cfe3" />
+
+<img width="1064" height="541" alt="image" src="https://github.com/user-attachments/assets/79b301c3-66fd-4c3e-bb0c-335f90d8097f" />
+
+# THANKYOU!
 
 
 
