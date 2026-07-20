@@ -17,6 +17,7 @@ Burger Menu >>> Block Volumes
 <img width="591" height="207" alt="image" src="https://github.com/user-attachments/assets/dc208d77-ffae-4975-80bd-b9c7ea3f5292" />
 
 ## Increase in Disk Size
+
 **Next, we will receive a rescan commands that needs to be run in PuTTY to increase the size of the block volume.**
 
 <img width="608" height="368" alt="image" src="https://github.com/user-attachments/assets/0bb7f4ed-4606-4578-ad1b-94fe24012afb" />
@@ -27,13 +28,13 @@ sudo -i
 ```
 lsblk
 ```
-<img width="550" height="172" alt="image" src="https://github.com/user-attachments/assets/df4a1138-b1ba-4278-a4a3-7f31a0b9ec10" />
+<img width="510" height="146" alt="image" src="https://github.com/user-attachments/assets/f5ab71c1-9376-447d-ac26-99e269eba011" />
 
 ### RUN the COMMAND in the putty Configuration (current size of the specific disk)...
 ```
 lsblk -ap /dev/sdb | head -2
 ```
-<img width="597" height="39" alt="image" src="https://github.com/user-attachments/assets/ccacd537-a1c9-45df-9d8e-e57be49105b8" />
+<img width="558" height="54" alt="image" src="https://github.com/user-attachments/assets/69e90b4f-1afb-4af5-bcbe-404d9c747d3a" />
 
 ```
 sudo dd iflag=direct if=/dev/oracleoci/oraclevd<paste device suffix here> of=/dev/null count=1
@@ -45,28 +46,145 @@ echo "1" | sudo tee /sys/class/block/`readlink /dev/oracleoci/oraclevd<paste dev
 ```
 sudo dd iflag=direct if=/dev/sdb of=/dev/null count=1
 ```
-<img width="614" height="63" alt="image" src="https://github.com/user-attachments/assets/28604a9a-15bd-408b-856d-bd1fbddeeeaf" />
+<img width="602" height="70" alt="image" src="https://github.com/user-attachments/assets/2cc3ea15-481d-4e7d-8564-511242beffbc" />
 
 ```
 echo "1" | sudo tee /sys/class/block/sdb/device/rescan
 ```
-<img width="610" height="35" alt="image" src="https://github.com/user-attachments/assets/b6eea039-1237-4720-b10b-239cf7c7c2f2" />
+<img width="602" height="54" alt="image" src="https://github.com/user-attachments/assets/5f6c0bcf-76cf-41fc-9342-da4154ba742c" />
 
 ### Then run lsblk command to check disk size is increased or not
 
 ```
 lsblk
 ```
-<img width="606" height="124" alt="image" src="https://github.com/user-attachments/assets/ee94be91-34dc-4115-8517-bba53ada91e0" />
+<img width="597" height="153" alt="image" src="https://github.com/user-attachments/assets/41a00b36-d125-49a2-8a85-9fa812718fb6" />
 
 ```
 lsblk -ap /dev/sdb | head -2
 ```
 ### Here we can see disk size is increased...
 
-<img width="542" height="53" alt="image" src="https://github.com/user-attachments/assets/8477f6e3-b5ac-428e-90d2-7ebc057de85f" />
+<img width="602" height="56" alt="image" src="https://github.com/user-attachments/assets/ddafeaa1-6f8a-4190-8def-5b81316dfc63" />
 
-### But logical volume is still not increased
+### But logical volume is still not increased...
+
+```
+df -h
+```
+<img width="595" height="179" alt="image" src="https://github.com/user-attachments/assets/6efe10a6-7281-490f-82b0-0784a7af05b4" />
+
+## Verify whether the partition exists...
+```
+sudo parted /dev/sdb print
+```
+**In the screen below, we can see that the size of the partition remains the same as before.**
+
+<img width="553" height="137" alt="image" src="https://github.com/user-attachments/assets/b89eb97f-5db8-4006-8fcf-073e52d83ba4" />
+
+## Increase the partition to new size...
+
+**Now grow the partition**
+
+```
+sudo growpart /dev/sdb 1
+```
+
+**Below we can see old and new size of partition**
+
+<img width="604" height="63" alt="image" src="https://github.com/user-attachments/assets/3d06ec40-acd9-4398-93fb-3596c026cdb8" />
+
+**Again run the partition command and check the size of part**
+
+```
+sudo parted /dev/sdb print
+```
+
+**Now size of the partition is increased**
+
+<img width="542" height="130" alt="image" src="https://github.com/user-attachments/assets/ec5dc923-3a1b-4805-a0bb-3c5fce39305f" />
+
+Run lsblk command and check size of disk and partition.
+
+```
+lsblk
+```
+**As we can see, the size has increased**
+
+<img width="596" height="152" alt="image" src="https://github.com/user-attachments/assets/5c6887d7-0a9d-4966-8e03-c7884bb3ece8" />
+
+**Now, run the command to display detailed information about a specific logical volume (lv_u01) in a volume group (vg_u01)**
+
+```
+lvdisplay -am /dev/mapper/vg_u01-lv_u01
+```
+
+**The logical volume is still the same as before; it has not increased yet**
+
+<img width="580" height="298" alt="image" src="https://github.com/user-attachments/assets/ccc7b6c4-8b75-4b60-b010-4f555fcd7744" />
+
+**Next, we will Resize the Physical Volume**
+```
+pvresize /dev/sdb1
+```
+```
+pvdisplay /dev/sdb1
+```
+
+**Physical volume still display the old volume in allocated PE**
+
+<img width="602" height="235" alt="image" src="https://github.com/user-attachments/assets/aaa91af9-576b-46c5-95c4-119e424d1c56" />
+
+**we can check volume group allocated PE also**
+```
+vgdisplay vg_u01
+```
+
+**IN below screen, we can see total PE,allocated PE and free PE**
+
+<img width="600" height="283" alt="image" src="https://github.com/user-attachments/assets/14df7db6-64cc-437f-810b-9c3192c7f591" />
+
+**As we can see below, Logical volume is still not increased**
+
+```
+df -h
+```
+<img width="602" height="181" alt="image" src="https://github.com/user-attachments/assets/2d2bfbd8-9439-4200-bcaf-f9a786efaf68" />
+
+```
+lsblk
+```
+<img width="532" height="169" alt="image" src="https://github.com/user-attachments/assets/667d3f10-3b3a-490e-b63b-49857be2d82e" />
+
+**Now, we Extend the Logical volume**
+
+```
+lvextend -l +100%FREE /dev/mapper/vg_u01-lv_u01
+```
+<img width="602" height="80" alt="image" src="https://github.com/user-attachments/assets/19052d5a-2c1b-44c3-873c-727dc2207250" />
+
+**Logical volume is increased now**
+
+```
+lsblk
+```
+<img width="521" height="170" alt="image" src="https://github.com/user-attachments/assets/4891e8bc-8c7a-4641-9d1f-de956b77f396" />
+
+```
+df -h
+```
+**But df –h still shows the old value**
+
+<img width="601" height="185" alt="image" src="https://github.com/user-attachments/assets/c5456025-5df6-4e4d-975b-a93f7d6d5cfa" />
+
+
+
+
+
+
+
+
+
 
 
 
