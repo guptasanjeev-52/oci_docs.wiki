@@ -177,7 +177,18 @@ df -h
 
 <img width="601" height="185" alt="image" src="https://github.com/user-attachments/assets/c5456025-5df6-4e4d-975b-a93f7d6d5cfa" />
 
+**The last step is to resize the file system to extended 10 gb with right file format**
 
+```
+resize2fs /dev/mapper/vg_u01-lv_u01
+```
+<img width="602" height="128" alt="image" src="https://github.com/user-attachments/assets/e52b33f2-20e4-40f8-85c7-5a142085fa8d" />
+
+## Finally, as shown in the screen below, running (df -h) confirms that the logical volume has been extended to the required size...
+
+<img width="600" height="198" alt="image" src="https://github.com/user-attachments/assets/c2692786-4945-4e8c-a536-99ee3ed97e76" />
+
+# THANKYOU!
 
 
 
