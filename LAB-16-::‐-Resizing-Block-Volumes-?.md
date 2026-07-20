@@ -10,9 +10,13 @@ Burger Menu >>> Block Volumes
 
 <img width="1341" height="558" alt="image" src="https://github.com/user-attachments/assets/fd64736c-32ac-4039-a638-968d286f74ee" />
 
-### Click on the upside arrow on the Block volume size upgrade it how much you want to increase the SIZE...we are Increasing by 20GB and Update IT.
+### Click on the upside arrow on the Block volume size upgrade it how much you want to increase the SIZE...we are Increasing by 10GB and Update IT.
 
 <img width="1070" height="525" alt="image" src="https://github.com/user-attachments/assets/22d27236-2cd2-4b40-9a28-1cc97e473542" />
+
+<img width="984" height="295" alt="image" src="https://github.com/user-attachments/assets/c1167fa1-fc87-4ed8-8b3a-2fdcb37831c4" />
+
+wel
 
 <img width="591" height="207" alt="image" src="https://github.com/user-attachments/assets/dc208d77-ffae-4975-80bd-b9c7ea3f5292" />
 
