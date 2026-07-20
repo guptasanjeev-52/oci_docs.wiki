@@ -38,6 +38,7 @@ lsblk -ap /dev/sdb | head -2
 ```
 sudo dd iflag=direct if=/dev/oracleoci/oraclevd<paste device suffix here> of=/dev/null count=1
 echo "1" | sudo tee /sys/class/block/`readlink /dev/oracleoci/oraclevd<paste device suffix here> | cut -d'/' -f 2`/device/rescan
+
 ```
 ## Now, EDIT the copied rescan command according to the current requirement (i.e., which disk we want to upgrade)
 
