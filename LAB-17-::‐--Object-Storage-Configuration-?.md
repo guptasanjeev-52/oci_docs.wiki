@@ -8,13 +8,14 @@
 
 1.) STRUCTURED DATA ::- In structured data the data is **always** in the format of **FILES & FOLDERS** and It is **always stored** in **Block volume (ROM of VIRTUAL COMPUTER).**
     
-2.) UNSTRUCTURED DATA ::- In unstructured data the data is in the form of NO-FORMAT MODE.( Images , PDF , ZIP FILES , files & Folders as well.)
+2.) UNSTRUCTURED DATA ::- In unstructured data the data is in the form of **NO-FORMAT** MODE.(** Images , PDF , ZIP FILES , files & Folders** as well.)
 
 ***
 
 # OBJECT STORAGE/ ARCHIEVE STORAGE..
+     **OBJECT STORAGE is a cloud Storage service that stores Unstructured Data as Object inside Buckets. **
+     **It is highly Scalable , Durable and main thing very low cost service , all kind of Ideal Backups , archives , media , files & Documents are Stored.**
       
-
 ### Follow Step-by-Step: Create Bucket
 
 ## Step 1: Login to OCI Console...
