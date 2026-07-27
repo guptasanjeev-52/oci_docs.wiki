@@ -23,4 +23,62 @@
 Burger menu > Storage > Object Storage & Archive Storage > Buckets
 ```
 
-<img width="1293" height="377" alt="image" src="https://github.com/user-attachments/assets/f86cfece-5ff0-4c9c-a595-b57748fc8947" />
+<img width="1318" height="299" alt="image" src="https://github.com/user-attachments/assets/ab24e726-9fa0-484f-bbc6-97f5574d4bc5" />
+
+**Click Create bucket**
+
+<img width="450" height="318" alt="image" src="https://github.com/user-attachments/assets/6f610e88-d36e-4148-b076-823d7f56cc0c" />
+
+**Give the NAME & Following Details.**
+
+<img width="837" height="384" alt="image" src="https://github.com/user-attachments/assets/b71d6812-6f74-425b-a564-529ffa6fcbb8" />
+
+**Namespace**::- Default value is NAMESPACE. Bucket scope as NAMESPACE means that the bucket is unique only in the owning namespace/tenancy. Other tenancies can have a bucket with same name in their namespace. To find your namespace navigate to tenancy details and find Object storage namespace.
+
+**Region**::- Bucket scope as REGION means that the bucket is regionally unique. No other tenancy can have a bucket with same name and scope REGION.
+
+
+<img width="824" height="296" alt="image" src="https://github.com/user-attachments/assets/2305f2c4-9701-43b2-b4df-73e63db6d138" />
+
+**Standard**::- The Standard storage tier is "hot" storage used for data that you need to access quickly, immediately, and frequently.
+
+**Archive**::- The Archive Storage tier is "cold" storage used for rarely access, but that must be retained and preserved for long periods of time.
+
+<img width="820" height="147" alt="image" src="https://github.com/user-attachments/assets/7a5130a3-528f-4219-851b-a2fa5b6a13a6" />
+
+OR
+
+<img width="875" height="178" alt="image" src="https://github.com/user-attachments/assets/5908676f-201f-4896-bad3-f6d348b21b2b" />
+
+<img width="750" height="275" alt="image" src="https://github.com/user-attachments/assets/75b8bb09-d9e8-4295-8a68-52cc51e8c92b" />
+
+**Object versioning** ::- if we Enable it then when we are saving the files in which one is already exists both Modified and Unmodified new/old Data will remain safe...(It will not overwrite.)
+
+**Emit object events (IMP)** ::- Whenever anyone {upload / Edit / Delete} it will give Notification anything happens to Data.
+
+**Uncommitted multipart uploads cleanup** ::- If you are uploading a large Data file and it is not uploaded in one GO then it will help and will upload in parts in chunks form. Main thing it will not lose / encrypt the Data.
+
+**By default we go with It.**
+
+<img width="940" height="156" alt="image" src="https://github.com/user-attachments/assets/22b1644b-988f-4f06-a1c7-d6e9c823f317" />
+
+Click Create bucket.
+
+<img width="294" height="80" alt="image" src="https://github.com/user-attachments/assets/04773955-40eb-4424-86eb-b207f7a20f10" />
+
+**Hence Bucket is successfully created..**
+
+<img width="1135" height="209" alt="image" src="https://github.com/user-attachments/assets/eebe9d26-3f01-4bbd-abf9-b922b5676aa7" />
+
+***
+
+## Step 2 : Upload Object (File).
+
+
+
+
+
+
+
+
+
