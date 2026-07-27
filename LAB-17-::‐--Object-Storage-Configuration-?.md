@@ -1,14 +1,21 @@
-# TYPES OF STORAGES IN SHORT BRIEF...
+### TYPES OF STORAGES IN SHORT BRIEF...
+      There are THREE Types of Storages in OCI...
+       1.) BOOT VOLUME.
+       2.) BLOCK VOLUME.
+       3.) OBJECT / ARCHIEVE STORAGE..
 
+ Firstly , there are TWO types of DATA... (STRUCTURED & UNSTRUCTURED)
+
+1.) STRUCTURED DATA ::- In structured data the data is **always** in the format of **FILES & FOLDERS** and It is **always stored** in **Block volume (ROM of VIRTUAL COMPUTER).**
+    
+2.) UNSTRUCTURED DATA ::- In unstructured data the data is in the form of NO-FORMAT MODE.( Images , PDF , ZIP FILES , files & Folders as well.)
+
+***
+
+# OBJECT STORAGE/ ARCHIEVE STORAGE..
       
 
-
-
-
-
-# OBJECT STORAGE/ ARCHIEVE STORAGE ..
-
-# Follow Step-by-Step: Create Bucket
+### Follow Step-by-Step: Create Bucket
 
 ## Step 1: Login to OCI Console...
 ```
