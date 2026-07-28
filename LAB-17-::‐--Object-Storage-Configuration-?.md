@@ -154,6 +154,14 @@ Fill up The Name...
 
 ## Step 4 ::- Creating Lifecycle Policy Rules..
 
+**Lifecycle management helps you reduce costs by automating the movement or deletion of data. Automate storage cost management.**
+
+```
+Open Bucket >> Go to policies >> Go to Lifecycle Policy Rules >> Click Create Rule.
+```
+<img width="1331" height="309" alt="image" src="https://github.com/user-attachments/assets/fc551b37-94da-4e96-97ff-88f782d4f74f" />
+
+<img width="1051" height="183" alt="image" src="https://github.com/user-attachments/assets/808ff76e-63ab-4d5a-bfec-a1716a2fd4f4" />
 
 
 
