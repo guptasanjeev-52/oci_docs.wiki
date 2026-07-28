@@ -86,16 +86,20 @@ Bucket details (medical_bucket) >>> Objects
 
 **File uploaded Successfully...**
 
-**Click on the NEXT and On Review Option Check and click on the Upload Object**
-
-<img width="845" height="261" alt="image" src="https://github.com/user-attachments/assets/9b7d4e51-b09b-4315-b4de-b3bf6fc3ace0" />
+<img width="986" height="257" alt="image" src="https://github.com/user-attachments/assets/7c9d7637-9dd0-4948-a45e-56d26990d380" />
 
 **Click on the NEXT and On Review Option Check and click on the Upload Object**
 
+<img width="1328" height="499" alt="image" src="https://github.com/user-attachments/assets/e4d5b927-b547-4aa4-99c0-a6b1271dc37f" />
 
 
 
-<img width="1320" height="456" alt="image" src="https://github.com/user-attachments/assets/6505fc2c-0dbe-47eb-b231-06f6bdfe10c1" />
+
+
+
+
+
+
 
 
 
