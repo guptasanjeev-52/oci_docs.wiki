@@ -86,6 +86,8 @@ Bucket details (medical_bucket) >>> Objects
 
 **File uploaded Successfully...**
 
+**Click on the NEXT and On Review Option Check and click on the Upload Object**
+
 <img width="845" height="261" alt="image" src="https://github.com/user-attachments/assets/9b7d4e51-b09b-4315-b4de-b3bf6fc3ace0" />
 
 **Click on the NEXT and On Review Option Check and click on the Upload Object**
@@ -93,6 +95,7 @@ Bucket details (medical_bucket) >>> Objects
 
 
 
+<img width="1320" height="456" alt="image" src="https://github.com/user-attachments/assets/6505fc2c-0dbe-47eb-b231-06f6bdfe10c1" />
 
 
 
