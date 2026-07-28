@@ -163,9 +163,79 @@ Open Bucket >> Go to policies >> Go to Lifecycle Policy Rules >> Click Create Ru
 
 <img width="1051" height="183" alt="image" src="https://github.com/user-attachments/assets/808ff76e-63ab-4d5a-bfec-a1716a2fd4f4" />
 
+<img width="909" height="383" alt="image" src="https://github.com/user-attachments/assets/e24046ef-05f4-4918-8750-1bc898e7c0c9" />
 
+**FIXING ERROR**
+```
+Allow service objectstorage-us-ashburn-1 to manage object-family in tenancy
+```
+<img width="1014" height="486" alt="image" src="https://github.com/user-attachments/assets/093c0b90-2659-4c1d-a2f0-81dc1209c1df" />
 
+<img width="860" height="170" alt="image" src="https://github.com/user-attachments/assets/08d1be81-1d95-4fd2-b945-b0ba01f823eb" />
 
+**Fill up the Details & parameters.**
+
+<img width="1053" height="160" alt="image" src="https://github.com/user-attachments/assets/81889bc8-7ee1-4a70-b8a9-3098574f3054" />
+
+** Target:**
+
+**Objects** ::- This targets the actual files stored in your bucket, allowing you to automatically transition them to different storage tiers or delete them after a set time.
+
+**Uncommitted multipart uploads** ::- This targets failed or incomplete file uploads that are taking up space; the rule can automatically clean these up to prevent unnecessary storage costs.
+
+• Lifecycle Action::- Move to Archive
+
+<img width="1211" height="366" alt="image" src="https://github.com/user-attachments/assets/e701bbed-1828-4a25-8b87-d0e45ea51bc4" />
+
+**Lifecycle policy rules created Successfully...**
+
+<img width="1080" height="381" alt="image" src="https://github.com/user-attachments/assets/9aa5629c-857d-4a28-a25e-c9a8e79c8347" />
+
+***
+
+## Step 5::- Creating Retention Rule..
+
+**Retention rules are for Compliance and Security. They prevent objects from being deleted or modified, even by an administrator. Protect objects from deletion/modification (compliance/legal use)**
+
+```
+Open Bucket >>> Go to Policies >>> Go to Retention Rules >>> Click Create Retention Rule..
+```
+<img width="1357" height="183" alt="image" src="https://github.com/user-attachments/assets/44735afb-cb2c-415f-b1ac-9c4f66dbff82" />
+
+<img width="1056" height="179" alt="image" src="https://github.com/user-attachments/assets/7f75ce01-8619-4fce-a815-c01335b6b5a8" />
+
+**Fill up the Details & parameters.**
+
+<img width="880" height="162" alt="image" src="https://github.com/user-attachments/assets/ee49c85a-0001-4a63-acbb-7f1087242a34" />
+
+**Select Retention Rule Type..**
+
+<img width="1287" height="174" alt="image" src="https://github.com/user-attachments/assets/346bc6c1-e972-4d05-98df-8353d7607a1e" />
+
+**Time-bound**::- Object modification is prevented for the retention duration you specify.
+
+**Indefinite**::- Object modification is prevented until you delete the retention rule.
+
+**The retention duration that you specify is applied to each object individually, and is based on the object's last modified timestamp.**
+
+<img width="1059" height="178" alt="image" src="https://github.com/user-attachments/assets/e785bb0a-be36-4d7c-8f63-eb634c88d7ea" />
+
+<img width="925" height="149" alt="image" src="https://github.com/user-attachments/assets/60bb1896-5ff1-48e4-a8e8-48295aa814f2" />
+
+**Click on CREATE..**
+
+<img width="213" height="82" alt="image" src="https://github.com/user-attachments/assets/ddafd7fe-888a-4070-a528-8eb5c33b6eee" />
+
+**Hence Created...**
+
+<img width="1053" height="117" alt="image" src="https://github.com/user-attachments/assets/68c7c6a9-a131-49a1-956a-88b26069edaf" />
+
+**Optional**::- Lock the Rule
+
+After testing, you can click Lock then you Cannot delete objects before expiry & also Cannot modify rule.
+Once locked, rule cannot be removed or changed.
+
+# THANKYOU!
 
 
 
