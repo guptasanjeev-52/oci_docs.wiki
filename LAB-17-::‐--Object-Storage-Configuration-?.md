@@ -74,6 +74,18 @@ Click Create bucket.
 
 ## Step 2 : Upload Object (File).
 
+```
+Bucket details (medical_bucket) >>> Objects
+```
+**Click Upload objects**
+
+<img width="737" height="448" alt="image" src="https://github.com/user-attachments/assets/8a95061a-b1d1-4ea9-b3e5-cb73e4adf8c7" />
+
+<img width="927" height="451" alt="image" src="https://github.com/user-attachments/assets/134d320f-5f8a-4b00-8689-daa3b7101388" />
+<img width="850" height="92" alt="image" src="https://github.com/user-attachments/assets/2f181a79-cf05-4a9c-98cd-19c35eb274a2" />
+
+
+
 
 
 
