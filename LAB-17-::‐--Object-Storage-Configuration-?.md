@@ -92,6 +92,47 @@ Bucket details (medical_bucket) >>> Objects
 
 <img width="1328" height="499" alt="image" src="https://github.com/user-attachments/assets/e4d5b927-b547-4aa4-99c0-a6b1271dc37f" />
 
+**Click on the Upload Object **
+
+Hence , Uploading file in the object storage successfully Done..
+
+<img width="1313" height="442" alt="image" src="https://github.com/user-attachments/assets/0ff36d06-490c-4d1b-9a26-f5797f9885b9" />
+
+<img width="1285" height="439" alt="image" src="https://github.com/user-attachments/assets/acd8b9ad-3a74-4d3c-855b-43bc4d6dd313" />
+
+***
+## Step 3::- Creating Pre-Authenticated Request (PAR).
+
+**A PAR allows users to access or upload objects without having OCI credentials. It is a time-limited, secure URL. Used to share private objects securely without login.**
+
+```
+open Buckets >> Management >> Go to Pre-Authenticated Requests >> Click Create Pre-Authenticated Request.
+```
+<img width="1356" height="257" alt="image" src="https://github.com/user-attachments/assets/85ab90ed-d4ef-440f-8095-a75457d16a1c" />
+
+<img width="1067" height="216" alt="image" src="https://github.com/user-attachments/assets/f90e6060-f162-40a7-aaad-0b3a85ab20f4" />
+
+Fill up The Name...
+
+<img width="1079" height="156" alt="image" src="https://github.com/user-attachments/assets/4a5a9e73-0a20-4d23-b312-8718c3a73d33" />
+
+• Pre-authenticated request target:
+
+**Bucket (all objects)**::- This option creates a request that grants access to every object currently stored within the entire bucket
+
+**Object (specific file)**::- This option creates a request that applies strictly to one specific individual file or object.
+
+**Objects with prefix**::- This option creates a request that applies to all objects whose names begin with a specific string or folder path.
+
+• Access type:
+
+**Permit object reads**::- This allows the user to view or download objects, but they cannot upload new files or modify existing ones.
+
+**Permit object writes**::- This allows the user to upload new objects to the bucket, but they cannot see or download what is already there.
+
+**Permit object reads and writes**::- This provides full access to both download existing data and upload new data using the same request URL.
+
+• Expiration Date is compulsory to set..
 
 
 
