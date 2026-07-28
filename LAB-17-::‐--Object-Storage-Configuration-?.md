@@ -134,6 +134,28 @@ Fill up The Name...
 
 • Expiration Date is compulsory to set..
 
+<img width="1282" height="459" alt="image" src="https://github.com/user-attachments/assets/18e8e2b0-95eb-43cb-bb49-e830a862c51f" />
+
+<img width="861" height="82" alt="image" src="https://github.com/user-attachments/assets/c8270906-912e-47f9-a27a-903a5dec0448" />
+
+**Click Create pre-authenticated request**
+
+<img width="375" height="72" alt="image" src="https://github.com/user-attachments/assets/161143e2-8554-4c39-a4fe-29febe2a1970" />
+
+**Pre-authenticated request details page will now show up from there copy Pre-authenticated request URL for your records. It will not be shown again and click Close**
+
+<img width="1086" height="554" alt="image" src="https://github.com/user-attachments/assets/6da596c3-dca0-4dd2-a2da-8f089e395b39" />
+
+**Now you can paste that URL in browser and it will open that object**
+
+<img width="972" height="620" alt="image" src="https://github.com/user-attachments/assets/5568f7bf-9e25-4eeb-aaed-e2d78e6bf27f" />
+
+***
+
+## Step 4 ::- Creating Lifecycle Policy Rules..
+
+
+
 
 
 
