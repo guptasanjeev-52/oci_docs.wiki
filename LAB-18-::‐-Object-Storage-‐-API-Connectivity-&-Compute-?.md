@@ -1,4 +1,6 @@
-   Oracle cloud Infrastructure (OCI) allows us to upload files to an **OBJECT STORAGE BUCKET** Using either the **OCI console** or the** Command line Interface (CLI)** 
+# Converting files in ZIP File...   
+
+Oracle cloud Infrastructure (OCI) allows us to upload files to an **OBJECT STORAGE BUCKET** Using either the **OCI console** or the** Command line Interface (CLI)** 
     When transferring files from a Linux compute Instance , it is usually better to compress them before uploading. compression reduces the file size , which helps save object storage space and lowers storage costs. Although compression takes some CPU time , it is beneficial for long term Storage.
 
 **Archive vs Compression**
@@ -101,3 +103,31 @@ gzip ::- Fast compression with lower CPU usage.
 bzip2 ::- Better compression ratio but slower processing.
 tar + gzip ::- Good for regular backups.
 tar + bzip2 ::-  Better choice for long-term storage where saving space is important.
+
+***
+
+<img width="508" height="427" alt="image" src="https://github.com/user-attachments/assets/a9936e95-28ba-400a-8479-bb48a7d39ad2" />
+
+<img width="532" height="403" alt="image" src="https://github.com/user-attachments/assets/7a38db54-7aed-4759-9cca-6e9ffddb08bd" />
+
+**Run this command to send file to bucket**
+
+```
+oci os object put -bn medical-bucket --file scripts31072026.tar
+```
+<img width="746" height="72" alt="image" src="https://github.com/user-attachments/assets/82675eb6-1645-4e56-9214-0dd2a20cdc71" />
+
+***
+## Download OCI cli package
+
+Run below command to download OCI cli package
+
+a)install Python 3 if not already installed:
+
+```
+sudo dnf install python3
+```
+
+write y to begin the installation
+
+
