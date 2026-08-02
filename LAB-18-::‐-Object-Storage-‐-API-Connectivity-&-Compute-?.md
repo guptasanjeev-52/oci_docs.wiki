@@ -130,4 +130,50 @@ sudo dnf install python3
 
 write y to begin the installation
 
+<img width="648" height="508" alt="image" src="https://github.com/user-attachments/assets/4f505786-cadc-4b06-97fc-36e93624944f" />
+<img width="589" height="88" alt="image" src="https://github.com/user-attachments/assets/779e48d0-0246-4693-bb92-6d4ce6cf2a86" />
+
+b)Install pip (Python package installer):
+
+```
+sudo dnf install python3-pip
+```
+write y to begin the installation
+
+<img width="645" height="425" alt="image" src="https://github.com/user-attachments/assets/3715d65e-d2fc-45b6-ad95-5d431ef0f725" />
+
+c)Install OCI CLI using pip:
+
+```
+python3 -m pip install oci-cli --upgrade
+```
+
+<img width="628" height="698" alt="image" src="https://github.com/user-attachments/assets/60c29edb-f4b4-43a9-8092-734f504d39a5" />
+<img width="596" height="403" alt="image" src="https://github.com/user-attachments/assets/9fdeb722-461b-4253-b8ac-fa6dd5d125c9" />
+<img width="593" height="595" alt="image" src="https://github.com/user-attachments/assets/44ca90c5-1f87-47fd-be79-7c397b7406b8" />
+
+The OCI cli package has been successfully downloaded.
+
+d)Verify the installation:
+
+```
+oci --version
+```
+<img width="312" height="46" alt="image" src="https://github.com/user-attachments/assets/182daa46-2a4b-4471-b323-80f2e9885e73" />
+
+Again Run below command to send file in bucket
+
+```
+oci os object put -bn Test-bucket --file scripts01012025.tar
+```
+<img width="737" height="294" alt="image" src="https://github.com/user-attachments/assets/91d4e0b4-3c35-4ac0-9141-e5fcba5c77cf" />
+
+Say no to creating through browser.
+
+We will create through CLI.
+
+Always enter default location to save config file
+
+Enter user's OCID
+
 
