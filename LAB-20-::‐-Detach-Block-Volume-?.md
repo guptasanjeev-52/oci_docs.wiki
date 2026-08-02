@@ -34,7 +34,12 @@ df -h
 ```
 <img width="617" height="168" alt="image" src="https://github.com/user-attachments/assets/1d2c5446-ba11-42b6-ad28-0bf7a625bcaa" />
 
-<img width="617" height="168" alt="image" src="https://github.com/user-attachments/assets/e94024ae-c0b1-4d74-9f89-3d6a029aea57" />
+```
+sudo vi /etc/fstab
+```
+<img width="436" height="30" alt="image" src="https://github.com/user-attachments/assets/d6bc90ad-75bf-4fec-93b1-725f5feffa98" />
+
+
 
 
 
