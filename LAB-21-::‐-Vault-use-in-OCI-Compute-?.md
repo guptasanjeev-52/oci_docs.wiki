@@ -27,6 +27,26 @@ OCI Vault is a secure service in oracle cloud Infrastructure that stores and man
 
 **Compliance support** :: Helps organizations satisfy industry security standards.
 
+## ENCRYPTION ::- It's Not an Human readable thing/language. It's an a machine language and main thing Machine can only Encrypt & Decrypt it.
+
+## USE of VAULT in OCI.
+ 
+   OCI compute uses Vault to securely manage Encryption keys and secrets required by applications and virtual machines.
+  Instead of storing passwords or API keys directly on a compute instance , they can be securely stored in Vault and accessed only by the
+  authorized users or applications. this improves security , reduces the risk of credential exposure and simplifies secret management across the 
+  cloud environment.
+
+## Steps to Create Vault in OCI..
+
+**Step 1 ::- Open OCI Vault Service**
+
+```
+Burger menu >> Identity & Security >> Key Management >> Vault >> Create Vault
+```
+
+
+
+
 
 
 
