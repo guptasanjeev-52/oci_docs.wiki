@@ -13,3 +13,21 @@ OCI Vault is a secure service in oracle cloud Infrastructure that stores and man
 
 ## Advantages of OCI Vault.
 
+**Enhanced security** :: safely stores Encryption keys and secrets.
+
+**Centralized Management** :: Manage all keys and secrets from one place.
+
+**Access Control** :: Integrates with OCI IAM to control who can access the vault.
+
+**Automation key rotation** :: Reduces the risk of compromised Keys.
+
+**High Availability** :: Keeps key available and protected across OCI.
+
+**Easy Integration** :: Work Seamlessly with other OCI services.
+
+**Compliance support** :: Helps organizations satisfy industry security standards.
+
+
+
+
+
