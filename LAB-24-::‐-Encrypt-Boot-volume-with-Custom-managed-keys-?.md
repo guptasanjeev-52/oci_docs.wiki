@@ -32,6 +32,11 @@ Go to identity & security → policies >> Select compartment >> Click on create 
 ```
 <img width="1307" height="521" alt="image" src="https://github.com/user-attachments/assets/865e3244-b680-43db-ad32-1829f19ce68e" />
 
+To fix this go to policy creation and click Create Policy and fill in the details..
+```
+Allow service block storage to use keys in compartment < Your_Compartment_Name >
+```
+
 <img width="1328" height="523" alt="image" src="https://github.com/user-attachments/assets/5349c265-0ce0-4f42-99e1-98f43bb57ecd" />
 
 After Assigning policy we will be able to assign encryption key to boot volume...
