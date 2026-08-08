@@ -3,5 +3,5 @@
 **Login to the OCI Console**...
 
 ```
-Navigation menu > Storage > Block Storage > Block Volumes
+Burger menu > Storage > Block Storage > Block Volumes
 ```
