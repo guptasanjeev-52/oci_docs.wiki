@@ -1,6 +1,7 @@
 # Homogeneous Key Pair in OCI...
 
    A Homogeneous key pair means the PUBLIC & PRIVATE KEY are generated using the same type of Encryption method...
+
       
     **RSA Key Pair** ::- Both keys are created using the RSA algorithm.
 
