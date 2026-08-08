@@ -2,11 +2,11 @@
 
    A Homogeneous key pair means the PUBLIC & PRIVATE KEY are generated using the same type of Encryption method...
       
-    **RSA Key Pair**::- Both keys are created using the RSA algorithm.
+    **RSA Key Pair** ::- Both keys are created using the RSA algorithm.
 
    ** Public key** ::- Used to encrypt data or verify a signature.
 
-    **Private Key**::- Used to decrypt data or create a signature.
+    **Private Key** ::- Used to decrypt data or create a signature.
 
 In OCI, you might create an RSA key pair in the OCI Vault. Both keys are RSA keys and work together for encryption and decryption or signing and verifying.
 
