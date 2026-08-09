@@ -4,7 +4,9 @@
     Each tag consists of a tag namespace, a key, and a value, allowing you to group and classify resources according to your organization's needs.
 
    1.) It work's as a LABEL.
+
    2.) With the help of tags we can see which service is used to created and used by which user or which Group of users.
+
    3.) Benefits of attaching Tags...( Calculate the Cost.)
    
 ## Always create Tags in Root compartment.
