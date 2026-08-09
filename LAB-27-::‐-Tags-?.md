@@ -105,6 +105,43 @@ They are useful when you need to quickly add information to a resource without r
 ```
 Burger menu >> Governance & Administration >> Tag Namespaces
 ```
+<img width="1023" height="464" alt="image" src="https://github.com/user-attachments/assets/f705d64c-1494-4ac9-8481-a37f957b0592" />
+
+**Select the Root compartment always**...
+
+<img width="349" height="48" alt="image" src="https://github.com/user-attachments/assets/4814bdd2-6b62-476a-b818-070c3a67850e" />
+
+**Click Create tag namespace**
+
+<img width="604" height="289" alt="image" src="https://github.com/user-attachments/assets/ad03ced8-b650-43b8-82ba-c9c1ddc5bdaa" />
+
+ **Enter Details >> Select compartment >> Namespace name >> Description >> Click create**
+
+<img width="1014" height="415" alt="image" src="https://github.com/user-attachments/assets/1c1da687-0ab8-4c70-8349-9285934ff43a" />
+
+<img width="174" height="76" alt="image" src="https://github.com/user-attachments/assets/7083843f-95da-45dd-92d0-db6475d42031" />
+
+**Created**
+
+<img width="1224" height="458" alt="image" src="https://github.com/user-attachments/assets/4ff80d99-c20d-42f8-8d8d-18bd7fc10aa0" />
+
+**Click on the namespace name**
+
+<img width="814" height="512" alt="image" src="https://github.com/user-attachments/assets/55271d13-346e-46d3-b4d7-58322cfce8c9" />
+
+<img width="894" height="170" alt="image" src="https://github.com/user-attachments/assets/c4af8d9e-0211-4205-a547-a0ac67f79538" />
+
+<img width="894" height="170" alt="image" src="https://github.com/user-attachments/assets/f0687e85-92a2-4cae-8960-4fb086c80bf7" />
+
+
+
+
+
+
+
+
+
+
 
 
 
