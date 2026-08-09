@@ -135,6 +135,49 @@ Burger menu >> Governance & Administration >> Tag Namespaces
 
 **Always turn on Cost tracking ::- Cost-tracking tags are passed to the billing system to allow you to filter your bill and view usage by tag.**
 
+<img width="991" height="401" alt="image" src="https://github.com/user-attachments/assets/b3676a5a-5005-41e9-a7c9-a2bf8e121875" />
+
+## Tag Value Type
+
+ 1.) Static Value...
+
+    **A Static Value means the tag has a fixed value, which is automatically assigned and cannot be changed by users.** (Rare used)
+
+ 2.) A List of Values...
+
+    ** A List of Values allows users to select one value from a predefined list.** ( Always )
+
+<img width="1269" height="312" alt="image" src="https://github.com/user-attachments/assets/5d295aee-d1dd-4d1d-b642-53184b4c8e80" />
+
+**Click on Create**
+
+<img width="207" height="87" alt="image" src="https://github.com/user-attachments/assets/1b88273b-ad99-432b-8704-ac5f979d331f" />
+
+<img width="1296" height="476" alt="image" src="https://github.com/user-attachments/assets/a2fd9df2-bd2b-4fe1-b355-0d838cd5e570" />
+
+***
+
+## Apply Defined Tags to Resource...
+
+```
+Burger menu >> Compute >> Instances >> Open instance >> Click Tags
+```
+<img width="1092" height="421" alt="image" src="https://github.com/user-attachments/assets/1f37cf4b-d165-4c32-b114-3aac1726b6ed" />
+
+<img width="1289" height="488" alt="image" src="https://github.com/user-attachments/assets/98adb92a-358b-4879-bc33-d3fa02621d40" />
+
+**Add Defined Tag >> Select Namespace >> Select Key >> Select Value >> Click Add Tag**
+
+<img width="1082" height="528" alt="image" src="https://github.com/user-attachments/assets/2086ef6d-615a-4b5a-a800-90ea2b3b98ec" />
+
+### Tag added successfully...
+
+<img width="1308" height="508" alt="image" src="https://github.com/user-attachments/assets/6363efb5-180d-49f9-a212-9b049723281a" />
+
+# THANKYOU!
+
+
+
 
 
 
