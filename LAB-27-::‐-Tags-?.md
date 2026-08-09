@@ -131,7 +131,9 @@ Burger menu >> Governance & Administration >> Tag Namespaces
 
 <img width="894" height="170" alt="image" src="https://github.com/user-attachments/assets/c4af8d9e-0211-4205-a547-a0ac67f79538" />
 
-<img width="894" height="170" alt="image" src="https://github.com/user-attachments/assets/f0687e85-92a2-4cae-8960-4fb086c80bf7" />
+**Enter Tag Key Details**    Name >> Description...
+
+**Always turn on Cost tracking ::- Cost-tracking tags are passed to the billing system to allow you to filter your bill and view usage by tag.**
 
 
 
