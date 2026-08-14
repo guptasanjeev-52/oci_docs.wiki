@@ -35,7 +35,7 @@
 
 2.) EGRESS RULE ::- OUTGOING TRAFFIC (OUTWARD) Allowing a particular traffic from the port to the particular source.
 
-## Only on the SUBNETS LEVEL we create the Security list..
+## Only on the SUBNETS LEVEL we can create the Security list..
 
 # THANKYOU !
 
