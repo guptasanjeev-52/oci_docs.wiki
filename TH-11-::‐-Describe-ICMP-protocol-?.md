@@ -5,6 +5,11 @@
 # ICMP :- (PING) command to check the protocol. it's a two way communication (for testing purpose only)
                      To check the connections..(Not most reliable in industry.)
 
+ Port ::- Giving a Specific destination..(Network [port used for communications)
+               such as 22 , 80 or 443.
+
+               Http >> 80 >> Secure. ///  Https >> 443 >> Insecure.
+
 Example::- When you run the PING command...
 
 ```
@@ -49,7 +54,7 @@ Protocol   : ICMP
 ICMP Type  : 8 (Echo Request)
 ICMP Code  : 0
 ```
-
+# THANKYOU !
 
 
 
