@@ -25,6 +25,8 @@ ping (host IP)
 ```
 <img width="1201" height="399" alt="image" src="https://github.com/user-attachments/assets/74e4b981-94ff-497d-aec2-0eae742e76a8" />
 
+<img width="1191" height="324" alt="image" src="https://github.com/user-attachments/assets/04a1b2a4-ddef-46d4-9544-4ca6e3d7d6d2" />
+
 **Go to OCI, click on burger menu and select VCN in Networking section..**
 
 <img width="1330" height="527" alt="image" src="https://github.com/user-attachments/assets/41777a7f-88fe-4bb3-921f-0862543119b1" />
