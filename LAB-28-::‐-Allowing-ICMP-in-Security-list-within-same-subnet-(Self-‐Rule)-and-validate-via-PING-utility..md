@@ -99,9 +99,79 @@ First lets remove all ingress and egress rules associated with ICMP to make the 
 
 Now lets ping again first run in bastion_server1 it works...
 
-
+<img width="1225" height="370" alt="image" src="https://github.com/user-attachments/assets/1dc4e10d-bca3-4070-9dd3-e4909ba35d55" />
 
 Now try ping in amazon_server which also works...
+
+<img width="1217" height="380" alt="image" src="https://github.com/user-attachments/assets/39a01c1c-e55c-4426-95da-dc94939ad80c" />
+
+***
+
+## Enable Stateful Ingress & Stateful Egress Rules for ICMP
+
+In Both the Rule just Disable the Stateless...
+
+<img width="1073" height="513" alt="image" src="https://github.com/user-attachments/assets/57eee8e9-8647-44e1-ba08-d1f903b59dac" />
+<img width="1276" height="246" alt="image" src="https://github.com/user-attachments/assets/0a943e22-970d-4ab3-92fd-c72bd639d1ce" />
+
+
+<img width="1064" height="533" alt="image" src="https://github.com/user-attachments/assets/b51646ba-ffd2-45c0-bf1d-8a0cca91551b" />
+<img width="1291" height="377" alt="image" src="https://github.com/user-attachments/assets/d19ec4f3-f884-45d3-9753-9bca4720bcb5" />
+
+
+Now lets ping again first run in bastion_server1 it works...
+
+<img width="1242" height="385" alt="image" src="https://github.com/user-attachments/assets/a3231bf0-ba0b-43f1-ae4a-af4f4ff341cd" />
+
+Now try ping in amazon_server which also works...
+
+<img width="1245" height="390" alt="image" src="https://github.com/user-attachments/assets/3096179b-1741-425a-8d34-0801da0f9a58" />
+
+***
+
+## Stateful Ingress Only...Deleting the egress rule for ICMP...
+
+<img width="1323" height="397" alt="image" src="https://github.com/user-attachments/assets/03673308-9265-41cb-a9b4-e1186d481683" />
+<img width="1292" height="370" alt="image" src="https://github.com/user-attachments/assets/40dfe1b7-e832-4fc1-b24b-3d35f7c34cf9" />
+
+<img width="656" height="407" alt="image" src="https://github.com/user-attachments/assets/31b9ee26-9558-4c6f-8483-dec10257d888" />
+
+**Both first & second server fails...**
+
+<img width="1240" height="400" alt="image" src="https://github.com/user-attachments/assets/4a23e64a-7c2c-4fe3-945a-c0d85702eda6" />
+
+***
+
+## Stateless Ingress Only...Deleting the egress rule for ICMP...
+
+<img width="1073" height="525" alt="image" src="https://github.com/user-attachments/assets/f509d7f2-ba82-4666-b31b-d051f059e058" />
+
+<img width="1286" height="435" alt="image" src="https://github.com/user-attachments/assets/81012bbc-189e-477b-85f7-48dd4003cb2c" />
+
+<img width="1286" height="386" alt="image" src="https://github.com/user-attachments/assets/1845e3f9-5daf-4f7d-9ce3-6bad6b267969" />
+
+**Now lets ping again first run in bastion_server1 it fails**
+
+<img width="1263" height="340" alt="image" src="https://github.com/user-attachments/assets/4e9059a3-4734-4588-a6ea-6fef2e3a9026" />
+
+**Now try ping in amazon_server which also fails**
+
+<img width="1254" height="334" alt="image" src="https://github.com/user-attachments/assets/cfcfc91f-52b2-4eb7-ad09-dbd9008501af" />
+
+# THANKYOU!
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
