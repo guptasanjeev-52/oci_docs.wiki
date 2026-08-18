@@ -93,9 +93,15 @@ First lets remove all ingress and egress rules associated with ICMP to make the 
 
 **EGRESS RULE**
 
+<img width="1331" height="527" alt="image" src="https://github.com/user-attachments/assets/3505ea26-db46-4dd3-b660-9962c60f4f58" />
+
+<img width="1306" height="395" alt="image" src="https://github.com/user-attachments/assets/7c1a2ac4-5030-4e67-afc0-6bbfaf12b847" />
+
+Now lets ping again first run in bastion_server1 it works...
 
 
 
+Now try ping in amazon_server which also works...
 
 
 
