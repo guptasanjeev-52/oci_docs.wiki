@@ -29,22 +29,46 @@ Take it to the Root Level and then Run The Below Command to Know the Both Host I
 ```
 hostname -i
 ```
-<img width="654" height="293" alt="image" src="https://github.com/user-attachments/assets/b195b686-9cb3-4a51-aa76-ce0b02210602" />
+<img width="652" height="335" alt="image" src="https://github.com/user-attachments/assets/c3a2a352-fbaf-438b-bac3-d3103a9f59ab" />
 
 2nd Instance...
 ```
 hostname -i
 ```
-<img width="535" height="320" alt="image" src="https://github.com/user-attachments/assets/cff30889-5af8-4733-87cb-a42e23f9eef6" />
+<img width="596" height="271" alt="image" src="https://github.com/user-attachments/assets/db61c621-a7bb-4a3a-89c5-2d8a6383b48f" />
 
 ## Now, Try to ping one instance to another instance in the same subnet...
 
 ```
 ping (host IP)
 ```
+### Run the PING Command from bastion_server1 to amazon_server. The packet Reaches the server but it is Dropped by the Ingress rule...
+    So, the PING Fails...
 
+<img width="1233" height="366" alt="image" src="https://github.com/user-attachments/assets/5e60253e-ee4f-4462-903a-9ceda9ebae27" />
 
+### Now we will Run the PING Command from amazon_server to confirm that Communication is working. The reply is received because the firewall Tracks the        Active connection....
 
+<img width="1281" height="345" alt="image" src="https://github.com/user-attachments/assets/d4aae1a0-1f84-4167-acde-dae5f5b09ce7" />
+
+***
+
+**Enable Stateless in default Egress Rules for ICMP**
+
+When we enable stateless in default egress rules then we will see that even if we run ping in both terminal we will not see ping working.
+
+To enable Stateless click on actions menu of particular egress rule and click edit then enable Stateless and click Save changes..
+
+<img width="1101" height="530" alt="image" src="https://github.com/user-attachments/assets/175623d2-8b92-4d5b-b8e9-87c0e9c48cdd" />
+<img width="1308" height="313" alt="image" src="https://github.com/user-attachments/assets/e6348bb6-710a-4faf-9519-f8c6443724c4" />
+
+## Testing in putty...Now ping again first run in bastion_server1 it fails
+
+<img width="1233" height="366" alt="image" src="https://github.com/user-attachments/assets/e1aac271-163b-4728-b9c7-7501fc529034" />
+
+## Second Try to ping in amazon_server which also fails because we fixed the loophole by enabling stateless
+
+<img width="1222" height="368" alt="image" src="https://github.com/user-attachments/assets/872f736f-17fc-41e3-8f77-bfdcb65460fd" />
 
 
 
