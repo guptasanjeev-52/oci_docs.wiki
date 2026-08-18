@@ -53,7 +53,7 @@ ping (host IP)
 
 ***
 
-**Enable Stateless in default Egress Rules for ICMP**
+## **Enable Stateless in default Egress Rules for ICMP**
 
 When we enable stateless in default egress rules then we will see that even if we run ping in both terminal we will not see ping working.
 
@@ -70,8 +70,28 @@ To enable Stateless click on actions menu of particular egress rule and click ed
 
 <img width="1222" height="368" alt="image" src="https://github.com/user-attachments/assets/872f736f-17fc-41e3-8f77-bfdcb65460fd" />
 
+***
 
+## Enable Stateless Ingress & Stateless Egress Rules for ICMP...
 
+**Deleting Egress Rule and ICMP Ingress rule and checking the Ping command**
+
+First lets remove all ingress and egress rules associated with ICMP to make the interface clean (but don't touch the default TCP ingress rule)
+
+<img width="1282" height="399" alt="image" src="https://github.com/user-attachments/assets/712d6e0d-165e-4325-b1e3-775ba0b2d8a8" />
+<img width="1267" height="360" alt="image" src="https://github.com/user-attachments/assets/7ba7d50e-b084-4b25-ab23-56fadc602ada" />
+
+**Copying the CIDR from the public subnet**
+
+<img width="726" height="525" alt="image" src="https://github.com/user-attachments/assets/3f2f3a60-eb02-4140-8ad0-25038d37af0b" />
+
+**INGRESS RULE**
+
+<img width="1325" height="534" alt="image" src="https://github.com/user-attachments/assets/3986a5f5-3ffb-4347-84a6-0bf6a21d7169" />
+
+<img width="1303" height="289" alt="image" src="https://github.com/user-attachments/assets/0e8abc5c-e00a-4ad6-8449-b7f1e765dc2a" />
+
+**EGRESS RULE**
 
 
 
