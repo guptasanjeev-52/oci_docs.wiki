@@ -8,48 +8,15 @@
  Port ::- Giving a Specific destination..(Network [port used for communications)
                such as 22 , 80 or 443.
 
-               Http >> 80 >> Secure. ///  Https >> 443 >> Insecure.
+               Http >> 80 >> Insecure. ///  Https >> 443 >> Secure.
 
 Example::- When you run the PING command...
 
 ```
 ping 0.0.0.0/0
 ```
-If you receive an Echo Reply, it indicates that the destination is reachable and responding...
-
 ```
-Client
-  |
-  | Ping (ICMP Echo Request)
-  ↓
-Internet
-  |
-  ↓
-Internet Gateway
-  |
-  ↓
-Security List
-  |
-  | ICMP Rule: Allow
-  ↓
-Compute Instance
-  |
-  | ICMP Echo Reply
-  ↓
-Security List
-  |
-  ↓
-Internet Gateway
-  |
-  ↓
-Client
-  |
-  ↓
-Ping Successful ✅
-```
-
-```
-Source     : 0.0.0.0/0
+Source     : 0.0.0.0/00/0
 Protocol   : ICMP
 ICMP Type  : 8 (Echo Request)
 ICMP Code  : 0
