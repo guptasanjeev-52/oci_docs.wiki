@@ -16,3 +16,24 @@ Burger menu >>> Networking >>> Virtual cloud networks >>> VCN (hub-vcn) >>> Secu
 <img width="1284" height="455" alt="image" src="https://github.com/user-attachments/assets/43553920-d6f8-40fb-84a2-8aa2920f47b4" />
 
 <img width="1318" height="329" alt="image" src="https://github.com/user-attachments/assets/e5c11db8-6fc6-4901-8184-da12fb80a74b" />
+
+***
+
+### First we will delete the Ingress Rule allowing TCP in our Default Security to check the Results...
+
+Click on the three dot Actions menu available in TCP rule container and **click Remove**
+
+<img width="1284" height="476" alt="image" src="https://github.com/user-attachments/assets/88e52ca2-5b70-4dc9-a445-fb99d532f096" />
+<img width="620" height="259" alt="image" src="https://github.com/user-attachments/assets/9dd82271-7807-45bb-b56c-4bf27090d714" />
+
+<img width="1295" height="365" alt="image" src="https://github.com/user-attachments/assets/0c768456-0b3f-4fbd-a1e2-85538150f666" />
+
+## Now when will try to login in PUTTY its showing an ERROR....
+
+<img width="700" height="344" alt="image" src="https://github.com/user-attachments/assets/3cec88d0-fcd2-4477-8f13-3b0691084215" />
+
+Now lets allow TCP connection over Port 22 but we will add our self Public IP [What Is My IP Address]
+(https://whatismyipaddress.com/)
+
+<img width="1114" height="542" alt="image" src="https://github.com/user-attachments/assets/3567b8f5-be33-4098-80f5-e647c838d373" />
+
