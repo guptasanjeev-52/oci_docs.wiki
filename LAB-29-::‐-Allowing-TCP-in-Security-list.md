@@ -32,11 +32,10 @@ Click on the three dot Actions menu available in TCP rule container and **click 
 
 <img width="700" height="344" alt="image" src="https://github.com/user-attachments/assets/3cec88d0-fcd2-4477-8f13-3b0691084215" />
 
-Now lets allow TCP connection over Port 22 but we will add our self Public IP [What Is My IP Address]
+## Now lets allow TCP connection over Port 22 but we will add our self Public IP [What Is My IP Address]
 (https://whatismyipaddress.com/)
 
-**152.56.182.13**
-<img width="1214" height="515" alt="image" src="https://github.com/user-attachments/assets/b3b88dfa-054c-4e31-8d48-a72cca4cb285" />
+
 
 ## Now we Have to create a new Ingress Rule and add our specific IP by adding /32 in last of IP Address...
 
@@ -48,7 +47,9 @@ Now lets allow TCP connection over Port 22 but we will add our self Public IP [W
 
 ## Now we will lets Check Back by logging in Putty...
 
+<img width="651" height="308" alt="image" src="https://github.com/user-attachments/assets/3bf880d7-1dc1-4ab0-b670-15f6395593f0" />
 
+# THANKYOU !
 
 
 
