@@ -40,12 +40,32 @@ To establish again the SSH Connection we are adding the rule in security list >>
 
 **Now , Firstly we are Adding the Ingress Rule... fill up all Details**
 
+<img width="1335" height="517" alt="image" src="https://github.com/user-attachments/assets/dd19a979-667e-4840-aba3-440e4a07ac10" />
 
+**Our SSH connection establish successfully**
 
+<img width="531" height="271" alt="image" src="https://github.com/user-attachments/assets/bd86a7cc-fd39-4b96-8eef-8d812f349966" />
 
+## Now, we are Troubleshooting the ping server..
 
+using google.com because we have only one Instance..
 
+```
+ping google.com
+```
+**But ping is Not working...**
 
+<img width="590" height="294" alt="image" src="https://github.com/user-attachments/assets/2e88d643-c0b0-46d1-b20c-6de650ff808f" />
+
+### Now, to Establish the ping command we have to add the Egress rule in ICMP protocol with all destination in CIDR type...
+
+<img width="1322" height="524" alt="image" src="https://github.com/user-attachments/assets/bac2f968-1425-4a9b-b94e-0655d15e5a61" />
+
+Hence, Ping is Established again and sending the Packets ...
+
+<img width="801" height="363" alt="image" src="https://github.com/user-attachments/assets/324bc5a2-7add-41a0-aa8f-71475dcc0840" />
+
+# THANKYOU !
 
 
 
