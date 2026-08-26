@@ -40,6 +40,22 @@ sudo vi /etc/fstab
 <img width="436" height="30" alt="image" src="https://github.com/user-attachments/assets/d6bc90ad-75bf-4fec-93b1-725f5feffa98" />
 
 
+<img width="950" height="720" alt="image" src="https://github.com/user-attachments/assets/3eea8ccf-d029-4848-88f4-991590acf0a7" />
+
+<img width="1265" height="90" alt="image" src="https://github.com/user-attachments/assets/24851656-9271-425a-8aea-f8a4d6295f6f" />
+
+<img width="621" height="113" alt="image" src="https://github.com/user-attachments/assets/6794160c-3285-4098-afdb-9b0827980b4f" />
+
+
+<img width="1276" height="544" alt="image" src="https://github.com/user-attachments/assets/22755f78-8c8c-4755-a26a-aa0a42d05fcd" />
+
+<img width="1293" height="372" alt="image" src="https://github.com/user-attachments/assets/1748ccae-aa32-4962-9d54-36b34e5380df" />
+
+<img width="646" height="364" alt="image" src="https://github.com/user-attachments/assets/dbb26ba4-f2bd-475a-a0de-013cf947b011" />
+
+<img width="1259" height="414" alt="image" src="https://github.com/user-attachments/assets/d03dc4c7-4f96-49cc-8750-9c375f4f6049" />
+
+<img width="1270" height="351" alt="image" src="https://github.com/user-attachments/assets/9c2d2a89-abb5-450e-9572-dce5b111ca8a" />
 
 
 
