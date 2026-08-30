@@ -1,6 +1,6 @@
 # welcome..
 
-TELNET ::- It's an combination of PVT IP + PORT NO. (Used to check the connectivity on the different servers with the help of the Private IP & Port.)
+**TELNET **::- It's an combination of PVT IP + PORT NO. (Used to check the connectivity on the different servers with the help of the Private IP & Port.)
 
 ## First login into the PUBLIC SERVER then with the help of instance BASTION_SERVER1 we are logging into the PRIVATE SUBNETS.
 
