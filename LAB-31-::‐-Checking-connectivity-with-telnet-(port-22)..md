@@ -17,7 +17,11 @@ Now, we are going to create New Instance amazon_server in the private subnet to 
 
 ## So, Now we are Allowing Required Protocols in Security List..
 
+<img width="1284" height="210" alt="image" src="https://github.com/user-attachments/assets/829917bf-4c5c-461b-83b1-71345a00975f" />
 <img width="1143" height="503" alt="image" src="https://github.com/user-attachments/assets/f287c055-794b-44be-941e-3418a1b80faf" />
+
+<img width="1088" height="539" alt="image" src="https://github.com/user-attachments/assets/1b78d116-f6bf-40f8-9e88-23206aeda8e9" />
+
 
 
 
