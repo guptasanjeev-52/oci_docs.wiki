@@ -22,6 +22,9 @@ Now, we are going to create New Instance amazon_server in the private subnet to 
 
 <img width="1088" height="539" alt="image" src="https://github.com/user-attachments/assets/1b78d116-f6bf-40f8-9e88-23206aeda8e9" />
 
+<img width="1300" height="532" alt="image" src="https://github.com/user-attachments/assets/df7686fc-5773-477a-b03b-b847f3424fca" />
+<img width="1295" height="435" alt="image" src="https://github.com/user-attachments/assets/43f52b6a-3dcb-4c47-bcb1-bd069590c960" />
+
 
 
 
