@@ -9,6 +9,28 @@
 Firstly we have to create an instance bastion_server1 in the public subnet.
 Now, we are going to create New Instance amazon_server in the private subnet to test TCP connectivity on Port 22 of this instance from bastion_server-01 using the Telnet.
 
+<img width="1295" height="498" alt="image" src="https://github.com/user-attachments/assets/256fd9af-ef4c-4807-b8f1-76afb062bd55" />
+
+## PING Not Working...
+
+<img width="605" height="309" alt="image" src="https://github.com/user-attachments/assets/45f776b5-f2c0-4995-a126-ffb2d594f5fc" />
+
+## So, Now we are Allowing Required Protocols in Security List..
+
+<img width="1143" height="503" alt="image" src="https://github.com/user-attachments/assets/f287c055-794b-44be-941e-3418a1b80faf" />
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
