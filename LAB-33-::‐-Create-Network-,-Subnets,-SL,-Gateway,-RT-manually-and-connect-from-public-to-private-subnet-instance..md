@@ -112,10 +112,16 @@ Burger menu > Networking > Virtual Cloud Networks
 <img width="1296" height="472" alt="image" src="https://github.com/user-attachments/assets/23f0585f-c687-4002-bbe8-635ac2b33580" />
 <img width="410" height="129" alt="image" src="https://github.com/user-attachments/assets/93b158dc-85ed-40d2-90a9-2d9fa889e740" />
 
+<img width="1033" height="247" alt="image" src="https://github.com/user-attachments/assets/2e1cd912-b33e-4723-b941-ebfb7b8ecd91" />
+<img width="296" height="108" alt="image" src="https://github.com/user-attachments/assets/78df28fa-b55a-478a-9238-ebd37b5d1766" />
 
+## Providing the INGRESS Rule.
 
+<img width="1272" height="346" alt="image" src="https://github.com/user-attachments/assets/462a8df6-9bc6-424d-bccf-a6986592a11d" />
 
-
+<img width="1301" height="340" alt="image" src="https://github.com/user-attachments/assets/f4ba4c1e-e1cc-4d69-a64c-3cb44f1381ed" />
+<img width="1324" height="393" alt="image" src="https://github.com/user-attachments/assets/83d91df7-196e-47df-9802-0657d35f7e2b" />
+<img width="1258" height="426" alt="image" src="https://github.com/user-attachments/assets/f7a84dac-bc17-4e68-8b35-421724bb4a77" />
 
 
 
