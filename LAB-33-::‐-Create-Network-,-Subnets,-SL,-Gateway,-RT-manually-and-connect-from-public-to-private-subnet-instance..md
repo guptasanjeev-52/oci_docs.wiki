@@ -109,6 +109,9 @@ Burger menu > Networking > Virtual Cloud Networks
 
 **In Hub Network Compartment Only..**
 
+<img width="1296" height="472" alt="image" src="https://github.com/user-attachments/assets/23f0585f-c687-4002-bbe8-635ac2b33580" />
+<img width="410" height="129" alt="image" src="https://github.com/user-attachments/assets/93b158dc-85ed-40d2-90a9-2d9fa889e740" />
+
 
 
 
