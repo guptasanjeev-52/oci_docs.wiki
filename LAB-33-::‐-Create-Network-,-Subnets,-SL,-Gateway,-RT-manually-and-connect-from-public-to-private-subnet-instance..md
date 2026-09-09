@@ -81,6 +81,8 @@ Burger menu > Networking > Virtual Cloud Networks
 
 ## Now Creating the Custom Security List Step-by-Step for Both the Subnets...
 
+## For Public Subnet...
+
 **In Hub Network Compartment Only..**
 
 <img width="1317" height="496" alt="image" src="https://github.com/user-attachments/assets/3d0c6aee-1fcb-480a-a3f2-b071badd2520" />
@@ -103,7 +105,9 @@ Burger menu > Networking > Virtual Cloud Networks
 <img width="1331" height="406" alt="image" src="https://github.com/user-attachments/assets/7853b9b1-e839-401e-a0dc-f8c76f2b4824" />
 <img width="1303" height="430" alt="image" src="https://github.com/user-attachments/assets/a43067af-7d67-4dbb-8e98-782e1cf1c58c" />
 
+## For Private Subnet...
 
+**In Hub Network Compartment Only..**
 
 
 
