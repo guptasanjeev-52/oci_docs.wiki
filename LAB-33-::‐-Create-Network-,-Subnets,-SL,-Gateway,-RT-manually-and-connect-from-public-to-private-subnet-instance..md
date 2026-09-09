@@ -38,9 +38,60 @@ Burger menu > Networking > Virtual Cloud Networks
 
 ## Now, Creating the Subnets Step-by-step BOTH (PUBLIC // PRIVATE)
 
-**Firstly Creating PUBLIC SUBNET...**
+## Firstly Creating PUBLIC SUBNET...
 
+<img width="1037" height="521" alt="image" src="https://github.com/user-attachments/assets/f1634161-e2ed-41f2-ba78-187908d551ae" />
+<img width="406" height="109" alt="image" src="https://github.com/user-attachments/assets/bfe68b27-fd9e-4acf-baa0-4ffec05a183b" />
 
+<img width="1299" height="402" alt="image" src="https://github.com/user-attachments/assets/717a21a6-99d1-4de5-aca2-793bff20d5b2" />
+
+**Default Route Table will be Later on...**
+
+<img width="1291" height="366" alt="image" src="https://github.com/user-attachments/assets/514163b6-4e8d-4805-a542-3320ffef0875" />
+
+**We are creating Public subnet so we are selecting Public subnet...**
+
+<img width="1325" height="198" alt="image" src="https://github.com/user-attachments/assets/4f2c13d2-09da-4d84-adbe-97380c39016a" />
+
+**Security List we will Provide Manually we will create it...**
+
+<img width="1298" height="397" alt="image" src="https://github.com/user-attachments/assets/1e13ed0d-6672-47cf-8b9b-e87997479abf" />
+<img width="255" height="62" alt="image" src="https://github.com/user-attachments/assets/57e7402e-23dd-4fd3-afe5-0aa1aa4c4925" />
+
+## Secondly Creating PRIVATE SUBNET...
+
+<img width="1338" height="404" alt="image" src="https://github.com/user-attachments/assets/285ced47-c574-4c17-9959-314cfacc5b70" />
+
+**Default Route Table will be Later on**
+
+<img width="1318" height="444" alt="image" src="https://github.com/user-attachments/assets/aaf15c59-09e9-4a60-a6e9-e5ef4689340a" />
+
+**Here We are creating Private subnet so we are selecting Private subnet..**
+
+<img width="1325" height="184" alt="image" src="https://github.com/user-attachments/assets/20095e90-86a1-484b-b59b-4e652b7252b3" />
+
+**Security List we will Provide Manually we will create it..**
+
+<img width="1275" height="393" alt="image" src="https://github.com/user-attachments/assets/423f144f-4982-4cf5-9f1d-4d0d2a336be4" />
+<img width="226" height="66" alt="image" src="https://github.com/user-attachments/assets/5db0d0ec-5613-4491-b26f-20bb5caf44bf" />
+
+## Both Subnets are Created Successfully...
+
+<img width="1290" height="392" alt="image" src="https://github.com/user-attachments/assets/543563fc-cdee-43d7-9151-052a7a7f0a8c" />
+
+## Now Creating the Custom Security List Step-by-Step for Both the Subnets...
+
+**In Hub Network Compartment Only..**
+
+<img width="1317" height="496" alt="image" src="https://github.com/user-attachments/assets/3d0c6aee-1fcb-480a-a3f2-b071badd2520" />
+<img width="421" height="115" alt="image" src="https://github.com/user-attachments/assets/057fff42-346f-405d-8454-9cabf3e3d791" />
+
+<img width="1103" height="268" alt="image" src="https://github.com/user-attachments/assets/1eff9575-6793-45f9-ade5-816cb5401ff1" />
+<img width="278" height="102" alt="image" src="https://github.com/user-attachments/assets/35803775-3cf6-4b69-9c13-75f36218b8f8" />
+
+## Providing the INGRESS / EGRESS Rule..
+
+<img width="1290" height="408" alt="image" src="https://github.com/user-attachments/assets/6c57f953-1260-4c9a-8072-21a6b6924bd6" />
 
 
 
