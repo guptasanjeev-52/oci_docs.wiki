@@ -210,12 +210,21 @@ Burger menu >>> Networking >>> Virtual Cloud Networks >>> VCN >>> Subnets >>> pu
 
 <img width="1287" height="533" alt="image" src="https://github.com/user-attachments/assets/c0fae3ae-eafb-4a91-ae7e-e6543e882916" />
 
+**LOG IN BASTION SERVER**
+
 <img width="524" height="141" alt="image" src="https://github.com/user-attachments/assets/41c668f6-5373-4d43-8d73-5e10a2b956a8" />
 
 <img width="546" height="204" alt="image" src="https://github.com/user-attachments/assets/f5aed6f4-b3cf-4f7c-a079-d20f429f25e8" />
 
+<img width="756" height="401" alt="image" src="https://github.com/user-attachments/assets/27f0ba31-8823-40d6-ad17-4e61b9836641" />
 
+<img width="923" height="723" alt="image" src="https://github.com/user-attachments/assets/ade82390-82a9-40bd-89bd-2288b1a72c7c" />
 
+SUCCESFULL..
+
+<img width="645" height="73" alt="image" src="https://github.com/user-attachments/assets/69de6870-b5e0-4b4e-ac0e-df35b72d9a9d" />
+
+# THANKYOU!
 
 
 
