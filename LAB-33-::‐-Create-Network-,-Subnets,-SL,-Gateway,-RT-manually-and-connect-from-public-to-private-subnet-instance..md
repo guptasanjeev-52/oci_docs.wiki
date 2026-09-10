@@ -95,9 +95,9 @@ Burger menu > Networking > Virtual Cloud Networks
 
 <img width="1290" height="408" alt="image" src="https://github.com/user-attachments/assets/6c57f953-1260-4c9a-8072-21a6b6924bd6" />
 
-<img width="1364" height="427" alt="image" src="https://github.com/user-attachments/assets/79951419-3645-4323-8b23-dccda14975b6" />
+<img width="1055" height="465" alt="image" src="https://github.com/user-attachments/assets/f38dc39b-c5c3-4179-a218-0ec0c12842e7" />
 <img width="1347" height="487" alt="image" src="https://github.com/user-attachments/assets/6f562565-07a5-4c2f-be59-2ce67fddfd84" />
-<img width="1299" height="420" alt="image" src="https://github.com/user-attachments/assets/c8e8956d-4900-4fe6-9779-cc4ba28ca06d" />
+<img width="1279" height="384" alt="image" src="https://github.com/user-attachments/assets/a2ada675-b0a7-43f6-a9f9-6f70e580cd94" />
 
 <img width="1330" height="397" alt="image" src="https://github.com/user-attachments/assets/fce8b091-cbcf-4c4e-840e-467a310c368d" />
 
@@ -122,6 +122,52 @@ Burger menu > Networking > Virtual Cloud Networks
 <img width="1301" height="340" alt="image" src="https://github.com/user-attachments/assets/f4ba4c1e-e1cc-4d69-a64c-3cb44f1381ed" />
 <img width="1324" height="393" alt="image" src="https://github.com/user-attachments/assets/83d91df7-196e-47df-9802-0657d35f7e2b" />
 <img width="1258" height="426" alt="image" src="https://github.com/user-attachments/assets/f7a84dac-bc17-4e68-8b35-421724bb4a77" />
+
+<img width="1324" height="451" alt="image" src="https://github.com/user-attachments/assets/acee53f0-0420-4b21-975e-0ea3773a6481" />
+
+## Now, Adding Security Lists Step-by-Step to the subnets..
+
+ **Firstly Into the Public Subnet..**
+```
+Burger menu >>> Networking >>> Virtual Cloud Networks >>> VCN >>> Subnets >>> public_subnet >>> Security >>> Add Security List.
+```
+<img width="1293" height="513" alt="image" src="https://github.com/user-attachments/assets/dd9da247-d963-4bbd-87ff-ae694d5d9d2e" />
+<img width="170" height="64" alt="image" src="https://github.com/user-attachments/assets/04a069a8-d1d3-43e6-ad42-703887f89852" />
+<img width="1275" height="321" alt="image" src="https://github.com/user-attachments/assets/9efa0f4a-8f25-438d-975c-3ab6982379b4" />
+<img width="266" height="95" alt="image" src="https://github.com/user-attachments/assets/c88f6933-6c65-4036-bf7e-9e3a3137d9b0" />
+<img width="1277" height="504" alt="image" src="https://github.com/user-attachments/assets/8e3facf0-0fa7-4f3b-be6c-45c8e2808ab4" />
+
+**Now, we are Removing Default security list...**
+<img width="1271" height="377" alt="image" src="https://github.com/user-attachments/assets/9ba7d343-9419-43e8-b38a-9b7d375a6284" />
+<img width="1324" height="479" alt="image" src="https://github.com/user-attachments/assets/647c1731-febf-43d0-8ed7-496b32e7a4d1" />
+
+**Secondly Into the Private Subnet..**
+```
+Burger menu >>> Networking >>> Virtual Cloud Networks >>> VCN >>> Subnets >>> private_subnet >>> Security >>> Add Security List.
+```
+<img width="1279" height="518" alt="image" src="https://github.com/user-attachments/assets/35a04de3-abc0-479a-85fa-d30bd9238add" />
+<img width="218" height="73" alt="image" src="https://github.com/user-attachments/assets/bce1bce2-1388-4f24-a7ab-09329f0cb5f8" />
+<img width="1313" height="347" alt="image" src="https://github.com/user-attachments/assets/24840fcf-76f9-4c4b-b28e-dea09256caf5" />
+<img width="269" height="94" alt="image" src="https://github.com/user-attachments/assets/718b3bbc-cea8-45e0-8fcc-e4866ffb4b1e" />
+<img width="1314" height="543" alt="image" src="https://github.com/user-attachments/assets/4f8a5022-7acd-4b8b-9d39-28a97137d070" />
+
+**Now, we are Removing Default security list...**
+<img width="1302" height="385" alt="image" src="https://github.com/user-attachments/assets/bf7ea7a7-e1e6-466e-b9e3-4facc65085e6" />
+<img width="1310" height="542" alt="image" src="https://github.com/user-attachments/assets/36fca871-4447-4a48-a94d-949624daa97d" />
+
+## Second Step...(GATEWAY)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
