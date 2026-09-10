@@ -218,5 +218,20 @@ Burger menu >>> Networking >>> Virtual Cloud Networks >>> VCN >>> Subnets >>> pu
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   
   
