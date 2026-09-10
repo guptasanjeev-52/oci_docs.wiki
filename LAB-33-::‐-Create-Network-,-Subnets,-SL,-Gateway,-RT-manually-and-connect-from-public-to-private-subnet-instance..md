@@ -157,12 +157,38 @@ Burger menu >>> Networking >>> Virtual Cloud Networks >>> VCN >>> Subnets >>> pr
 
 ## Second Step...(GATEWAY)
 
+        A Gateway is used to connect a network to another network or to an external network. In OCI different types of gateways are used
+         for different purposes. A gateway works like a DOOR or ENTRY/EXIT point for network traffic. It decides where the traffic should go based on the         
+          routing tables...
 
+## INTERNET GATEWAY ::- It's Connecting for sending and receiving the Traffic.  No. of servers can connect the internet with the help of the internet gateway with the help of Route Table.. It's always created on the Subnet level...
+ we always allow the Internet access connection to the PUBLIC SUBNET LEVEL Only...
 
+## Now , Creating the Internet Gateway...
 
+```
+Burger menu >>> Networking >>> Virtual Cloud Networks >>> VCN >>> Gateways >>> Internet Gateways >>> Create Internet Gateway.
+```
+<img width="1276" height="504" alt="image" src="https://github.com/user-attachments/assets/6e0b55d9-754d-4652-9dc1-9d79a1305622" />
+<img width="1268" height="418" alt="image" src="https://github.com/user-attachments/assets/3a63262d-19d3-4e9f-96a6-3f6fda5c8541" />
+<img width="221" height="65" alt="image" src="https://github.com/user-attachments/assets/4be3df15-cb79-4f3e-a7b8-28c0dd84f01c" />
+<img width="941" height="269" alt="image" src="https://github.com/user-attachments/assets/e96ad1b6-085c-4e2c-a08e-955e4dce1538" />
+<img width="322" height="95" alt="image" src="https://github.com/user-attachments/assets/c1f633a5-cbeb-4704-96b0-ea51efe8ee68" />
 
+**CREATED**
+<img width="1275" height="352" alt="image" src="https://github.com/user-attachments/assets/46c7e2b7-d027-4583-8bd0-037475278073" />
 
+## Third Step...(ROUTING)
 
+        Route Table is always Created on the Subnet level only..[Always on the PRIVATE SUBNET LEVEL ONLY..]
+    Routing means deciding where Network traffic should go from one Place to Another..
+    Each route table contains rules has mainly two important things...
+
+   **Destination CIDR** ::- where the traffic needs to go. [ 0.0.0.0/0 ]
+   **Target **::- Through which gateway or network resource the traffic should be spent. [ INTERNET GATEWAY ] 
+
+<img width="1296" height="518" alt="image" src="https://github.com/user-attachments/assets/464921b0-1b9b-4ab1-8ba4-405721729f58" />
+<img width="441" height="101" alt="image" src="https://github.com/user-attachments/assets/2715a9d4-846e-44b4-9300-87212d9c0f0c" />
 
 
 
