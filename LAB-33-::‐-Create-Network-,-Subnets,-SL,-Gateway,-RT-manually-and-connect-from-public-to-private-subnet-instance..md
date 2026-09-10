@@ -208,7 +208,7 @@ Burger menu >>> Networking >>> Virtual Cloud Networks >>> VCN >>> Subnets >>> pu
 
 ## Now Creating Private & Public Instance...
 
-
+<img width="1287" height="533" alt="image" src="https://github.com/user-attachments/assets/c0fae3ae-eafb-4a91-ae7e-e6543e882916" />
 
 
 
