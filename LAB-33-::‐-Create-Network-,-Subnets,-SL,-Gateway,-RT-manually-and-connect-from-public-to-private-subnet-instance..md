@@ -190,6 +190,25 @@ Burger menu >>> Networking >>> Virtual Cloud Networks >>> VCN >>> Gateways >>> I
 <img width="1296" height="518" alt="image" src="https://github.com/user-attachments/assets/464921b0-1b9b-4ab1-8ba4-405721729f58" />
 <img width="441" height="101" alt="image" src="https://github.com/user-attachments/assets/2715a9d4-846e-44b4-9300-87212d9c0f0c" />
 
+<img width="1292" height="452" alt="image" src="https://github.com/user-attachments/assets/af82255c-799a-4fa2-bcde-26dcfe115512" />
+<img width="1354" height="407" alt="image" src="https://github.com/user-attachments/assets/860a7022-15c3-4be8-a8e4-2f20f06dc1b8" />
+<img width="1307" height="375" alt="image" src="https://github.com/user-attachments/assets/a20702ae-4b88-4ae4-a850-67689e9c1b96" />
+<img width="188" height="72" alt="image" src="https://github.com/user-attachments/assets/23b9a3f1-9f3a-4deb-a0d7-a357aaad6b76" />
+
+<img width="1278" height="443" alt="image" src="https://github.com/user-attachments/assets/923b8dc6-2946-4325-a257-a39442e767a2" />
+
+## Associating the ROUTE table with the Public Subnet...
+
+```
+Burger menu >>> Networking >>> Virtual Cloud Networks >>> VCN >>> Subnets >>> public_subnet >>> Actions >>> Edit.
+```
+<img width="1321" height="451" alt="image" src="https://github.com/user-attachments/assets/8b7c5fb4-4f8f-41bf-ba27-742d2ab234cf" />
+<img width="1090" height="539" alt="image" src="https://github.com/user-attachments/assets/e352e739-59f7-4446-af38-ef4022b975ba" />
+<img width="599" height="80" alt="image" src="https://github.com/user-attachments/assets/02779bdd-e9ed-47a5-9162-ff965490fd3f" />
+
+## Now Creating Private & Public Instance...
+
+
 
 
 
