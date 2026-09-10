@@ -210,6 +210,10 @@ Burger menu >>> Networking >>> Virtual Cloud Networks >>> VCN >>> Subnets >>> pu
 
 <img width="1287" height="533" alt="image" src="https://github.com/user-attachments/assets/c0fae3ae-eafb-4a91-ae7e-e6543e882916" />
 
+<img width="524" height="141" alt="image" src="https://github.com/user-attachments/assets/41c668f6-5373-4d43-8d73-5e10a2b956a8" />
+
+<img width="546" height="204" alt="image" src="https://github.com/user-attachments/assets/f5aed6f4-b3cf-4f7c-a079-d20f429f25e8" />
+
 
 
 
