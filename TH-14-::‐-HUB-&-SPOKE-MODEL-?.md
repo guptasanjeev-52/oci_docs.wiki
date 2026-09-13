@@ -1,7 +1,6 @@
 # Hub & Spoke Model...
 
-## In Cloud the Hub and Spoke Model is a Network architecture where one central network, called the HUB , is Connected to Multiple Networks,
-    called SPOKES.
+## In Cloud the Hub and Spoke Model is a Network architecture where one central network, called the HUB , is Connected to Multiple Networks, called SPOKES.
  
   IT works as a Virtual Router with the Help of HUB we can reach there and we connect the servers in the SPOKE VCN. It provides the Private Connectivity between VCN's and External Network such as on-premises networks, VPN's and Fast Connect, without using the Public Internet.
 
@@ -37,6 +36,7 @@ In Practice Only we have to create the DRG and Connect to the HUB and SPOKE all 
                               |
                           (SPOKE 4)
 ```
+
 ```
                     +----------------+
                     |      DRG       |
