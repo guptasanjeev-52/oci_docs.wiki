@@ -37,10 +37,6 @@ In Practice Only we have to create the DRG and Connect to the HUB and SPOKE all 
                           (SPOKE 4)
 ```
 
-***
-
-
-```
                     +----------------+
                     |      DRG       |
                     +----------------+
@@ -56,7 +52,6 @@ In Practice Only we have to create the DRG and Connect to the HUB and SPOKE all 
           |                |    |                    |
           |                |    | Application Server |
           +----------------+    +--------------------+
-```
 
 # THANKYOU!
            
