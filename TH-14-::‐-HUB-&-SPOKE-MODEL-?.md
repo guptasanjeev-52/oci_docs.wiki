@@ -18,15 +18,14 @@ In Practice Only we have to create the DRG and Connect to the HUB and SPOKE all 
 ## SPOKE = Connected Networks.
 
 
-***
-
-
 +---------+        +---------+        +-------------+
 |   DRG   |  --->  |   VCN   |  --->  | HUB / SPOKE |
 +---------+        +---------+        +-------------+
                        |
                        |
                      Attach
+
+
 
 ***
 
