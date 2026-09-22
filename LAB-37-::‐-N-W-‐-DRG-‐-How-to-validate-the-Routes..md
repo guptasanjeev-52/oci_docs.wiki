@@ -14,3 +14,21 @@
 ## Click on the Get all Route rules..
 <img width="187" height="94" alt="image" src="https://github.com/user-attachments/assets/9cd54a87-4c44-4775-aca8-3e889a8c62d1" />
 <img width="1085" height="517" alt="image" src="https://github.com/user-attachments/assets/113ca4ea-ae0f-4765-960e-1a19963f8775" />
+
+## Now, we are Adding a New Subnet in the spoke VCN but then also the Route table will Remain Same in DRG..
+
+<img width="1354" height="426" alt="image" src="https://github.com/user-attachments/assets/d18b4688-4169-492b-83a3-877a74bf6f1e" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
