@@ -9,3 +9,8 @@
 ## Here, we can see the VCN Attachments ...and Their DRG Route Table...
 <img width="1275" height="582" alt="image" src="https://github.com/user-attachments/assets/3342b376-fb7a-4226-a937-c00acbecd980" />
 
+<img width="1323" height="501" alt="image" src="https://github.com/user-attachments/assets/db7cdb4e-30ad-42b5-a6ac-3c5c95971bfc" />
+
+## Click on the Get all Route rules..
+<img width="187" height="94" alt="image" src="https://github.com/user-attachments/assets/9cd54a87-4c44-4775-aca8-3e889a8c62d1" />
+<img width="1085" height="517" alt="image" src="https://github.com/user-attachments/assets/113ca4ea-ae0f-4765-960e-1a19963f8775" />
