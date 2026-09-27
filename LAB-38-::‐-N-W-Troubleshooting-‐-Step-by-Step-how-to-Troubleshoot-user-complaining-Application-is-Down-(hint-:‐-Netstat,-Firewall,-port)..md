@@ -49,6 +49,14 @@ sudo dnf install telnet -y
 
 <img width="1252" height="481" alt="image" src="https://github.com/user-attachments/assets/411ff92e-a9f2-44ed-a891-ff293b9c2310" />
 
+## Now, installing the Application HTTP in the Amazon (Application Server)...
+
+```
+sudo dnf install httpd -y
+```
+```
+httpd -v
+```
 
 
 
