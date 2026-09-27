@@ -61,27 +61,76 @@ httpd -v
 
 <img width="806" height="580" alt="image" src="https://github.com/user-attachments/assets/23a7cef2-1828-4a96-b217-49c1a35569ae" />
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## TESTING..
 ```
 telnet <application_server_ip> <Port_Number>
 ```
 ```
 192.168.0.178 80
 ```
+<img width="532" height="61" alt="image" src="https://github.com/user-attachments/assets/5ce8d431-e4b5-477c-912e-6485f4365e7f" />
 
+```
+ ssh -i/root/ssh-keys/private_key.pem opc@192.168.0.178
+```
+
+
+```
+systemctl status firewalld
+```
+<img width="566" height="218" alt="image" src="https://github.com/user-attachments/assets/7371302c-b8a6-422f-a443-18a51150b92f" />
+
+**The firewall is active. Now we will check if it is allowing HTTP by using...**
+
+```
+sudo firewall-cmd --list-all
+```
+<img width="441" height="193" alt="image" src="https://github.com/user-attachments/assets/5f6a2632-a41c-447b-9444-d6f8c960ef10" />
+
+```
+sudo firewall-cmd --permanent --add-service=http
+```
+```
+sudo firewall-cmd --reload
+```
+```
+sudo firewall-cmd --list-all
+```
+<img width="589" height="276" alt="image" src="https://github.com/user-attachments/assets/425573c0-511a-41f1-b1d9-e1af67b447d8" />
+
+Now switching to the bastion_server and Checking it's working or Not...
+
+```
+telnet 192.168.0.178 80
+```
+<img width="578" height="160" alt="image" src="https://github.com/user-attachments/assets/5ec01860-3ee9-4bb2-a901-247d68abe695" />
+
+```
+sudo systemctl status httpd
+```
+<img width="584" height="84" alt="image" src="https://github.com/user-attachments/assets/5632dc84-c393-49b9-b05b-ca4d8c01dbb5" />
+
+```
+sudo systemctl start httpd
+```
+```
+sudo systemctl status httpd
+```
+<img width="567" height="299" alt="image" src="https://github.com/user-attachments/assets/000d982e-2cb1-4239-ac9f-ab27c527112c" />
+
+```
+sudo netstat -plan | grep ':80'
+```
+<img width="617" height="367" alt="image" src="https://github.com/user-attachments/assets/a94e5007-2174-4b0b-91af-13e8f89f1354" />
+
+```
+telnet 192.168.0.178 80
+```
+<img width="418" height="168" alt="image" src="https://github.com/user-attachments/assets/b86df85a-1dda-4cd6-bb4e-707fc3006768" />
+
+## Finally, It's Connected...
+
+# THANKYOU!
 
 
 
