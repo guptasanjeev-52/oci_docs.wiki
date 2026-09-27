@@ -57,6 +57,9 @@ sudo dnf install httpd -y
 ```
 httpd -v
 ```
+<img width="810" height="592" alt="image" src="https://github.com/user-attachments/assets/2a8481e9-226a-4345-b936-746e236b0849" />
+
+<img width="806" height="580" alt="image" src="https://github.com/user-attachments/assets/23a7cef2-1828-4a96-b217-49c1a35569ae" />
 
 
 
