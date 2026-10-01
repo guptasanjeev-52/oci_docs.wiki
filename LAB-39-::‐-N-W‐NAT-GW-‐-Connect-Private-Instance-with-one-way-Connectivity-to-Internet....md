@@ -43,6 +43,11 @@ Burger menu > Networking > Virtual cloud networks > spoke_vcn (VCN) > Gateways >
 <img width="1293" height="363" alt="image" src="https://github.com/user-attachments/assets/47ddb69a-ae59-4d7d-b507-64fcc6cde57c" />
 
 <img width="697" height="534" alt="image" src="https://github.com/user-attachments/assets/542d3b3f-d16f-45c1-85b3-65348e0e72fa" />
+
+```
+sudo dnf check-update
+```
+
 <img width="789" height="719" alt="image" src="https://github.com/user-attachments/assets/480d995e-5021-4e69-ba9d-259b31300386" />
 <img width="753" height="715" alt="image" src="https://github.com/user-attachments/assets/53f4840b-b478-4851-ad3b-30e83590e833" />
 
