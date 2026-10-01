@@ -36,7 +36,7 @@ Burger menu > Networking > Virtual cloud networks > spoke_vcn (VCN) > Gateways >
 
 ## TESTING...
 
-  **Before, Testing WE will check the Security list...Mainly the Egress Rule It Should be Allowed ALL PROTOCOLS (0.0.0.0/0)...**
+  **Before, Testing We Will check the Security list...Mainly the Egress Rule It Should be Allowed ALL PROTOCOLS (0.0.0.0/0)...**
 
 <img width="687" height="241" alt="image" src="https://github.com/user-attachments/assets/6aff34d6-8cb1-47bb-99a5-822612ad39a5" />
 <img width="1282" height="460" alt="image" src="https://github.com/user-attachments/assets/7df54cf2-19ab-4bad-b20f-b53b890d0968" />
