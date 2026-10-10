@@ -102,29 +102,59 @@ Profile > Identity domain: Default > User management > select user (eg. abc1234@
 ```
 <img width="1322" height="540" alt="image" src="https://github.com/user-attachments/assets/81306029-1bbc-4da3-b59f-2894245a1599" />
 
+Choose Paste a public key, navigate to the terminal, copy paste the content..
 
-
-
-
-
+```
+cat /home/opc/.oci/oci_api_key_public.pem 
+```
+## Click ADD...
 
 <img width="1066" height="547" alt="image" src="https://github.com/user-attachments/assets/a683a2b5-b557-4e69-8d70-8af980c551ad" />
 <img width="1072" height="529" alt="image" src="https://github.com/user-attachments/assets/ec7c46bd-ff03-4752-b298-68ee6eda4414" />
-
 
 ## Terminating NAT Gateway...
 
 <img width="1308" height="415" alt="image" src="https://github.com/user-attachments/assets/e6ace88b-c766-445c-849d-ca1fbca11c69" />
 <img width="1348" height="514" alt="image" src="https://github.com/user-attachments/assets/d7691979-3da3-44c7-a147-f2ee09c4367a" />
 
+## Creating compressed and archived file to test upload
+
+## Create Directory..
+
+```
+mkdir scripts
+```
+## Create Script Files..
+```
+touch scripts/script01.sh scripts/script02.sh
+```
+## Verify Creation..
+```
+ls -lrth scripts/
+```
+## Create Compressed Archive..
+```
+tar -cjvf scripts_20261009.tar.bz2 scripts
+```
+## Verify Creation..
+```
+ls -lrth
+```
+<img width="797" height="279" alt="image" src="https://github.com/user-attachments/assets/7d957d5f-c610-473c-84b2-8c0533d8e699" />
+
+## Run OCI-CLI command to upload this archive file to OCI bucket..
+
+```
+oci os object put -bn <bucket-name> --file <archive-name>
+```
+<img width="814" height="309" alt="image" src="https://github.com/user-attachments/assets/4f5ba11c-f610-4a3d-9844-130d3550803c" />
+
+## Finally Verifying Object Upload in Bucket in OCI Console..
+
+<img width="1310" height="495" alt="image" src="https://github.com/user-attachments/assets/ff672a50-e7e8-4168-8c95-30a019c65191" />
 
 
-
-
-
-
-
-
+# THANKYOU!
 
 
 
