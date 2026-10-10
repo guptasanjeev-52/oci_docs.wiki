@@ -114,6 +114,8 @@ cat /home/opc/.oci/oci_api_key_public.pem
 
 ## Terminating NAT Gateway...
 
+## Deleting the NAT Gateway to validate that objects can be uploaded to the bucket using only the Service Gateway, since the reverse scenario is possible.
+
 <img width="1308" height="415" alt="image" src="https://github.com/user-attachments/assets/e6ace88b-c766-445c-849d-ca1fbca11c69" />
 <img width="1348" height="514" alt="image" src="https://github.com/user-attachments/assets/d7691979-3da3-44c7-a147-f2ee09c4367a" />
 
