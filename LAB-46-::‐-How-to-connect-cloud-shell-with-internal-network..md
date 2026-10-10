@@ -18,7 +18,12 @@
 <img width="558" height="158" alt="image" src="https://github.com/user-attachments/assets/395a02ad-21c1-417c-aced-ddd8e1637e6d" />
 <img width="968" height="492" alt="image" src="https://github.com/user-attachments/assets/381d3824-fbea-48a1-bdf0-eb46fa67ec3c" />
 
+<img width="404" height="95" alt="image" src="https://github.com/user-attachments/assets/7faa92ba-a9d7-422e-9e41-a76c3d8f7bb2" />
+<img width="1255" height="133" alt="image" src="https://github.com/user-attachments/assets/b218d0be-a412-4a05-9aea-d03bbb71c656" />
 
+## Connected Successfully with Internal Network...with Active Network.
+
+# THANKYOU!
 
 
 
