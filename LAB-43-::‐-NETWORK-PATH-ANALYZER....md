@@ -15,10 +15,15 @@ Burger menu > Networking > Network Command Center > Network Path Analyzer.
 <img width="972" height="244" alt="image" src="https://github.com/user-attachments/assets/920e4a88-3350-4600-b631-8162aa5e8e97" />
 <img width="471" height="89" alt="image" src="https://github.com/user-attachments/assets/99c33b87-b898-4c8d-ab92-9ef84b626cae" />
 
+## On port 22 ...
 
 <img width="1322" height="455" alt="image" src="https://github.com/user-attachments/assets/1116af25-4a42-4068-a24b-a6af2ca371a9" />
 
+## On port 80 ...
 
+<img width="1032" height="357" alt="image" src="https://github.com/user-attachments/assets/6d327479-176e-4d21-86c1-c4122065f9e2" />
+<img width="1302" height="290" alt="image" src="https://github.com/user-attachments/assets/f84501ad-cf9e-4a8c-96ac-62a70c988709" />
+<img width="1304" height="406" alt="image" src="https://github.com/user-attachments/assets/ec7b5792-48e6-4105-b57e-aba809a89ec3" />
 
 
 
