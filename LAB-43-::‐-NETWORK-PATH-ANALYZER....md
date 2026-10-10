@@ -16,6 +16,7 @@ Burger menu > Networking > Network Command Center > Network Path Analyzer.
 <img width="471" height="89" alt="image" src="https://github.com/user-attachments/assets/99c33b87-b898-4c8d-ab92-9ef84b626cae" />
 
 
+<img width="1322" height="455" alt="image" src="https://github.com/user-attachments/assets/1116af25-4a42-4068-a24b-a6af2ca371a9" />
 
 
 
