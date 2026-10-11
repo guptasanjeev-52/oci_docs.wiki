@@ -9,7 +9,7 @@ The main benefit is better security, separation of responsibilities, and easier 
 
 ***
 
-A  ** 3-Tier Application Architecture**  is a way to divide an application into three separate layers: Web Tier, Application Tier, and Database Tier.
+A **3-Tier Application Architecture** is a way to divide an application into three separate layers: Web Tier, Application Tier, and Database Tier.
 Each tier has its own responsibility. In OCI, we can use a Spoke VCN with three subnets to separate these layers and manage network security.
 This setup helps us understand subnet design, traffic flow, security lists, gateways, and load balancing.
 
