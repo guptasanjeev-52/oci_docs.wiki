@@ -91,7 +91,51 @@ Traffic only For Web Subnet Can go to the App Subnet and Only the Traffic From A
 A 3-Tier Application Setup separates the web, application, and database functions into different layers. In OCI, using separate subnets in a Spoke VCN helps organize resources and control traffic between them.
 This is a basic introduction to 3-Tier Architecture, subnet design, security lists, gateways, and Load Balancer traffic flow.
 
-# Setting Up the 3 Tier Architecture. Creating 3 Subnets in Spoke Vcn with Dedicated Route Tables and Security Lists
+# Now, Setting Up the 3 Tier Architecture. Creating 3 Subnets in Spoke Vcn with Dedicated Route Tables and Security Lists
+
+<img width="1182" height="507" alt="image" src="https://github.com/user-attachments/assets/bef920dd-17f8-4552-8ce0-0d3cbe93eb78" />
+<img width="1280" height="409" alt="image" src="https://github.com/user-attachments/assets/8d8988e4-be2a-4865-b3d8-add3bdec67f7" />
+
+## Creating spoke_3tier_vcn in the spoke-network_compartment..
+
+<img width="1224" height="541" alt="image" src="https://github.com/user-attachments/assets/b72a1ed6-4802-4021-8f6c-47ae84d50edf" />
+
+## Creating 3 Subnets according to the 3 Tier Architecture..
+
+<img width="1165" height="211" alt="image" src="https://github.com/user-attachments/assets/e1fb815c-1f5a-4604-8387-e30b6ce0ed4d" />
+<img width="1258" height="481" alt="image" src="https://github.com/user-attachments/assets/3f8fa84b-a0f7-4488-825e-46595072352b" />
+
+## Creating Security list for 3 Subnets..
+
+<img width="1160" height="513" alt="image" src="https://github.com/user-attachments/assets/167d0759-d245-4113-8867-566786c72252" />
+<img width="1297" height="175" alt="image" src="https://github.com/user-attachments/assets/9703a9df-907b-4932-a672-b4a981ece6ae" />
+<img width="1289" height="380" alt="image" src="https://github.com/user-attachments/assets/aba149f8-20ef-4798-b3f4-5296f04403a1" />
+<img width="1306" height="352" alt="image" src="https://github.com/user-attachments/assets/70a6314e-35e4-4f2a-9cfe-cbe904ac5606" />
+
+<img width="1310" height="190" alt="image" src="https://github.com/user-attachments/assets/dffc2733-aa9e-4420-9cf7-e5d3fb680b87" />
+<img width="1297" height="380" alt="image" src="https://github.com/user-attachments/assets/08f89db8-825d-423b-b7d7-ddc1c60a1854" />
+<img width="1282" height="389" alt="image" src="https://github.com/user-attachments/assets/02eecf47-9f19-4585-bac5-b16f311e0cb2" />
+
+<img width="1259" height="190" alt="image" src="https://github.com/user-attachments/assets/208325f3-68a3-49a9-8315-1a1177f0ce2b" />
+<img width="1300" height="379" alt="image" src="https://github.com/user-attachments/assets/90be78d8-e2e9-4059-b955-6a76507ad771" />
+<img width="1282" height="341" alt="image" src="https://github.com/user-attachments/assets/2c90a609-ae24-4cc1-9aa6-23de3679c92b" />
+
+## Now, Creating Gateways.. Internet, NAT and Service Gateways..
+
+## Creating Route Tables for subnets, attaching it to subnet, and adding the gateways in the route rules..
+
+Internet Gateway is attached to web_subnet-rt
+NAT and Service Gateway are attached to app_subnet-rt
+
+<img width="1317" height="141" alt="image" src="https://github.com/user-attachments/assets/d84ef8ad-9aa6-419c-9894-508dbb93d665" />
+<img width="1265" height="520" alt="image" src="https://github.com/user-attachments/assets/71bad475-13d2-4db5-8d44-0dd1490d1192" />
+
+# THANKYOU!
+
+
+
+
+
 
 
 
