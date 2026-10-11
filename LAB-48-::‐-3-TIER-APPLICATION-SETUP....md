@@ -48,4 +48,61 @@ This setup helps us understand subnet design, traffic flow, security lists, gate
 - It is placed in a private database subnet in our basic design.
 - Database access should be allowed only from authorized application servers.
 
+## Main OCI Components..
+
+**- Spoke VCN: Provides a virtual network for the application resources.**
+**- Web Subnet: Hosts the public-facing entry point and web resources, depending on the design.**
+**- App Subnet: Hosts the application server in a private network.**
+**- Database Subnet: Hosts the database in a private network.**
+**- Security Lists: Control permitted inbound and outbound traffic at the subnet level.**
+**- Load Balancer: Distributes incoming requests across configured backend servers.**
+**- Internet Gateway (IGW): Provides a route for permitted internet traffic to and from public resources.**
+**- NAT Gateway: Allows private resources to initiate outbound internet connections without requiring public IP addresses.**
+
+## Basic Security Rules..
+
+Always give App subnet CIDR..
+Traffic only For Web Subnet Can go to the App Subnet and Only the Traffic From App Subnet traffic goes to the Database Subnet..
+
+- Allow HTTP/HTTPS traffic to the public-facing entry point when required.
+- Allow application traffic only from the authorized Web Tier or Load Balancer, according to the design.
+- Allow database traffic only from the authorized Application Tier.
+- Do not expose the database directly to the public internet.
+- Configure route tables and security lists according to the required traffic flow.
+
+## Security List...
+
+1.) WEB SUBNET ::- ( Ingress >> 0.0.0.0/0  //  Egress >> App subnet CIDR.)
+
+2.) APPLICATION (App) SUBNET ::- ( Ingress >> Web Subnet CIDR //  Egress >> Both Web/Database subnet CIDR.)
+
+3.) DATABASE SUBNET ::- ( Ingress >> App Subnet CIDR //  Egress >> App subnet CIDR.)
+
+## Gateway...
+
+1.) WEB SUBNET ::- Internet Gateway.
+
+2.) APPLICATION (App) SUBNET ::- NAT / Service Gateway.
+
+3.) DATABASE SUBNET ::- DB is very secure and isolated place. So we don't give any Gateway. Only we give the single Way that reach to the Database with the help of Security List From the Application Subnet Only Traffic Goes their...
+
+## Conclusion
+
+A 3-Tier Application Setup separates the web, application, and database functions into different layers. In OCI, using separate subnets in a Spoke VCN helps organize resources and control traffic between them.
+This is a basic introduction to 3-Tier Architecture, subnet design, security lists, gateways, and Load Balancer traffic flow.
+
+# Setting Up the 3 Tier Architecture. Creating 3 Subnets in Spoke Vcn with Dedicated Route Tables and Security Lists
+
+
+
+
+
+
+
+
+
+
+
+
+
 
