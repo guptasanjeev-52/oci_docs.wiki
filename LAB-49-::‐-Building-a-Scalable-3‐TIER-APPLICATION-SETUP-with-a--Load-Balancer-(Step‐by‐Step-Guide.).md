@@ -1,6 +1,6 @@
 # In this lab, we will learn how to create a scalable three-tier application in Oracle Cloud Infrastructure (OCI) using a Load Balancer..
 
-A three-tier application has three layers: ** Web Tier**, **Application Tier**, and **Database Tier**. 
+A three-tier application has three layers** Web Tier**, **Application Tier**, and **Database Tier**. 
 A Load Balancer distributes incoming user requests across multiple backend servers.
 This setup improves application availability, traffic distribution, security, and scalability.
 
