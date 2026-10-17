@@ -131,6 +131,12 @@ In OCI, a Load Balancer distributes incoming requests across multiple backend se
 
 ## STEP-BY-STEP GUIDE...
 
+<img width="1182" height="507" alt="image" src="https://github.com/user-attachments/assets/bef920dd-17f8-4552-8ce0-0d3cbe93eb78" />
+<img width="1280" height="409" alt="image" src="https://github.com/user-attachments/assets/8d8988e4-be2a-4865-b3d8-add3bdec67f7" />
+
+## Creating spoke_3tier_vcn in the spoke-network_compartment..
+
+<img width="1224" height="541" alt="image" src="https://github.com/user-attachments/assets/b72a1ed6-4802-4021-8f6c-47ae84d50edf" />
 
 
 
