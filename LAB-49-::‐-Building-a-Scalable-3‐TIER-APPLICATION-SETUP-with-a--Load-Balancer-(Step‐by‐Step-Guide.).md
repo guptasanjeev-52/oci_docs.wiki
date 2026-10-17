@@ -1,42 +1,78 @@
-# Welcome...
+# In this lab, we will learn how to create a scalable three-tier application in Oracle Cloud Infrastructure (OCI) using a Load Balancer..
 
-1. Introduction
-In this lab, we will learn how to create a scalable three-tier application in Oracle Cloud Infrastructure (OCI) using a Load Balancer.
-A three-tier application has three layers: Web Tier, Application Tier, and Database Tier. A Load Balancer distributes incoming user requests across multiple backend servers.
+A three-tier application has three layers:** Web Tier**, **Application Tier**, and **Database Tier**. 
+A Load Balancer distributes incoming user requests across multiple backend servers.
 This setup improves application availability, traffic distribution, security, and scalability.
-2. What Is a Three-Tier Application?
+
+## What Is a Three-Tier Application?
 A Three-Tier Architecture divides an application into three separate layers:
-Web Tier: Receives user requests and serves web content.
-Application Tier: Processes requests and performs application tasks.
-Database Tier: Stores and manages application data.
+
+**Web Tier**: Receives user requests and serves web content.
+**Application Tier**: Processes requests and performs application tasks.
+**Database Tier**: Stores and manages application data.
 Each tier has its own responsibility, making the application easier to manage and secure.
-3. What Is a Load Balancer?
-A Load Balancer distributes incoming network traffic across multiple backend servers.
+
+## What Is a Load Balancer?
+A Load Balancer manage your Traffic & distributes incoming network traffic across multiple backend servers. Also gives you a PUBLIC IP (URL) in numbers with the help of this Outside Traffic Can reach to your Application..
 For example, if 100 users access a website, the Load Balancer can distribute their requests across two web servers instead of sending every request to just one server.
-Benefits:
-Distributes traffic across multiple servers.
-Helps prevent one server from becoming overloaded.
-Improves application availability.
-Supports scaling by adding more backend servers.
-4. What Is Scalability?
-Scalability means increasing or decreasing application resources according to workload.
-For example, if website traffic increases, we can add another web server and register it with the Load Balancer.
-This helps the application handle more users.
-5. OCI Components Required
+Benefits::- Distributes traffic across multiple servers, Helps prevent one server from becoming overloaded.
+Improves application availability, Supports scaling by adding more backend servers.
+
+## 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## OCI Components Required..
+
 In this lab, we will use the following OCI components:
-VCN: Creates a private virtual network for our application.
-Web Subnet: Hosts the web tier resources.
-Application Subnet: Hosts application servers in a private network.
-Database Subnet: Hosts database resources in a private network.
-Load Balancer: Distributes incoming traffic across web backend servers.
-Compute Instances: Run the web and application servers.
-Security Lists: Control permitted network traffic.
-Internet Gateway: Allows permitted internet traffic to and from public resources.
-NAT Gateway: Allows private resources to initiate outbound internet connections without public IP addresses.
-Route Tables: Define where network traffic should go.
-Note: The exact components and subnet design depend on the lab architecture. A database service may be used instead of a database Compute Instance.
-6. Basic Architecture
-The traffic flow will look like this:
+**VCN**: Creates a private virtual network for our application.
+**Web Subnet**: Hosts the web tier resources.
+**Application Subnet**: Hosts application servers in a private network.
+**Database Subnet**: Hosts database resources in a private network.
+**Load Balancer**: Distributes incoming traffic across web backend servers.
+**Compute Instances**: Run the web and application servers.
+**Security Lists**: Control permitted network traffic.
+**Internet Gateway**: Allows permitted internet traffic to and from public resources.
+**NAT Gateway**: Allows private resources to initiate outbound internet connections without public IP addresses.
+**Route Tables**: Define where network traffic should go.
+
+The exact components and subnet design depend on the lab architecture. A database service may be used instead of a database Compute Instance.
+
+## Basic Architecture..
+
+The traffic flow will look like this::
+
+```
              INTERNET USERS
                     |
                     v
@@ -57,7 +93,10 @@ The traffic flow will look like this:
                     |
                     v
               DATABASE TIER
-This is a simplified logical diagram. In the actual OCI configuration, the Load Balancer's placement, subnet configuration, and backend connections depend on the chosen design.
+```
+
+This is a simplified logical diagram. In the actual OCI configuration, the Load Balancer's placement, subnet configuration, and backend connections depend on the chosen design...
+
 7. Security Rules
 We must configure security rules to control traffic between the tiers.
 Load Balancer: Allow HTTP or HTTPS traffic from authorized users as required.
