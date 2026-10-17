@@ -90,6 +90,23 @@ The traffic flow will look like this::
 This is a simplified logical diagram. In the actual OCI configuration, the Load Balancer's placement, subnet configuration, and backend connections depend on the chosen design...
 
 ## Security Rules
+
+## Security List...
+
+1.) WEB SUBNET ::- ( Ingress >> 0.0.0.0/0  //  Egress >> App subnet CIDR.)
+
+2.) APPLICATION (App) SUBNET ::- ( Ingress >> Web Subnet CIDR //  Egress >> Both Web/Database subnet CIDR.)
+
+3.) DATABASE SUBNET ::- ( Ingress >> App Subnet CIDR //  Egress >> App subnet CIDR.)
+
+## Gateway...
+
+1.) WEB SUBNET ::- Internet Gateway.
+
+2.) APPLICATION (App) SUBNET ::- NAT / Service Gateway.
+
+3.) DATABASE SUBNET ::- DB is very secure and isolated place. So we don't give any Gateway. Only we give the single Way that reach to the Database with the help of Security List From the Application Subnet Only Traffic Goes their...
+
 We must configure security rules to control traffic between the tiers..
 
 **Load Balancer**: Allow HTTP or HTTPS traffic from authorized users as required.
