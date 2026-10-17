@@ -155,6 +155,7 @@ In OCI, a Load Balancer distributes incoming requests across multiple backend se
 
 <img width="1224" height="541" alt="image" src="https://github.com/user-attachments/assets/b72a1ed6-4802-4021-8f6c-47ae84d50edf" />
 
+## Creating 3 Subnets according to the 3 Tier Architecture..
 
 
 
