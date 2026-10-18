@@ -164,15 +164,36 @@ In OCI, a Load Balancer distributes incoming requests across multiple backend se
 
 <img width="1260" height="552" alt="image" src="https://github.com/user-attachments/assets/45aecbfc-f0a7-482a-802d-d07ca0839af8" />
 
+## Now, firstly Creating the Gateway and Route table and then attaching the gateway, route-rules, and security rules to the Subnet Manually.
 
+<img width="1334" height="508" alt="image" src="https://github.com/user-attachments/assets/138bd5fb-1795-41f0-a430-8eb40b204624" />
+<img width="1304" height="535" alt="image" src="https://github.com/user-attachments/assets/24ed9375-4a1c-4be6-85e0-62a253916538" />
+<img width="428" height="119" alt="image" src="https://github.com/user-attachments/assets/a47daf76-4d9d-46ed-9b1c-bdd117974074" />
+<img width="1297" height="453" alt="image" src="https://github.com/user-attachments/assets/7fa07104-7ed4-41d2-a6d7-f68d719b3eb2" />
+<img width="633" height="468" alt="image" src="https://github.com/user-attachments/assets/4eebd840-f5a9-4882-8b2d-5c01e1e32d7a" />
+<img width="1353" height="538" alt="image" src="https://github.com/user-attachments/assets/8c5332e6-4fb8-4c5a-a995-dd7a602904cf" />
+<img width="1288" height="525" alt="image" src="https://github.com/user-attachments/assets/69ee8f6b-f46e-43fc-9d67-c7a127147be2" />
 
+**Adding Manually Created Route Table..**
 
+<img width="1059" height="538" alt="image" src="https://github.com/user-attachments/assets/22767474-aea2-4b95-8c50-d9a5c39b8eee" />
+<img width="592" height="121" alt="image" src="https://github.com/user-attachments/assets/f8d3e6a9-9203-4057-8740-e52e0dbdfbe9" />
 
+**Adding Manually Created Security list to Rules..**
 
-
+<img width="1309" height="533" alt="image" src="https://github.com/user-attachments/assets/10eeb636-2bfd-4716-b628-5cf394eb83ef" />
+<img width="1326" height="522" alt="image" src="https://github.com/user-attachments/assets/1a88f973-0470-46fe-9c95-b774086bd00d" />
 <img width="1296" height="244" alt="image" src="https://github.com/user-attachments/assets/bc6ddb6b-b272-44da-8023-b32e426c1c4b" />
 <img width="1290" height="410" alt="image" src="https://github.com/user-attachments/assets/f300adf8-d699-401f-a46f-37b9c1f451c2" />
 <img width="1302" height="347" alt="image" src="https://github.com/user-attachments/assets/154be4c4-19e1-4422-8a31-c62e74c01980" />
+
+
+
+
+
+
+
+
 <img width="1341" height="245" alt="image" src="https://github.com/user-attachments/assets/318fe43b-1db8-4036-8dab-3c155ba9ffbc" />
 <img width="1315" height="493" alt="image" src="https://github.com/user-attachments/assets/cc8d94dc-ae40-44de-8ed4-bae01a972e91" />
 <img width="1300" height="412" alt="image" src="https://github.com/user-attachments/assets/d2ce8d4c-2e66-4722-b9e4-1f9aafaff8f9" />
