@@ -173,6 +173,7 @@ In OCI, a Load Balancer distributes incoming requests across multiple backend se
 
 
 
+
 ## HUB VCN Rules...
 
 <img width="1336" height="373" alt="image" src="https://github.com/user-attachments/assets/a3e324db-0bb4-4b5f-8438-9586d465d612" />
