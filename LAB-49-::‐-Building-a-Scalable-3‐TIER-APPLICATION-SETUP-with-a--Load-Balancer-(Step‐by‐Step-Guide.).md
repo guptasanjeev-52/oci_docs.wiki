@@ -148,6 +148,16 @@ In OCI, a Load Balancer distributes incoming requests across multiple backend se
 
 ## STEP-BY-STEP GUIDE...
 
+## HUB VCN Rules...
+
+<img width="1336" height="373" alt="image" src="https://github.com/user-attachments/assets/a3e324db-0bb4-4b5f-8438-9586d465d612" />
+<img width="1305" height="345" alt="image" src="https://github.com/user-attachments/assets/5d0f3ceb-79ef-48fe-b134-0817b2eeee4d" />
+<img width="1290" height="266" alt="image" src="https://github.com/user-attachments/assets/2b0fe7c0-ca80-4f9d-a376-f067da7224fd" />
+<img width="1316" height="447" alt="image" src="https://github.com/user-attachments/assets/c2a4bce4-4d3d-4904-b61d-4d1e76e3f292" />
+<img width="1284" height="364" alt="image" src="https://github.com/user-attachments/assets/51c7f0ed-103c-4fb4-ab41-70bab9c70e98" />
+
+***
+
 <img width="1182" height="507" alt="image" src="https://github.com/user-attachments/assets/bef920dd-17f8-4552-8ce0-0d3cbe93eb78" />
 <img width="1280" height="409" alt="image" src="https://github.com/user-attachments/assets/8d8988e4-be2a-4865-b3d8-add3bdec67f7" />
 
@@ -164,7 +174,7 @@ In OCI, a Load Balancer distributes incoming requests across multiple backend se
 
 <img width="1260" height="552" alt="image" src="https://github.com/user-attachments/assets/45aecbfc-f0a7-482a-802d-d07ca0839af8" />
 
-## Now, firstly Creating the Gateway and Route table and then attaching the gateway, route-rules, and security rules to the Subnet Manually.
+## Now, firstly Creating the Gateway and Route table and then attaching the gateway, route-rules, and security rules to the WEB Subnet Manually.
 
 <img width="1334" height="508" alt="image" src="https://github.com/user-attachments/assets/138bd5fb-1795-41f0-a430-8eb40b204624" />
 <img width="1304" height="535" alt="image" src="https://github.com/user-attachments/assets/24ed9375-4a1c-4be6-85e0-62a253916538" />
@@ -187,7 +197,7 @@ In OCI, a Load Balancer distributes incoming requests across multiple backend se
 <img width="1290" height="410" alt="image" src="https://github.com/user-attachments/assets/f300adf8-d699-401f-a46f-37b9c1f451c2" />
 <img width="1302" height="347" alt="image" src="https://github.com/user-attachments/assets/154be4c4-19e1-4422-8a31-c62e74c01980" />
 
-
+## Now, Secondly Creating the Gateway and Route table and then attaching the gateway, route-rules, and security rules to the WEB Subnet Manually.
 
 
 
@@ -207,13 +217,6 @@ In OCI, a Load Balancer distributes incoming requests across multiple backend se
 
 
 
-## HUB VCN Rules...
-
-<img width="1336" height="373" alt="image" src="https://github.com/user-attachments/assets/a3e324db-0bb4-4b5f-8438-9586d465d612" />
-<img width="1305" height="345" alt="image" src="https://github.com/user-attachments/assets/5d0f3ceb-79ef-48fe-b134-0817b2eeee4d" />
-<img width="1290" height="266" alt="image" src="https://github.com/user-attachments/assets/2b0fe7c0-ca80-4f9d-a376-f067da7224fd" />
-<img width="1316" height="447" alt="image" src="https://github.com/user-attachments/assets/c2a4bce4-4d3d-4904-b61d-4d1e76e3f292" />
-<img width="1284" height="364" alt="image" src="https://github.com/user-attachments/assets/51c7f0ed-103c-4fb4-ab41-70bab9c70e98" />
 
 
 
