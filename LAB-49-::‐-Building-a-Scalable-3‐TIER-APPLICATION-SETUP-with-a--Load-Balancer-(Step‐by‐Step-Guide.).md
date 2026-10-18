@@ -157,6 +157,29 @@ In OCI, a Load Balancer distributes incoming requests across multiple backend se
 
 ## Creating 3 Subnets according to the 3 Tier Architecture..
 
+<img width="1318" height="140" alt="image" src="https://github.com/user-attachments/assets/af4748ee-cb9f-40eb-9952-3438f624f650" />
+<img width="1296" height="492" alt="image" src="https://github.com/user-attachments/assets/b607ca7e-3e96-482b-8cce-eb6eea454229" />
+
+## Creating Seprate-seprate Security List For 3 Subnets..
+
+<img width="1260" height="552" alt="image" src="https://github.com/user-attachments/assets/45aecbfc-f0a7-482a-802d-d07ca0839af8" />
+<img width="1296" height="244" alt="image" src="https://github.com/user-attachments/assets/bc6ddb6b-b272-44da-8023-b32e426c1c4b" />
+<img width="1290" height="410" alt="image" src="https://github.com/user-attachments/assets/f300adf8-d699-401f-a46f-37b9c1f451c2" />
+<img width="1302" height="347" alt="image" src="https://github.com/user-attachments/assets/154be4c4-19e1-4422-8a31-c62e74c01980" />
+<img width="1341" height="245" alt="image" src="https://github.com/user-attachments/assets/318fe43b-1db8-4036-8dab-3c155ba9ffbc" />
+
+
+
+
+
+
+## HUB VCN Rules...
+
+<img width="1336" height="373" alt="image" src="https://github.com/user-attachments/assets/a3e324db-0bb4-4b5f-8438-9586d465d612" />
+<img width="1305" height="345" alt="image" src="https://github.com/user-attachments/assets/5d0f3ceb-79ef-48fe-b134-0817b2eeee4d" />
+<img width="1290" height="266" alt="image" src="https://github.com/user-attachments/assets/2b0fe7c0-ca80-4f9d-a376-f067da7224fd" />
+<img width="1316" height="447" alt="image" src="https://github.com/user-attachments/assets/c2a4bce4-4d3d-4904-b61d-4d1e76e3f292" />
+<img width="1284" height="364" alt="image" src="https://github.com/user-attachments/assets/51c7f0ed-103c-4fb4-ab41-70bab9c70e98" />
 
 
 
