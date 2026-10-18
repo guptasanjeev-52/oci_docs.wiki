@@ -163,10 +163,22 @@ In OCI, a Load Balancer distributes incoming requests across multiple backend se
 ## Creating Seprate-seprate Security List For 3 Subnets..
 
 <img width="1260" height="552" alt="image" src="https://github.com/user-attachments/assets/45aecbfc-f0a7-482a-802d-d07ca0839af8" />
+
+
+
+
+
+
+
 <img width="1296" height="244" alt="image" src="https://github.com/user-attachments/assets/bc6ddb6b-b272-44da-8023-b32e426c1c4b" />
 <img width="1290" height="410" alt="image" src="https://github.com/user-attachments/assets/f300adf8-d699-401f-a46f-37b9c1f451c2" />
 <img width="1302" height="347" alt="image" src="https://github.com/user-attachments/assets/154be4c4-19e1-4422-8a31-c62e74c01980" />
 <img width="1341" height="245" alt="image" src="https://github.com/user-attachments/assets/318fe43b-1db8-4036-8dab-3c155ba9ffbc" />
+<img width="1315" height="493" alt="image" src="https://github.com/user-attachments/assets/cc8d94dc-ae40-44de-8ed4-bae01a972e91" />
+<img width="1300" height="412" alt="image" src="https://github.com/user-attachments/assets/d2ce8d4c-2e66-4722-b9e4-1f9aafaff8f9" />
+<img width="1314" height="240" alt="image" src="https://github.com/user-attachments/assets/98952f5e-b5c0-4bd1-96fa-fa84a1cef2c2" />
+
+
 
 
 
