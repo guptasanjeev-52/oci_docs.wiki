@@ -206,10 +206,48 @@ Nexus-spoke_3tier_vcn >>> Web Subnet >> App_subnet >> Database_subnet.
 <img width="1294" height="537" alt="image" src="https://github.com/user-attachments/assets/a3bb8cdc-6c28-494d-8904-b6d208c6b1f0" />
 <img width="1277" height="383" alt="image" src="https://github.com/user-attachments/assets/bc6ea079-5c0d-45d0-b236-20810f7451d5" />
 
+<img width="1296" height="537" alt="image" src="https://github.com/user-attachments/assets/1fed1a3b-d507-47b8-b823-0683c074286b" />
+<img width="1312" height="552" alt="image" src="https://github.com/user-attachments/assets/0ad8fd45-598f-436a-b247-b26e160a5a3b" />
+<img width="1293" height="386" alt="image" src="https://github.com/user-attachments/assets/25af668c-1921-42d1-952d-e72d4e392fba" />
+<img width="1285" height="388" alt="image" src="https://github.com/user-attachments/assets/361e152f-cd5d-491c-9c48-0867df870ec7" />
+<img width="1309" height="409" alt="image" src="https://github.com/user-attachments/assets/b26b3afd-f1dd-4669-b8c8-a6cd5ee070b5" />
 
+## Adding Routing Rules in Route Table...(In both Hub & Spoke)..
 
+### HUB.
 
+<img width="915" height="141" alt="image" src="https://github.com/user-attachments/assets/dff3320a-f6c8-47f8-a717-d7aefd678f03" />
+<img width="667" height="90" alt="image" src="https://github.com/user-attachments/assets/f24b11df-5d16-496d-8f00-2a95f3dee281" />
+<img width="1272" height="477" alt="image" src="https://github.com/user-attachments/assets/3d5197b7-1fac-404d-ba16-47d643131eed" />
 
+### SPOKE.
+
+<img width="457" height="82" alt="image" src="https://github.com/user-attachments/assets/73c4445b-222e-4a6a-8406-67e8f7a7f76a" />
+<img width="781" height="138" alt="image" src="https://github.com/user-attachments/assets/b5a783e0-0c35-43e9-b96c-c6c34c90d0c1" />
+<img width="1299" height="540" alt="image" src="https://github.com/user-attachments/assets/3e18c88e-ab14-4f1e-b25d-f4ae84b6c2fb" />
+
+<img width="822" height="145" alt="image" src="https://github.com/user-attachments/assets/18c3d138-3efa-4b0f-bea8-9be93c9d7c80" />
+<img width="479" height="82" alt="image" src="https://github.com/user-attachments/assets/79f0e6c5-858b-4e87-8b37-99026da35f6b" />
+<img width="1279" height="518" alt="image" src="https://github.com/user-attachments/assets/b9069c9b-1833-4b1e-a717-299172909db2" />
+
+<img width="720" height="144" alt="image" src="https://github.com/user-attachments/assets/06c52719-6a30-41b3-8af4-198a0f6f8d77" />
+<img width="627" height="75" alt="image" src="https://github.com/user-attachments/assets/dde28a8b-7cb2-4067-882a-fe83a782044e" />
+<img width="1279" height="543" alt="image" src="https://github.com/user-attachments/assets/5acfb0d4-2b4f-4d53-b9c8-e39b55b292d7" />
+
+## Deploy Jump/Host(Bastion) server and Amazon (App) server...
+
+ After Completing the Network Setup in OCI,I am now Moving to the server deployment phase. Now, I will Create a Jump/Host Called Bastion_server inside    the Public_subnet to access the private Environment. I will also launch an Application server named Amazon_server in the App_subnet.
+ Finally, I will Configure the Amazon_server to display an index.html webpage representing the Amazon Application.
+
+## Bastion_server.
+
+<img width="534" height="132" alt="image" src="https://github.com/user-attachments/assets/b29472d9-81c0-4503-8725-9580bd36254a" />
+<img width="701" height="535" alt="image" src="https://github.com/user-attachments/assets/602185d9-5d78-4e0f-ad26-f922a9ff7a89" />
+<img width="553" height="529" alt="image" src="https://github.com/user-attachments/assets/0fc70135-bf6b-44de-993a-7f8516aa855f" />
+<img width="661" height="289" alt="image" src="https://github.com/user-attachments/assets/38174b94-bad3-4cc3-8d9d-94181beda717" />
+<img width="668" height="392" alt="image" src="https://github.com/user-attachments/assets/d7cdf6bd-7027-4efe-a9c7-086991ffcd13" />
+
+ 
 
 
 
