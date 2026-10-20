@@ -175,6 +175,20 @@ Nexus-spoke_3tier_vcn >>> Web Subnet >> App_subnet >> Database_subnet.
 
 ## Nexus-Hub_vcn (Security list)..
 
+<img width="1295" height="532" alt="image" src="https://github.com/user-attachments/assets/a31077b7-eb76-4bf9-8d0c-c781fdd53814" />
+<img width="1308" height="190" alt="image" src="https://github.com/user-attachments/assets/ffc532da-3c1d-4327-924c-e27a415bdbba" />
+<img width="1294" height="513" alt="image" src="https://github.com/user-attachments/assets/6b555dcc-663e-4fac-9e84-1f1478e62e21" />
+<img width="1286" height="365" alt="image" src="https://github.com/user-attachments/assets/113706df-4bb9-4bbd-b5c1-26c89302073e" />
+
+## Nexus-Spoke_3tier_vcn (Security list)
+
+### 1.) WEB SUBNET..
+
+<img width="1146" height="526" alt="image" src="https://github.com/user-attachments/assets/571fc1e1-384d-4a91-ac96-e33ee96f8a1a" />
+<img width="1298" height="389" alt="image" src="https://github.com/user-attachments/assets/b101ef1c-f176-4496-a063-26a9ff990045" />
+<img width="1300" height="386" alt="image" src="https://github.com/user-attachments/assets/74a8834b-de15-4853-86e4-73542032e2f0" />
+
+### 2.) APP SUBNET..
 
 
 
