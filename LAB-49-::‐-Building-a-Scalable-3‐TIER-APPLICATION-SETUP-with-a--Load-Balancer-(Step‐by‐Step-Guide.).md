@@ -173,6 +173,7 @@ Nexus-spoke_3tier_vcn >>> Web Subnet >> App_subnet >> Database_subnet.
 <img width="1056" height="402" alt="image" src="https://github.com/user-attachments/assets/96656f9d-8696-496b-92cd-6d23cb7b97ed" />
 <img width="1114" height="361" alt="image" src="https://github.com/user-attachments/assets/9a09446e-4a04-4310-9516-fb0b28312d1a" />
 
+## Nexus-Hub_vcn (Security list)..
 
 
 
