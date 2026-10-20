@@ -296,6 +296,18 @@ sudo dnf install httpd
 **If you are unable to connect to internet to download package but your connection seems complete then navigate to your ITSM_subnet-RT and delete route to Service Gateway and try again, run following command.**
 
 ```
+sudo firewall-cmd --list-all
+```
+```
+sudo firewall-cmd --permanent --add-service=http
+```
+```
+sudo firewall-cmd --reload
+```
+```
+sudo firewall-cmd --list-all
+```
+<img width="625" height="349" alt="image" src="https://github.com/user-attachments/assets/e74825d8-ffa6-4742-bc02-3c3580933fe9" />
 
 
 
