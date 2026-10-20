@@ -164,13 +164,13 @@ In OCI, a Load Balancer distributes incoming requests across multiple backend se
 Nexus-hub_vcn >>> Public Subnet.
 ```
 ```
-Nexus-spoke_vcn >>> Web Subnet >> App_subnet >> Database_subnet.
+Nexus-spoke_3tier_vcn >>> Web Subnet >> App_subnet >> Database_subnet.
 ```
 
 <img width="1282" height="519" alt="image" src="https://github.com/user-attachments/assets/4a1ad261-ca98-4167-a86a-80edc536ad36" />
 <img width="1230" height="448" alt="image" src="https://github.com/user-attachments/assets/9ec55b4d-f434-4c2f-87fb-76bd29d1e044" />
 
-<img width="940" height="462" alt="image" src="https://github.com/user-attachments/assets/2bc6de99-53c5-448b-a63c-1cac4f2145c3" />
+<img width="1056" height="402" alt="image" src="https://github.com/user-attachments/assets/96656f9d-8696-496b-92cd-6d23cb7b97ed" />
 <img width="1114" height="361" alt="image" src="https://github.com/user-attachments/assets/9a09446e-4a04-4310-9516-fb0b28312d1a" />
 
 
