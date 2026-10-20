@@ -247,9 +247,55 @@ Nexus-spoke_3tier_vcn >>> Web Subnet >> App_subnet >> Database_subnet.
 <img width="661" height="289" alt="image" src="https://github.com/user-attachments/assets/38174b94-bad3-4cc3-8d9d-94181beda717" />
 <img width="668" height="392" alt="image" src="https://github.com/user-attachments/assets/d7cdf6bd-7027-4efe-a9c7-086991ffcd13" />
 
- 
+```
+ssh -i /path-to-private-key opc@public-IP
+```
+```
+ssh -i /root/ssh-keys/private_key.pem opc@129.213.154.55
+```
+```
+sudo dnf install telnet
+```
 
+<img width="818" height="690" alt="image" src="https://github.com/user-attachments/assets/11e0df91-688c-4eba-bbb9-98c1313505aa" />
+<img width="309" height="93" alt="image" src="https://github.com/user-attachments/assets/b55fddc0-5a6d-4407-8913-18c06b2ab248" />
 
+```
+mkdir ssh-keys
+```
+## Paste the private key which had been received while creating the Bastion server Instance.. 
+```
+vi /root/ssh-keys/private_key.pem
+```
+```
+chmod 400 /root/ssh-keys/private_key.pem
+```
+```
+ls -lrth ssh-keys
+```
+<img width="581" height="183" alt="image" src="https://github.com/user-attachments/assets/d63bde93-4186-4943-8584-407781d32dfe" />
+
+## Amazon_server.
+
+<img width="644" height="547" alt="image" src="https://github.com/user-attachments/assets/732437ae-68e1-4b21-babf-db6c7e77b066" />
+<img width="630" height="507" alt="image" src="https://github.com/user-attachments/assets/79e06f21-dca7-480f-ac02-e12e0c6d8d74" />
+<img width="644" height="377" alt="image" src="https://github.com/user-attachments/assets/1eb5da20-4c5e-495b-bc20-b77515ee9c58" />
+<img width="622" height="129" alt="image" src="https://github.com/user-attachments/assets/88ecbaf3-aa5e-406d-ad83-167d49b817a1" />
+
+```
+ssh -i /root/ssh-keys/private_key.pem opc@10.0.1.79
+```
+<img width="682" height="220" alt="image" src="https://github.com/user-attachments/assets/3100c107-ebac-4609-99eb-ecaa40f0b11f" />
+
+```
+sudo dnf install httpd
+```
+<img width="1095" height="534" alt="image" src="https://github.com/user-attachments/assets/5d3d9b0c-f757-4a9b-b982-ec0acfc69c63" />
+<img width="1344" height="721" alt="image" src="https://github.com/user-attachments/assets/7db1f7df-c964-4f89-a63a-05c922887616" />
+
+**If you are unable to connect to internet to download package but your connection seems complete then navigate to your ITSM_subnet-RT and delete route to Service Gateway and try again, run following command.**
+
+```
 
 
 
