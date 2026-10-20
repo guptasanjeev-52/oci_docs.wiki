@@ -190,9 +190,21 @@ Nexus-spoke_3tier_vcn >>> Web Subnet >> App_subnet >> Database_subnet.
 
 ### 2.) APP SUBNET..
 
+<img width="1295" height="522" alt="image" src="https://github.com/user-attachments/assets/0108f764-0dae-4e0c-b264-bc30b1f260ae" />
+<img width="1307" height="524" alt="image" src="https://github.com/user-attachments/assets/b14876fc-8cd0-4173-a32b-d86590e2342e" />
+<img width="1280" height="367" alt="image" src="https://github.com/user-attachments/assets/496d43d1-a577-40c7-a33e-0603799a9347" />
 
+### 3.) DATABASE SUBNET..
 
+<img width="1260" height="522" alt="image" src="https://github.com/user-attachments/assets/0b2f9b62-143a-490e-9fd1-399b468d8864" />
+<img width="1312" height="460" alt="image" src="https://github.com/user-attachments/assets/0155557f-dca4-4552-b506-c3ce21afbb80" />
+<img width="1287" height="358" alt="image" src="https://github.com/user-attachments/assets/f1fdccba-6451-4b79-aaf0-a7d0984c770d" />
 
+## ## Creating All Necessary Gateways..(In both Hub & Spoke)..
+
+<img width="1288" height="538" alt="image" src="https://github.com/user-attachments/assets/4f1c29f5-d836-4c8c-acef-f257f75944ac" />
+<img width="1294" height="537" alt="image" src="https://github.com/user-attachments/assets/a3bb8cdc-6c28-494d-8904-b6d208c6b1f0" />
+<img width="1277" height="383" alt="image" src="https://github.com/user-attachments/assets/bc6ea079-5c0d-45d0-b236-20810f7451d5" />
 
 
 
