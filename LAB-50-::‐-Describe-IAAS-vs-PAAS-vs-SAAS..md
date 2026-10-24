@@ -1,7 +1,5 @@
 # IAAS vs PAAS vs SAAS.
 
-## ITSM ::- Stands for [IT SERVICE MANAGEMENT] It is the process of managing and Delivering IT services to USERS.
-
 ## Types of Cloud Services..
 
 ## 1.) IAAS (Infrastructure as a service.)
