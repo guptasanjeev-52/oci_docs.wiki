@@ -114,6 +114,9 @@ sudo systemctl status httpd
 sudo systemctl start httpd
 ```
 ```
+sudo systemctl enable httpd
+```
+```
 sudo systemctl status httpd
 ```
 <img width="567" height="299" alt="image" src="https://github.com/user-attachments/assets/000d982e-2cb1-4239-ac9f-ab27c527112c" />
