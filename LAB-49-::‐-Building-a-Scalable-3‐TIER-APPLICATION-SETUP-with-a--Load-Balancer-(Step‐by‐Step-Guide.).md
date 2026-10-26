@@ -309,7 +309,9 @@ sudo firewall-cmd --list-all
 ```
 <img width="625" height="349" alt="image" src="https://github.com/user-attachments/assets/e74825d8-ffa6-4742-bc02-3c3580933fe9" />
 
-
+```
+sudo systemctl enable httpd
+```
 
 
 
