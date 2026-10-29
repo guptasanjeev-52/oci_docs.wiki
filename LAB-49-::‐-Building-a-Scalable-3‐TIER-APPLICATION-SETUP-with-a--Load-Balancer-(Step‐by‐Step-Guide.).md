@@ -15,25 +15,6 @@ A Three-Tier Architecture divides an application into three separate layers:
 
 Each tier has its own responsibility, making the application easier to manage and secure.
 
-## What Is a Load Balancer?
-A Load Balancer manage your Traffic & distributes incoming network traffic across multiple backend servers. Also gives you a PUBLIC IP (URL) in numbers with the help of this Outside Traffic Can reach to your Application..
-For example, if 100 users access a website, the Load Balancer can distribute their requests across two web servers instead of sending every request to just one server.
-Benefits::- Distributes traffic across multiple servers, Helps prevent one server from becoming overloaded.
-            Improves application availability, Supports scaling by adding more backend servers.
-
-## Horizontal Scaling ::- If you have no. of servers for same Application. It means adding more servers (instances) to handle more Traffic or Workload..
-**Example**:- Imagine you have one Shop and Many Customers are Coming. One person Cannot Handle all the Customers at the Same time, 
-              So you Open More Counters in the shop and Divide the Work Between Them..
-              Similarly, In OCI instead of Increasing the power of One server, We add More Servers...
-
-## ROUND ROBIN ::- It is a Service Sequence (Weighted Round robin) Giving a Weight or a Priority Number..
-                   It Depends on CPU and RAM on the Servers..
-(It's not mandatory, But when the Client Says then Only we Use [Industry level Things])
-            
-## Least Connection ::- Least Connection is Load Balancing Method That sends a new Request to the Backend Server having the Fewest Active Connections.. 
-
-## IP HASH ::- No use in INDUSTRY..
-
 ## OCI Components Required..
 
 In this lab, we will use the following OCI components::-
@@ -310,8 +291,117 @@ sudo firewall-cmd --list-all
 <img width="625" height="349" alt="image" src="https://github.com/user-attachments/assets/e74825d8-ffa6-4742-bc02-3c3580933fe9" />
 
 ```
+ping 10.0.1.79
+```
+```
+telnet 10.0.1.79 80
+```
+<img width="602" height="218" alt="image" src="https://github.com/user-attachments/assets/0f634682-ba47-42d3-a1ed-b5e6eae7c2b5" />
+
+## While Troubleshooting in Firewall is Disabled Run this Command...
+```
 sudo systemctl enable httpd
 ```
+```
+sudo -i
+```
+```
+cd /var/www/html
+```
+```
+vi index.html
+```
+
+<img width="662" height="145" alt="image" src="https://github.com/user-attachments/assets/1f50dfb8-5f65-483c-be1b-4d10df67b3ae" />
+
+(Github link for Html file)::- https://github.com/Ayushi-srivastav/OCI/wiki/Html-file-Script-for-ITSM-Tool
+
+## What Is a Load Balancer?
+
+A Load Balancer manage your Traffic & distributes incoming network traffic across multiple backend servers. Also gives you a PUBLIC IP (URL) in numbers with the help of this Outside Traffic Can reach to your Application..
+For example, if 100 users access a website, the Load Balancer can distribute their requests across two web servers instead of sending every request to just one server.
+Benefits::- Distributes traffic across multiple servers, Helps prevent one server from becoming overloaded.
+            Improves application availability, Supports scaling by adding more backend servers.
+
+## Horizontal Scaling ::- If you have no. of servers for same Application. It means adding more servers (instances) to handle more Traffic or Workload..
+**Example**:- Imagine you have one Shop and Many Customers are Coming. One person Cannot Handle all the Customers at the Same time, 
+              So you Open More Counters in the shop and Divide the Work Between Them..
+              Similarly, In OCI instead of Increasing the power of One server, We add More Servers...
+
+## ROUND ROBIN ::- It is a Service Sequence (Weighted Round robin) Giving a Weight or a Priority Number..
+                   It Depends on CPU and RAM on the Servers..
+(It's not mandatory, But when the Client Says then Only we Use [Industry level Things])
+            
+## Least Connection ::- Least Connection is Load Balancing Method That sends a new Request to the Backend Server having the Fewest Active Connections.. 
+
+## IP HASH ::- No use in INDUSTRY..
+
+```
+Burger menu > Networking > Load balancer (under Load Balancers)
+```
+<img width="675" height="499" alt="image" src="https://github.com/user-attachments/assets/945c0988-c551-4ac6-baa1-f64102ceb98d" />
+
+## Creating a Load Balancer..
+
+**We will Create Load Balancer Under the Spoke Network Compartment.. **
+
+Give a Load Balancer name, select the Visibility type based on your access requirements, and choose the appropriate public IP configuration. Use **Public** visibility when the load balancer must accept traffic from external users over the internet, or** Private **visibility when access is limited to internal users, such as employees within the organization's network. If you select Public visibility, choose** Ephemeral** as the Public IP Address Type to have OCI automatically assign a temporary public IP address.
+
+<img width="810" height="354" alt="image" src="https://github.com/user-attachments/assets/3aae680b-03de-4ab8-9f4a-1a418551fdd3" />
+<img width="1329" height="353" alt="image" src="https://github.com/user-attachments/assets/bffbdd6a-c625-4836-82ba-61e7c8e27584" />
+<img width="1322" height="274" alt="image" src="https://github.com/user-attachments/assets/bf2823d4-2781-494d-a2e6-1d393acda84e" />
+
+**Select **spoke_3tier_vcn** as the VCN and **web_subnet** as the subnet. Because the load balancer is deployed in the web_subnet (a public subnet), OCI assigns it a public IP address from the subnet's associated public IP space, enabling it to receive traffic from external users.**
+
+<img width="1334" height="276" alt="image" src="https://github.com/user-attachments/assets/81eade50-4fbe-49db-8790-e4a384777220" />
+
+**Specify the Load Balancing Policy, then select the Compartment that contains the backend servers. Click Add Instances and choose the compute instances that will serve as the Backend Servers for the load balancer.**
+
+<img width="1331" height="467" alt="image" src="https://github.com/user-attachments/assets/9c9b2ce3-2360-4b48-b462-8c6de8693666" />
+<img width="1350" height="548" alt="image" src="https://github.com/user-attachments/assets/774991be-2c7e-42c7-aaee-77e4c0e4ceac" />
+<img width="1308" height="286" alt="image" src="https://github.com/user-attachments/assets/78a214f3-7779-4181-89c8-3092402e9fba" />
+
+**Specify the Health Check Policy by selecting the appropriate Protocol and Port. The load balancer uses these settings to periodically probe backend servers and verify that they are healthy, responsive, and capable of serving client requests.**
+
+<img width="1283" height="291" alt="image" src="https://github.com/user-attachments/assets/db509915-2bef-48e8-9949-0e73025e6096" />
+<img width="1307" height="449" alt="image" src="https://github.com/user-attachments/assets/c74c97b8-9786-4e00-8d82-8a6c8fc9360a" />
+
+**Provide a Backend Set Name, and in the Security List section, select Manually. This allows you to configure the required security rules yourself rather than having OCI automatically create or update them, giving you greater control over network access and traffic flow to the backend servers.**
+
+<img width="1024" height="169" alt="image" src="https://github.com/user-attachments/assets/1e4900f4-6fb0-41f2-b5c3-c3dfe8b26093" />
+<img width="849" height="369" alt="image" src="https://github.com/user-attachments/assets/89014cec-a51a-4563-91f9-90d76be0501b" />
+
+**Provide a Listener Name, select the appropriate Protocol and Port, and then create the listener. The listener acts as the entry point for client traffic, accepting incoming connections on the specified protocol and port and forwarding them to the associated backend set based on the configured load balancing policy.**
+
+<img width="1309" height="389" alt="image" src="https://github.com/user-attachments/assets/a87fe9cf-b5cb-4d63-b0d2-0210845b74be" />
+<img width="1199" height="455" alt="image" src="https://github.com/user-attachments/assets/60a80d24-4770-47b9-810e-40fc62010548" />
+<img width="1346" height="538" alt="image" src="https://github.com/user-attachments/assets/fc919193-fb23-4c53-93fd-1755a7823637" />
+<img width="668" height="489" alt="image" src="https://github.com/user-attachments/assets/2126db43-7e8f-4e74-8237-32ba0b195b1e" />
+
+## Testing Application..
+
+Now loading the app using the public Ip of Load balancer
+Since we are using http protocol and https protocol we need to input,
+```
+ http://143.47.114.236
+```
+<img width="1348" height="677" alt="image" src="https://github.com/user-attachments/assets/954bd083-11cf-4471-b634-c1faed767ada" />
+
+## Running Successfully...
+
+# THANKYOU!
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
