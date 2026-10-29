@@ -99,6 +99,25 @@ yum list installed unzip
 
 <img width="1365" height="551" alt="image" src="https://github.com/user-attachments/assets/23ff968b-4792-40ff-ab03-33516ab2bc2e" />
 
+## Testing..
+
+```
+yum list installed curl telnet firewalld httpd unzip 
+```
+```
+systemctl status httpd
+```
+```
+sudo netstat -plan | grep ':80'
+```
+<img width="802" height="209" alt="image" src="https://github.com/user-attachments/assets/a9ec4f4a-e2d8-4071-aa34-583dc9406e4a" />
+<img width="903" height="122" alt="image" src="https://github.com/user-attachments/assets/9fcb1aa8-88eb-40f6-b51d-2e6a395752b3" />
+<img width="679" height="531" alt="image" src="https://github.com/user-attachments/assets/7e5906b4-d434-45b5-893a-8d6fe8932547" />
+<img width="827" height="199" alt="image" src="https://github.com/user-attachments/assets/fe9be4f0-0d20-4c3f-bfa8-5cdf1d0850da" />
+
+## SUCCESFUL..
+
+# THANKYOU!
 
 
 
