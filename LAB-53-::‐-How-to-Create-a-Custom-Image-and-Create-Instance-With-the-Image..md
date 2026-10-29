@@ -55,3 +55,60 @@ Now, "Web-Server-2" can start with the same operating system and installed Apach
                  Creating a Custom Image from a Running Instance causes OCI to Shut Down and Restart that Instance.
                  Custom Images are Useful For Server replication, Application Deployment and Maintaining Consistent Configurations.
 
+## Follow the step-by-step guide...
+
+**Navigating to the Details page of the instance for which you want to create a Custom Image..**
+
+**Click the Actions, select More actions, and then click CREATE CUSTOM IMAGE.**
+
+<img width="1341" height="552" alt="image" src="https://github.com/user-attachments/assets/680360bf-041f-48f8-945e-c32a392d2127" />
+
+**Select the Compartment where you want to create the Custom Image, provide a Custom Image Name, and click Create Custom Image.**
+
+<img width="1280" height="390" alt="image" src="https://github.com/user-attachments/assets/eb062faa-e999-438a-bfd5-7fdc5b65955d" />
+<img width="289" height="80" alt="image" src="https://github.com/user-attachments/assets/05e9f634-88ee-4d0e-96c8-ca4ccfa89599" />
+<img width="1321" height="499" alt="image" src="https://github.com/user-attachments/assets/132ffd36-d55e-45b3-81c9-92b8bf220d61" />
+
+**First, check the installed applications on the app server by running the command below.**
+
+```
+yum list installed
+```
+To check whether specific applications are installed, we use the following command.
+
+```
+yum list installed curl telnet firewalld httpd
+```
+```
+yum list installed unzip
+```
+<img width="702" height="595" alt="image" src="https://github.com/user-attachments/assets/e317d1d4-8d4d-4688-8822-723a515278cb" />
+<img width="726" height="156" alt="image" src="https://github.com/user-attachments/assets/dc0abb8a-4cdb-4a70-85c4-6858508abbba" />
+
+## Creating a new Instance from the Custom Image..
+
+**In the Image section choose Custom Image and choose the created Custom Image..**
+
+<img width="1303" height="455" alt="image" src="https://github.com/user-attachments/assets/b7d55f4a-e558-4913-8884-aeaf1a97d08d" />
+<img width="1363" height="464" alt="image" src="https://github.com/user-attachments/assets/b701fdfe-326b-4c05-a6e1-79886eefc1f9" />
+<img width="1108" height="536" alt="image" src="https://github.com/user-attachments/assets/b0466b53-fd9b-4132-bd6d-ef22bd028398" />
+<img width="1295" height="592" alt="image" src="https://github.com/user-attachments/assets/5436c0e4-04e9-4491-9aec-fce90a40d3e4" />
+<img width="1301" height="516" alt="image" src="https://github.com/user-attachments/assets/83cd050c-2a3d-429b-b6e9-298a557b78dc" />
+
+## 2nd Method..(For Creating a Instance directly From the Custom Image Section..)
+
+<img width="1365" height="551" alt="image" src="https://github.com/user-attachments/assets/23ff968b-4792-40ff-ab03-33516ab2bc2e" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
