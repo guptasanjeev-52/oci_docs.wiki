@@ -11,13 +11,13 @@ There are two types of rules::-
 **Egress Rules**: Control outgoing traffic.
 
 ## What is Stateful::-
-**Stateful**means OCI automatically remembers an established network connection.
+**Stateful** means OCI automatically remembers an established network connection.
 When incoming traffic is allowed through a stateful rule, the response traffic is automatically allowed to return. We do not need to create a separate rule just for the response traffic.
 **Example**: If we allow SSH traffic from our computer to a cloud server using a stateful rule, the server's response can return automatically.
 Key Point: Stateful rules automatically allow return traffic for an established connection.
 
 ## What is Stateless::-
-**Stateless**means OCI does not automatically allow return traffic based on the connection.
+**Stateless** means OCI does not automatically allow return traffic based on the connection.
 We must create separate rules for both incoming traffic and the corresponding outgoing response traffic.
 **Example:** If we allow SSH traffic from our computer to a cloud server using a stateless rule, we must also configure the appropriate outgoing rule for the server's response traffic.
 Key Point: Stateless rules require us to configure both directions of traffic explicitly.
