@@ -7,6 +7,7 @@ A Security List in Oracle Cloud Infrastructure (OCI) is used to control incoming
 There are two types of rules::-
 
 **Ingress Rules**: Control incoming traffic.
+
 **Egress Rules**: Control outgoing traffic.
 
 ## What is Stateful::-
