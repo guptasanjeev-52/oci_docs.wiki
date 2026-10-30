@@ -2,11 +2,13 @@
 
 1.) **Hub-Spoke Topology** ::-
 Hub-Spoke is a network design in which multiple networks (Spokes) connect to one central network (Hub). The Hub helps manage communication between the Spokes and shared network resources.
+
 **Example**: If three Spoke VCNs need to communicate with each other, their traffic can pass through a central Hub VCN using a DRG and proper routing configuration.
 Key Point: Centralized network management and better control.
 
 2.) **Mesh Topology** ::-
 Mesh Topology is a network design in which networks connect directly to each other instead of depending on one central Hub.
+
 **Example**: If three VCNs are connected in a full mesh, each VCN has a direct connection to the other two VCNs.
 Key Point: Direct communication, but managing many connections becomes more complex as the network grows.
 
