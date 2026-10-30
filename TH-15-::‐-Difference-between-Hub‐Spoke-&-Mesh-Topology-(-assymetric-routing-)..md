@@ -14,6 +14,7 @@ Key Point: Direct communication, but managing many connections becomes more comp
 
 ## Asymmetric Routing in OCI ::-
  Asymmetric Routing occurs when network traffic goes from Source to Destination through one path but returns through a different path.
+
 **Example:** A request from a Spoke VCN reaches a server through a firewall, but the response returns through another route that bypasses the firewall. This can cause the connection to fail because the firewall may not see both sides of the communication.
 
 **Common Causes**::-
