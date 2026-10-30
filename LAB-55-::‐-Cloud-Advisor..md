@@ -30,7 +30,7 @@ The available recommendations depend on the resources, configuration, permission
 
 **Cloud Advisor provides recommendations in several areas.**
 
-A.)** Cost Management**
+A.) **Cost Management** ::-
 These recommendations help us reduce unnecessary cloud spending.
 Examples:
 Identify idle compute instances.
@@ -47,7 +47,7 @@ Improve block volume performance settings.
 Identify resources that may need additional capacity.
 Enable monitoring where required.
 
-C.)** High Availability**
+C.)**High Availability** ::-
 These recommendations help improve the availability and reliability of applications and resources.
 Examples:
 Enable object versioning where appropriate.
