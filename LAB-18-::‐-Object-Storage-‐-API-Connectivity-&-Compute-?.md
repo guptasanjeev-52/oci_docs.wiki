@@ -179,6 +179,15 @@ Enter user's OCID
 
 
 
+<img width="646" height="709" alt="image" src="https://github.com/user-attachments/assets/35de31e1-223f-4ad0-a697-c2a54e1b872f" />
+<img width="810" height="204" alt="image" src="https://github.com/user-attachments/assets/17820fc8-e30e-4698-8c34-4f17ae9dd94d" />
+<img width="815" height="508" alt="image" src="https://github.com/user-attachments/assets/f4116913-f260-4f38-8726-be1e1269dc5f" />
+<img width="774" height="563" alt="image" src="https://github.com/user-attachments/assets/706889a0-ee3c-471e-9287-485b767fa126" />
+<img width="446" height="55" alt="image" src="https://github.com/user-attachments/assets/1ce5d4f3-7446-41f3-b340-c8e03f582151" />
+<img width="767" height="324" alt="image" src="https://github.com/user-attachments/assets/12d6ceb0-1a9f-4ec2-9448-8754c9095525" />
+<img width="1289" height="718" alt="image" src="https://github.com/user-attachments/assets/ad506e01-b508-4aff-85d7-534d54ba0ae4" />
+<img width="820" height="606" alt="image" src="https://github.com/user-attachments/assets/31cad79f-d5b1-47f5-96bb-6eed3ec4043b" />
+<img width="967" height="51" alt="image" src="https://github.com/user-attachments/assets/b2073797-cea1-4de4-8f8e-d6cfd0cc80a9" />
 
 <img width="1363" height="581" alt="image" src="https://github.com/user-attachments/assets/58d5290b-545e-48da-957c-94c6b2cd2673" />
 
