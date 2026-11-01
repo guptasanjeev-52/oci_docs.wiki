@@ -177,3 +177,10 @@ Always enter default location to save config file
 Enter user's OCID
 
 
+
+
+
+<img width="1363" height="581" alt="image" src="https://github.com/user-attachments/assets/58d5290b-545e-48da-957c-94c6b2cd2673" />
+
+<img width="1344" height="571" alt="image" src="https://github.com/user-attachments/assets/0d1b3b93-7951-4588-9fa4-6e28f215107c" />
+
