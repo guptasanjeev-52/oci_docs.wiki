@@ -28,3 +28,33 @@
 
 ## SSL/TLS Certificate...
 
+**SSL** ::- Secure Sockets Layer.
+**TLS** ::- Transport Layer Security.
+
+An SSL/TLS Certificate is a Digital Certificate that helps Establish a Secure Connection Between  a Browser and a Web Server.
+
+1.) Encryption ::- Protect Data While It Travels Between the Browser and Server.                                                                                           
+2.) Authentication ::- Helps Verify that the website is Associated with the Domain name shown in the Certificate.                                                
+3.) Data Integrity ::- Helps Ensure that Data is Not Modified During Transmission Without Detection.
+
+Note ::- SSL is a Older technology. Modern HTTPS Connection Use TLS, although people Commonly Call these SSL Certificates.
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
