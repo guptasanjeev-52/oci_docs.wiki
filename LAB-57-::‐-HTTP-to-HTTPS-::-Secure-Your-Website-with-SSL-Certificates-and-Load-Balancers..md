@@ -103,6 +103,13 @@ keytool -certreq -keyalg RSA -alias test -file certreq.csr -keystore keystore.jk
 <img width="1209" height="457" alt="image" src="https://github.com/user-attachments/assets/1d1d53de-bb19-4480-aa05-e791735cd11e" />
 <img width="957" height="229" alt="image" src="https://github.com/user-attachments/assets/f0f21428-b7d5-4cbe-952b-1de6c9e88157" />
 
+## Paste Full Certificate..
+
+<img width="1013" height="539" alt="image" src="https://github.com/user-attachments/assets/c36eb17d-8ddc-4001-a151-f7438ebd0bd4" />
+<img width="1102" height="571" alt="image" src="https://github.com/user-attachments/assets/ea936b62-5b48-4b60-b475-a9961e0fc9c2" />
+<img width="873" height="195" alt="image" src="https://github.com/user-attachments/assets/a7853f75-4882-4595-88e9-619fd35318b8" />
+<img width="1018" height="439" alt="image" src="https://github.com/user-attachments/assets/f3d1e655-7a35-40c7-a85f-4a4b6c8daf3d" />
+
 
 
 
