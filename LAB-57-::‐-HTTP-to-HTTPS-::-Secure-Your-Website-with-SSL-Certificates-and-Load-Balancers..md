@@ -46,6 +46,10 @@ Installing Java...
 (The tool we're using to generate the details for obtaining a certificate is Key Tool, a Java-based utility)
 
 **Login to your application server and install Java by using command**
+
+```
+ssh -i /root/ssh-keys/private_key.pem opc@10.0.1.79
+```
 ```
 dnf install java
 ```
@@ -62,15 +66,43 @@ mkdir keytool
 ```
 cd keytool
 ```
+<img width="460" height="109" alt="image" src="https://github.com/user-attachments/assets/98960967-c799-497e-8a62-d81b72669f46" />
 
-## Run the below command in the keytool directory
+## Run the below command in the keytool directory..
+
 ```
 keytool -genkey -alias test -keyalg RSA -keysize 2048 -keystore keystore.jks
 ```
+<img width="683" height="338" alt="image" src="https://github.com/user-attachments/assets/e4063194-f184-4428-a966-53099fba8f20" />
 
+Checking the generated key with the command below
+```
+keytool -list -keystore keystore.jks
+```
+Executing the command with in the Brief option...
+```
+keytool -list -keystore keystore.jks -v
+```
+Certificate fingerprint (SHA-256): 58:56:8F:6F:A8:33:5D:26:99:D0:79:DD:F4:4D:6E:2D:BE:5C:38:0D:48:7D:07:9A:2E:28:D5:09:09:FB:38:59
 
+<img width="682" height="637" alt="image" src="https://github.com/user-attachments/assets/a7e1365e-5723-4bf2-9c66-78c823aec740" />
 
- 
+## Now, We Will Generate a CSR File
+
+With the private key now generated, we'll use it to create a CSR (Certificate Signing Request) file. This file must be provided to the certificate authority to obtain the certificate.
+
+We created a keystore file and a certificate request file....
+
+```
+keytool -certreq -keyalg RSA -alias test -file certreq.csr -keystore keystore.jks
+```
+<img width="650" height="378" alt="image" src="https://github.com/user-attachments/assets/780e8285-dc34-4cb0-a5ac-96494b2e5afa" />
+
+<img width="1362" height="556" alt="image" src="https://github.com/user-attachments/assets/b437b352-2dea-4d4b-adcb-d9c5d40bdbf5" />
+<img width="1094" height="492" alt="image" src="https://github.com/user-attachments/assets/1e09cc2d-5f28-4883-acab-d76bb98f1a0a" />
+<img width="1209" height="457" alt="image" src="https://github.com/user-attachments/assets/1d1d53de-bb19-4480-aa05-e791735cd11e" />
+<img width="957" height="229" alt="image" src="https://github.com/user-attachments/assets/f0f21428-b7d5-4cbe-952b-1de6c9e88157" />
+
 
 
 
