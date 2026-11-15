@@ -109,14 +109,16 @@ keytool -certreq -keyalg RSA -alias test -file certreq.csr -keystore keystore.jk
 <img width="1102" height="571" alt="image" src="https://github.com/user-attachments/assets/ea936b62-5b48-4b60-b475-a9961e0fc9c2" />
 <img width="873" height="195" alt="image" src="https://github.com/user-attachments/assets/a7853f75-4882-4595-88e9-619fd35318b8" />
 <img width="1018" height="439" alt="image" src="https://github.com/user-attachments/assets/f3d1e655-7a35-40c7-a85f-4a4b6c8daf3d" />
+<img width="933" height="632" alt="image" src="https://github.com/user-attachments/assets/3485f028-901b-4f9d-a46c-7eb727a55cc9" />
 
 
 
 
+_1A9AB7CD1D9AB792D6B6020249921654.tickettool.shadatauniversity.com
 
+6F4AC3521A376214F593A0CA0999C943.CE37C95905BCA9F1E34FABF6A121A1F7.180c393e25bd13a.comodoca.com
 
-
-
+3600 (or lower)
 
 
 
