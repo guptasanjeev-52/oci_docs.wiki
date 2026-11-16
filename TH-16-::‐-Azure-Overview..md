@@ -162,3 +162,5 @@ Learning OCI makes it easier to understand Azure because many fundamental cloud 
 Microsoft Azure is a powerful cloud platform used to build, deploy, manage, and scale applications.
 
 Understanding Compute, Networking, Storage, Security, Identity, and Monitoring services provides a strong foundation for working with Azure.
+
+# THANKYOU!
