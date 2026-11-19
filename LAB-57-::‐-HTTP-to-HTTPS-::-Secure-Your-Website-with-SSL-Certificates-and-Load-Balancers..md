@@ -111,14 +111,12 @@ keytool -certreq -keyalg RSA -alias test -file certreq.csr -keystore keystore.jk
 <img width="1018" height="439" alt="image" src="https://github.com/user-attachments/assets/f3d1e655-7a35-40c7-a85f-4a4b6c8daf3d" />
 <img width="933" height="632" alt="image" src="https://github.com/user-attachments/assets/3485f028-901b-4f9d-a46c-7eb727a55cc9" />
 
+## Login GODADDY...
 
+## DNS Validation...
 
+<img width="1248" height="343" alt="image" src="https://github.com/user-attachments/assets/28db389c-711d-48d6-9a65-0d00514008ad" />
 
-_1A9AB7CD1D9AB792D6B6020249921654.tickettool.shadatauniversity.com
-
-6F4AC3521A376214F593A0CA0999C943.CE37C95905BCA9F1E34FABF6A121A1F7.180c393e25bd13a.comodoca.com
-
-3600 (or lower)
 
 
 
