@@ -187,6 +187,9 @@ cat keystore.pem
 
 # TESTING..
 
+<img width="947" height="599" alt="image" src="https://github.com/user-attachments/assets/915e4c11-3df6-44c6-a046-b39703efbffe" />
+<img width="829" height="586" alt="image" src="https://github.com/user-attachments/assets/cb3c641c-5ca8-41ff-b973-2d1b691bd76c" />
+
 
 
 
