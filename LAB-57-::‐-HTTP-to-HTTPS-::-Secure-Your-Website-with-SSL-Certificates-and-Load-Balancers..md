@@ -166,6 +166,26 @@ cat keystore.pem
 ## Listener...
 
 <img width="1102" height="525" alt="image" src="https://github.com/user-attachments/assets/6201dde9-7a3c-4ebd-8ba9-1fdd8ef9ec5c" />
+<img width="894" height="406" alt="image" src="https://github.com/user-attachments/assets/be0c061d-9fc3-44d0-a4f1-cb31197e1fba" />
+<img width="840" height="243" alt="image" src="https://github.com/user-attachments/assets/16d91f83-759b-4973-b8e3-1f1786ced739" />
+<img width="434" height="193" alt="image" src="https://github.com/user-attachments/assets/18473b12-8efc-407e-bf7c-a7967095bc26" />
+<img width="900" height="357" alt="image" src="https://github.com/user-attachments/assets/37fd90be-927e-4378-a77c-c1ea132d31cf" />
+<img width="1213" height="261" alt="image" src="https://github.com/user-attachments/assets/88d01ae8-4946-4769-a76c-03a9b86942fe" />
+<img width="445" height="152" alt="image" src="https://github.com/user-attachments/assets/75ec4c8b-611c-414c-9be5-d15783926e90" />
+<img width="244" height="96" alt="image" src="https://github.com/user-attachments/assets/e7fd2317-7d6f-4e5a-9fa7-c728bab70a97" />
+<img width="1093" height="549" alt="image" src="https://github.com/user-attachments/assets/93a94dd2-85ff-4cd5-bed4-e38b9bfdf1b0" />
+
+## Verifying the Load Balancer..
+
+<img width="1094" height="536" alt="image" src="https://github.com/user-attachments/assets/dffd9ed7-f321-438a-9136-ecff1747ed5d" />
+<img width="537" height="502" alt="image" src="https://github.com/user-attachments/assets/0a377b02-bea5-44bd-942b-64750cbfb0f3" />
+<img width="1094" height="501" alt="image" src="https://github.com/user-attachments/assets/22563c07-bfab-41dc-b1ab-fe652b811ee7" />
+
+## Removed HTTP listener and Now, Also Deleting the port 80 HTTP traffic from the WEB SUBNET Security List..
+
+<img width="1093" height="539" alt="image" src="https://github.com/user-attachments/assets/942b3163-9680-43bb-9b24-9732da36c1b9" />
+
+# TESTING..
 
 
 
