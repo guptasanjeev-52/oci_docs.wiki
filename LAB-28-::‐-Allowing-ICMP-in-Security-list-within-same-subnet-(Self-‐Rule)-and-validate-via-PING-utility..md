@@ -158,6 +158,8 @@ Now try ping in amazon_server which also works...
 
 <img width="1254" height="334" alt="image" src="https://github.com/user-attachments/assets/cfcfc91f-52b2-4eb7-ad09-dbd9008501af" />
 
+## Both Server Running Successfully.
+
 # THANKYOU!
 
 
